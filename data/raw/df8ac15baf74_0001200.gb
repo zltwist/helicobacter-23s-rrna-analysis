@@ -1,0 +1,2135 @@
+LOCUS       KC733766                 237 bp    DNA     linear   BCT 05-MAY-2013
+DEFINITION  Helicobacter pylori strain SA18 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KC733766
+VERSION     KC733766.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 237)
+  AUTHORS   Rasheed,F., Campbell,B.J., Zahra,R. and Pritchard,D.M.
+  TITLE     Molecular Basis of Antibiotic Resistance and Pathogenicity in
+            Helicobacter pylori Clinical Isolates
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 237)
+  AUTHORS   Rasheed,F., Campbell,B.J., Zahra,R. and Pritchard,D.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-FEB-2013) Department of Gastroenterology, Institute
+            of Translational Medicine, Crown Street, Liverpool, Merseyside L69
+            3GE, UK
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..237
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="SA18"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Pakistan"
+                     /identified_by="Faisal Rasheed"
+                     /PCR_primers="fwd_name: cla1995fw, fwd_seq:
+                     gtaactataacggtcctaag, rev_name: cla2274rev, rev_seq:
+                     gaaacatcaagggtggtatc"
+     rRNA            <1..>237
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ctataccgac ctgcatgatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+       61 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtggac
+      121 ctttactaca acttagcact gctaacggga atatcatgcg caggataggt gggaggcttt
+      181 gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg atgtttc
+//
+
+LOCUS       KC556778                 242 bp    DNA     linear   BCT 18-MAR-2013
+DEFINITION  Helicobacter pylori strain PKUK62 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KC556778
+VERSION     KC556778.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 242)
+  AUTHORS   Rasheed,F., Campbell,B.J., Zahra,R. and Pritchard,D.M.
+  TITLE     Molecular Basis of Antibiotic Resistance and Pathogenicity Genes in
+            Clinical Isolates of Helicobacter pylori in Pakistan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 242)
+  AUTHORS   Rasheed,F., Campbell,B.J., Zahra,R. and Pritchard,D.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (31-JAN-2013) Department of Gastroenterology, Institute
+            of Translational Medicine, Crown Street, Liverpool, Merseyside L69
+            3GE, UK
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..242
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="PKUK62"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Pakistan"
+                     /identified_by="Faisal Rasheed"
+                     /PCR_primers="fwd_name: cla1995fw, fwd_seq:
+                     gtaactataacggtcctaag, rev_name: cla2274rev, rev_seq:
+                     gaaacatcaagggtggtatc"
+     rRNA            <1..>242
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ctataccgac ctgcatgatg gcgtaacgag atgggagcgt gtctcaacca gagattcggt
+       61 gaaattgtag tggaggtgaa aattcctcct acccgcggca agacgggaag accccgtgga
+      121 cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt
+      181 tgaagtaagg gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttaca
+      241 cg
+//
+
+LOCUS       JX827460                 598 bp    DNA     linear   BCT 18-NOV-2012
+DEFINITION  Helicobacter pylori strain 34A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   JX827460
+VERSION     JX827460.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 598)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mukhopadhyay,A.K., Alam,J. and Mahant,S.
+  TITLE     Characterization of the genes encoding resistance to Clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 598)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mukhopadhyay,A.K., Alam,J. and Mahant,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-SEP-2012) Amity Institute of Biotechnology, Amity
+            University, Sec-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..598
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="34A"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23 rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>598
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tgagtccttt taggacaaag ggagaatcgc tgataccgtc gtgccaagaa aagcctctaa
+       61 gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga gtattctaag
+      121 gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt tcgcgataag
+      181 gtgtgccgca gcaatgcggt ctcagcaaag agtccctccc gactgtttac caaaaacaca
+      241 gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt
+      301 taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc
+      361 gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga
+      421 atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg
+      481 aaaattcctc ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc
+      541 actgctaatg ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttg
+//
+
+LOCUS       HQ268967                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d12 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268967
+VERSION     HQ268967.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d12"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttaccac tgctaatggg aatatcatgc gcaggatagg tgggaggctt ccaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268966                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d11 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268966
+VERSION     HQ268966.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d11"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268965                 353 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d10 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268965
+VERSION     HQ268965.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 353)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 353)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..353
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d10"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>353
+                     /gene="rrn"
+     rRNA            <1..>353
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cctgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtccgtt aaataccgac
+      121 ctgcatgaat ggcgtaacgg gatgggagct gtctcatcca tagattcagt gaaattgtag
+      181 tgtaggtgaa aagtctccta ttcgctacag accgccagac cccctggacc tttgctacaa
+      241 tttagcactg ttatctgagt atcatgccca ggttaggtcg atggcttcta cggctgcgca
+      301 ttgcctcttt tggctcctac cgtgtcattt ttctccgatg ttttttcttc acc
+//
+
+LOCUS       HQ268964                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d09 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268964
+VERSION     HQ268964.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d09"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268963                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d08 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268963
+VERSION     HQ268963.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d08"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctgaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268962                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-d07 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268962
+VERSION     HQ268962.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-d07"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg atcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattccccct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268961                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c11 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268961
+VERSION     HQ268961.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c11"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268960                 354 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c10 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268960
+VERSION     HQ268960.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 354)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 354)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..354
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c10"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>354
+                     /gene="rrn"
+     rRNA            <1..>354
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag gccgagttaa
+       61 cggcgggcgt aaatataacg gttctaaggt aagggaaatc cttgtcggta aataccgacc
+      121 tgcatgaaag gggtaacggg atgggagctg ttttaaccag agattcagtg aaattgtaag
+      181 gaggtgaaaa tttctcctac ccgcggcaag gcggaaagac cccgtggacc tttatacaaa
+      241 ttagcactgc taaggggaat atcagcgcag gatagggggg aggcttcgaa gtaagggctt
+      301 tgggtttttt ggagtcatcc ttaggtacca cccttgatgt ttctatatgc aaac
+//
+
+LOCUS       HQ268959                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c09 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268959
+VERSION     HQ268959.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c09"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268958                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c08 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268958
+VERSION     HQ268958.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c08"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268957                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c07 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268957
+VERSION     HQ268957.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c07"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agatggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268956                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c06 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268956
+VERSION     HQ268956.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c06"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268955                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c03 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268955
+VERSION     HQ268955.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c03"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gacgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgccaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268954                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-c02 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268954
+VERSION     HQ268954.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-c02"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggtggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268953                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b12 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268953
+VERSION     HQ268953.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b12"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268952                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b11 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268952
+VERSION     HQ268952.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b11"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268951                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b10 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268951
+VERSION     HQ268951.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b10"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agatggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268950                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b08 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268950
+VERSION     HQ268950.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b08"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268949                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b07 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268949
+VERSION     HQ268949.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b07"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcagtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268948                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b06 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268948
+VERSION     HQ268948.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b06"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cccttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268947                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b02 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268947
+VERSION     HQ268947.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b02"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gccctaaggt agcgaagttc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268946                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-b01 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268946
+VERSION     HQ268946.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-b01"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttaatac
+      241 aacttagcac tgataatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc gtcctcgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268945                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a12 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268945
+VERSION     HQ268945.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a12"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268944                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a10 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268944
+VERSION     HQ268944.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a10"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt caaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268943                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a09 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268943
+VERSION     HQ268943.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a09"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gagattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agatggaaag accccgtgga cctttactac
+      241 aacttaacac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268942                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a08 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268942
+VERSION     HQ268942.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a08"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaaccg gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttgccac
+      241 aacttagcac tgctaatggg aatttcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggttg ttatggagcc atccttgaga taccaccctt gatgtttcta tatgctaac
+//
+
+LOCUS       HQ268941                 357 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a07 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268941
+VERSION     HQ268941.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 357)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 357)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..357
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a07"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>357
+                     /gene="rrn"
+     rRNA            <1..>357
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt cgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgcta
+//
+
+LOCUS       HQ268940                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a06 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268940
+VERSION     HQ268940.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a06"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgagg cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268939                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a05 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268939
+VERSION     HQ268939.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a05"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgtatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ctatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268938                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a03 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268938
+VERSION     HQ268938.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a03"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatggagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268937                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a02 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268937
+VERSION     HQ268937.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a02"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag ccggagtaaa
+       61 cggcggccgt aactataacg gtcttaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggcgaa aattcctcct acccgcggca ggacggaaag accccgtgga cctttattac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctctggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268936                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-9A-a01 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268936
+VERSION     HQ268936.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-9A-a01"
+                     /geo_loc_name="USA: Delaware, Rehoboth Beach"
+                     /collection_date="03-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggcct tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268935                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-8 23S ribosomal RNA (rrn) gene,
+            partial sequence.
+ACCESSION   HQ268935
+VERSION     HQ268935.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-8"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctccatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268934                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-72 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268934
+VERSION     HQ268934.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-72"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttagatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268933                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-7 23S ribosomal RNA (rrn) gene,
+            partial sequence.
+ACCESSION   HQ268933
+VERSION     HQ268933.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-7"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268932                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-65 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268932
+VERSION     HQ268932.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-65"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt agacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268931                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-60 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268931
+VERSION     HQ268931.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-60"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagggattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268930                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-51 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268930
+VERSION     HQ268930.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-51"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatggag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gtcctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268929                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-44 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268929
+VERSION     HQ268929.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-44"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggaa gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268928                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-34 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268928
+VERSION     HQ268928.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-34"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtagattcct
+      181 cctacccgcg gcaggacgga aagaccccgc ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268927                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-3 23S ribosomal RNA (rrn) gene,
+            partial sequence.
+ACCESSION   HQ268927
+VERSION     HQ268927.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-3"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg gagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268926                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-23 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268926
+VERSION     HQ268926.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-23"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgggt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268925                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-13 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268925
+VERSION     HQ268925.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-13"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268924                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-12 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268924
+VERSION     HQ268924.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-12"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttagatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tgcaacttag cactg
+//
+
+LOCUS       HQ268923                 235 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-35A-1 23S ribosomal RNA (rrn) gene,
+            partial sequence.
+ACCESSION   HQ268923
+VERSION     HQ268923.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 235)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..235
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-35A-1"
+                     /geo_loc_name="USA: Delaware, North Inlet"
+                     /collection_date="08-Aug-2007"
+     gene            <1..>235
+                     /gene="rrn"
+     rRNA            <1..>235
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc cgtaactata
+       61 acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa
+      121 cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt gtaaattcct
+      181 cctacccgcg gcaggacgga aagaccccgt ggacctttac tacaacttag cactg
+//
+
+LOCUS       HQ268922                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-33A-h05 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268922
+VERSION     HQ268922.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-33A-h05"
+                     /geo_loc_name="USA: Delaware, Lewes Canal"
+                     /collection_date="31-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg ccagtcgcaa gatgaagcgc tgaattgaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgat
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+
+LOCUS       HQ268921                 359 bp    DNA     linear   BCT 20-JUN-2012
+DEFINITION  Helicobacter pylori clone Hel-3-33A-g06 23S ribosomal RNA (rrn)
+            gene, partial sequence.
+ACCESSION   HQ268921
+VERSION     HQ268921.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Temporal study of Helicobacter pylori presence in coastal
+            freshwater, estuary and marine waters
+  JOURNAL   Water Res. 45 (4), 1897-1905 (2011)
+   PUBMED   21193216
+REFERENCE   2  (bases 1 to 359)
+  AUTHORS   Twing,K.I., Kirchman,D.L. and Campbell,B.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-SEP-2010) School of Marine Science and Policy,
+            University of Delaware, 700 Pilottown Road, Lewes, DE 19958, USA
+FEATURES             Location/Qualifiers
+     source          1..359
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="Hel-3-33A-g06"
+                     /geo_loc_name="USA: Delaware, Lewes Canal"
+                     /collection_date="31-Jul-2007"
+     gene            <1..>359
+                     /gene="rrn"
+     rRNA            <1..>359
+                     /gene="rrn"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgaaggtta agaggatgcg tcagccgcaa gatgaagcgt tgaatagaag cccgagtaaa
+       61 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+      121 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagatccagt gaaattgtag
+      181 tggaggtgaa aattcctcct acccgcggca agacggaaag accccgtgga cctttactac
+      241 aacttagcac tgctaatggg aatatcatgc gcaggatagg tgggaggctt tgaagtaagg
+      301 gctttggctc ttatggagcc atccttgaga taccaccctt gatgtttctg tctgctaac
+//
+

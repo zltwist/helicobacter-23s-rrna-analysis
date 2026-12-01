@@ -1,0 +1,2408 @@
+LOCUS       PP404037                1121 bp    DNA     linear   BCT 03-MAR-2024
+DEFINITION  Helicobacter pylori strain kar67 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP404037
+VERSION     PP404037.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar67"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP404036                1121 bp    DNA     linear   BCT 03-MAR-2024
+DEFINITION  Helicobacter pylori strain kar63 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP404036
+VERSION     PP404036.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (27-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar63"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334757                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar126 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334757
+VERSION     PP334757.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar126"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334756                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar 117 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334756
+VERSION     PP334756.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar 117"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334755                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar113 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334755
+VERSION     PP334755.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar113"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat raactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334754                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar111 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334754
+VERSION     PP334754.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar111"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334753                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar108 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334753
+VERSION     PP334753.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar108"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat gaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334752                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar92 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334752
+VERSION     PP334752.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar92"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat gaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagygca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334751                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar86 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334751
+VERSION     PP334751.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar86"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334750                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar85 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334750
+VERSION     PP334750.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar85"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334749                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar82 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334749
+VERSION     PP334749.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar82"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334748                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar79 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334748
+VERSION     PP334748.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar79"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334747                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar93 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334747
+VERSION     PP334747.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar93"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334746                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar78 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334746
+VERSION     PP334746.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar78"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334745                1122 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar59 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334745
+VERSION     PP334745.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1122)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1122
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar59"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1122
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta cc
+//
+
+LOCUS       PP334744                1122 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar97 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334744
+VERSION     PP334744.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1122)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1122
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar97"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1122
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta cc
+//
+
+LOCUS       PP334743                1122 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar71 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334743
+VERSION     PP334743.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1122)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1122
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar71"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1122
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta cc
+//
+
+LOCUS       PP334742                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar49 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334742
+VERSION     PP334742.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar49"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334741                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar52 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334741
+VERSION     PP334741.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar52"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2022"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334740                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar39 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334740
+VERSION     PP334740.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar39"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334739                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar35 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334739
+VERSION     PP334739.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar35"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat raactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagygca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334738                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar26 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334738
+VERSION     PP334738.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar26"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334737                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar25 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334737
+VERSION     PP334737.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar25"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334736                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar24 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334736
+VERSION     PP334736.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar24"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334735                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar23 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334735
+VERSION     PP334735.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar23"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagtgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334734                1122 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar20 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334734
+VERSION     PP334734.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1122)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1122
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar20"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1122
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcttgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat gaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta cc
+//
+
+LOCUS       PP334733                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar17 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334733
+VERSION     PP334733.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar17"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 gaagagctgt ccctagtacg agaggaccgg gatggaygtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagygca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334732                1122 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar15 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334732
+VERSION     PP334732.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1122)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1122
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar15"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1122
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggag agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta cc
+//
+
+LOCUS       PP334731                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar6 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334731
+VERSION     PP334731.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar6"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggga agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggccat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP334730                1121 bp    DNA     linear   BCT 18-FEB-2024
+DEFINITION  Helicobacter pylori strain kar4 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP334730
+VERSION     PP334730.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1121)
+  AUTHORS   Othman,K.I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-FEB-2024) Biology, soran university, Soran, Erbil,
+            Select. 44001, Iraq
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: BWA Algorithm v. 2022-2023
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1121
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="kar4"
+                     /isolation_source="Human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+                     /collection_date="2021"
+     rRNA            <1..>1121
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcgatgtggt ctcagcaaag agtccctccc gactgtttac caaaaacaca gcactttgcc
+       61 aactcgtaag aggaagtata aggtgtgacg cctgcccggt gctcgaaggt taagaggatg
+      121 cgtcagtcgc aagatgaagc gttgaattga agcccgagta aacggcggcc gtaactataa
+      181 cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga atggcgtaac
+      241 gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc
+      301 ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc actgctaatg
+      361 ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+      421 ccatccttga gataccaccc ttgatgtttc tgttagctaa ctggcctgtg ttatccacag
+      481 gcaggacaat gcttggtggg tagtttgact ggggcggtcg cctcctaaaa agtaacggag
+      541 gcttgcaaag gttggctcat tgcggttgga aatcgcaagt tgagtgtaat ggcacaagcc
+      601 agcctgactg taagacatac aagtcaagca gagacgaaag tcggtcatag tgatccggtg
+      661 gttctgtgtg gaagggtcat cgctcaaagg ataaaaggta ccccggggat aacaggctga
+      721 tctcccccaa gagctcacat cgacggggag gtttggcacc tcgatgtcgg ctcatcgcat
+      781 cctggggctg gagcaggtcc caagggtatg gctgttcgcc atttaaagcg gtacgcgagc
+      841 tgggttcaga acgtcgtgag acagttcggt ccctatctgc cgtgggcgta ggaaagttga
+      901 ggagagctgt ccctagtacg agaggaccgg gatggacgtg tcactggtgc accagttgtt
+      961 ctgccaagag catcgctggg tagctacaca cggatgtgat aactgctgaa agcatctaag
+     1021 caggaagcca actccaagat aaactttccc tgaagctcgc acaaagacta tgtgcttgat
+     1081 agggtagatg tgtgagcgca gtaatgcgtt tagctgacta c
+//
+
+LOCUS       PP126449                 200 bp    DNA     linear   BCT 20-JAN-2024
+DEFINITION  Helicobacter pylori strain moanbara 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PP126449
+VERSION     PP126449.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 200)
+  AUTHORS   Muhammad,M.A., AL Taie,A., Abdullah,B.A. and Al Kazzaz,R.H.
+  TITLE     prevalence of H.pylori virulence genes in gastrointestinal patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 200)
+  AUTHORS   Muhammad,M.A., AL Taie,A., Abdullah,B.A. and Al Kazzaz,R.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-JAN-2024) Biology DEP., Mosul University, Al Majmoaa,
+            Mosul, Nineveh 00964, Iraq
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="moanbara"
+                     /isolation_source="gastric biopsy"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iraq"
+     rRNA            <1..>200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aattccttgt cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc
+       61 aaccagagat tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg
+      121 gaaagacccc gtggaccttt actacaactt agcactgcta atgggaatat catgcgcagg
+      181 ataggtggga ggctttgaag
+//
+
+LOCUS       OR116149                 318 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP20 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116149
+VERSION     OR116149.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 318)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 318)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..318
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP20"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>318
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtgcagtgat gagccagagt aacggcggcc gtaactataa cggtcctaag gtagcagaaa
+       61 ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa
+      121 ccagagattc agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacggc
+      181 aagaccccgt ggacctttac tacaacttat cactgctaat gggaatatca tgcgcaggat
+      241 aggtgggagg ctttgaaata tcgtattttg ctctgatgta gtgattcttg aaaataaaaa
+      301 ctatgatgta tatgttaa
+//
+
+LOCUS       OR116148                 342 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP19 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116148
+VERSION     OR116148.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 342)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 342)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..342
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP19"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>342
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gggggtatga gccgagtaac ggcggccgta actataacgg tcctaaggta gcgaaattcc
+       61 ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag
+      121 agattcagtg aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacgggaaga
+      181 ccccgtggac ctttactaca acttagcact gctaacggga atatcatgcg caggataggt
+      241 gggaggcttt gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg
+      301 atgtttctgt tagctaactg gcctgtgtta tcgggaggat aa
+//
+
+LOCUS       OR116147                 339 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP14 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116147
+VERSION     OR116147.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 339)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 339)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..339
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP14"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>339
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggtaatgagc cgagtacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg
+       61 tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga
+      121 ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc
+      181 cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag gataggtggg
+      241 aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc acccttgatg
+      301 tttctgttag ctaactggcc tgtgttatcc acaggaaaa
+//
+
+LOCUS       OR116146                 344 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP11 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116146
+VERSION     OR116146.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 344)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 344)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..344
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP11"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>344
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcgcagtaat gagccgagta acggcggccg taactataac ggtcctaagg tagcgaaatt
+       61 ccttgtcggt taaataccga cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc
+      121 agagattcag tgaaattgta gtggaggtga aaattcctcc tacccgcggc aagacggaga
+      181 gaccccgtgg acctttacta caacttagca ctgctaacgg gaatatcatg cgcaggatag
+      241 gtgggaggct ttgaagtaag ggctttggct cttatggagc catccttgag ataccaccct
+      301 tgatgtttct gttagctaac tggcctgtgt tatccacagg aaag
+//
+
+LOCUS       OR116145                 338 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP10 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116145
+VERSION     OR116145.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 338)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 338)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..338
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP10"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>338
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tatgaagccg agtaacggcg gccgtaacta taacggtcct aaggtagcga aattccttgt
+       61 cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc aaccagagat
+      121 tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg ggaagacccc
+      181 gtggaccttt actacaactt agcactgcta acgggaatat catgcgcagg ataggtggga
+      241 ggctttgaag taagggcttt ggctcttatg gagccatcct tgagatacca cccttgatgt
+      301 ttctgttagc taactggcct gtgttatcca caggaaga
+//
+
+LOCUS       OR116144                 302 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP9 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116144
+VERSION     OR116144.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 302)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 302)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..302
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP9"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>302
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaaattaat taagccgagt taaccggcgg ccgtgactat aacggtccta aggtagcaaa
+       61 attccttgtc ggttaaatac cgacctgcat gaatggcgta acaagatggg atttgtctca
+      121 accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc ggcaagacgg
+      181 aaagaccccg tggaccttta ctacaactta gcactgctaa cgggaatatc atgcgcagga
+      241 taggtgggag gctttgaagt aagggctttg gctcttatgg agccatcctt gagataccac
+      301 cc
+//
+
+LOCUS       OR116143                 352 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP8 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116143
+VERSION     OR116143.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 352)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 352)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..352
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP8"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>352
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ccctcagttt tttttaaatt tattttttta ggatgcgtca gtcgcaagat gaagcgttga
+       61 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+      121 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      181 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cgggaagacc
+      241 ccgtggacct ttactacaac ttagcactgc taacgggaat atcatgcgca ggataggtgg
+      301 gaggctttga agtaagggct ttggctctta tggagccatc cttgagatac ca
+//
+
+LOCUS       OR116142                 348 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP5 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116142
+VERSION     OR116142.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 348)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 348)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..348
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP5"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>348
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tgccccgtgg attgagcccg agtaacggcg gccgtaacta taacggtcct aaggtagcga
+       61 aattccttgt cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc
+      121 aaccagagat tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg
+      181 gagagacccc gtggaccttt actacaactt agcactgcta atgggaatat catgcgcagg
+      241 ataggtggga ggctttgaag taagggcttt ggctcttatg gagccatcct tgagatacca
+      301 cccttgatgt ttctgttagc taactgtcct gtgttataca caggtaaa
+//
+
+LOCUS       OR116141                 345 bp    DNA     linear   BCT 01-JAN-2024
+DEFINITION  Helicobacter pylori strain HP2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OR116141
+VERSION     OR116141.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 345)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     H.pylori CAM
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 345)
+  AUTHORS   Samanic,I. and Dzelalija,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-JUN-2023) Biology, University of Split, Faculty of
+            science, Rudera Boskovica 33, Split 21000, Croatia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..345
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP2"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Croatia"
+                     /collection_date="Jun-2022"
+     rRNA            <1..>345
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gggccggtaa tgagccgagt aacggcggcc gtaactataa cggtcctaag gtagcgaaat
+       61 tccttgtcgg ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac
+      121 cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggag
+      181 agaccccgtg gacctttact acaacttagc actgctaacg ggaatatcat gcgcaggata
+      241 ggtgggaggc tttgaagtaa gggctttggc tcttatggag ccatccttga gataccaccc
+      301 ttgatgtttc tgttagctaa ctggcctgtg ttatccacag gaaag
+//
+
+LOCUS       OR415698                 265 bp    DNA     linear   BCT 14-AUG-2023
+DEFINITION  Helicobacter pylori strain 221071317902 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   OR415698
+VERSION     OR415698.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 265)
+  AUTHORS   Jehanne,Q.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-AUG-2023) Bacteriology, CHU de Bordeaux, Pl. Amelie
+            Raba Leon, Bordeaux 33000, France
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..265
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="221071317902"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="France"
+     rRNA            <1..>265
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ttaagaggat gcgtcagtcg caagatgaag cgttgaattg aagcccgagt aaacggcggc
+       61 cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc gacctgcatg
+      121 aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg tagtggaggt
+      181 gaaaattcct cctacccgcg gcaagacgga gagaccccgt ggacctttac tacaacttag
+      241 cactgctaat gggaatatca tgcga
+//
+
+LOCUS       OP804323                 221 bp    DNA     linear   BCT 15-NOV-2022
+DEFINITION  Helicobacter pylori strain Nepal 29 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP804323
+VERSION     OP804323.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 221)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J., Pirbonyeh,N. and
+            Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 221)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J., Pirbonyeh,N. and
+            Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-NOV-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..221
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Nepal 29"
+                     /isolation_source="culture"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Iran"
+     rRNA            <1..>221
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaacc agagattcaa tgaaattgta gtggaggtga
+      181 aaattcctcc tacccgcggc aagacggaga gaccccgtgg a
+//
+
+LOCUS       OP604290                 285 bp    DNA     linear   BCT 16-OCT-2022
+DEFINITION  Helicobacter pylori strain 95EC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP604290
+VERSION     OP604290.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 285)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 285)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-OCT-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..285
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="95EC1"
+                     /db_xref="taxon:210"
+     rRNA            <1..>285
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga
+      181 aaattcctcc tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca
+      241 ctgctaatgg gaatatcatg cgcaggatag gtgggaggct ttgaa
+//
+
+LOCUS       OP604289                 310 bp    DNA     linear   BCT 16-OCT-2022
+DEFINITION  Helicobacter pylori strain 38RA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP604289
+VERSION     OP604289.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 310)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 310)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-OCT-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..310
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="38RA1"
+                     /db_xref="taxon:210"
+     rRNA            <1..>310
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga
+      181 aaattcctcc tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca
+      241 ctgctaatgg gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct
+      301 cttatggaga
+//
+
+LOCUS       OP604288                 245 bp    DNA     linear   BCT 16-OCT-2022
+DEFINITION  Helicobacter pylori strain 44UC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP604288
+VERSION     OP604288.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 245)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 245)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-OCT-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..245
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="44UC1"
+                     /db_xref="taxon:210"
+     rRNA            <1..>245
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga
+      181 aaattcctcc tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca
+      241 ctgct
+//
+
+LOCUS       OP604287                 164 bp    DNA     linear   BCT 16-OCT-2022
+DEFINITION  Helicobacter pylori strain 201EC2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP604287
+VERSION     OP604287.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 164)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 164)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-OCT-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..164
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="201EC2"
+                     /db_xref="taxon:210"
+     rRNA            <1..>164
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaacc agagattcaa tgaa
+//
+
+LOCUS       OP604286                 299 bp    DNA     linear   BCT 16-OCT-2022
+DEFINITION  Helicobacter pylori strain 201EA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   OP604286
+VERSION     OP604286.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 299)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Point mutations matching through the Metronidazole and
+            Clarithromycin mono drug or multiple drug resistant strains
+            detected by antimicrobial susceptibility testing
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 299)
+  AUTHORS   Abedi,A., Emami,A., Fatahi,M.R., Mardaneh,J. and Bazargani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-OCT-2022) Bacteriology and Virology, Shiraz
+            university of medical science, Zand Ave, Shiraz +98-711, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..299
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="201EA1"
+                     /db_xref="taxon:210"
+     rRNA            <1..>299
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagaggatgc gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg
+       61 taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa
+      121 tggcgtaacg agatgggagc tgtctcaaca gagattcagt gaaattgtag tggaggtgaa
+      181 aattcctcct acccgcggca agacggagag accccgtgga cctttactac aacttagcac
+      241 tgctaatggg aaaatcatgc gcaggatagg tgggaggctt tgaagtaagg gctttggct
+//
+
+LOCUS       LC727188                 651 bp    DNA     linear   BCT 08-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4109 gene for 23S rRNA.
+ACCESSION   LC727188
+VERSION     LC727188.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4109"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727190                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP21-4216 gene for 23S rRNA.
+ACCESSION   LC727190
+VERSION     LC727190.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP21-4216"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2021"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag cgctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggcaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727189                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP21-4204 gene for 23S rRNA.
+ACCESSION   LC727189
+VERSION     LC727189.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP21-4204"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2021"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag cactgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggttact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+

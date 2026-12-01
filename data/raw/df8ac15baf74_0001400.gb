@@ -1,0 +1,870 @@
+LOCUS       AB088057                2973 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:541.
+ACCESSION   AB088057
+VERSION     AB088057.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2973)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2973
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="541"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, >128 mg/L)"
+     rRNA            1..2973
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatagagagc aaacctagtg aagtgaaaca tctcagtaac tagaggaaaa gaaatcaacg
+      301 agattcccta agtagtggcg agcgaacggg gaaaagggca aaccgagtgc ttgcattcgg
+      361 ggttgaggac tgcaatatcc acaagaacgc tttagcagag ttacctggaa aggtaagcca
+      421 tagaaagtga tagccttgta tgcgacaagg cgttcttagg tagcaggatc cagagtaggc
+      481 caggacacga gaaatccagg ttgaagccgg ggagaccact ctccaaccct aaatactact
+      541 ctttgagcga tagcgaacaa gtaccgtgag ggaaaggtga aaagaaccgc agtgagcgga
+      601 gtgaaataga acctgaaacc atctgcttac aatcattcag agccctatga tttatcaggg
+      661 tgatggactg ccttttgcat aatgatcctg cgagttgtgg tatctggcaa ggttaagcgg
+      721 atgcgaagcc gtagcgaaag cgagtcttaa tagggcgatt taagtcagat gctgcagacc
+      781 cgaagctaag tgatctatcc atggccaagt tgaaacgcgt gtaatagtgc gtggaggact
+      841 gaactcgtac ccattgaaac gggttgggat gagctgtgga taggggtgaa aggccaaaca
+      901 aacttagtga tagctggttc tcttcgaaat atatttaggt atagcctcaa gtgataataa
+      961 aagggggtag agccctgatt gggctagggc tgctcgccgc ggtaccaaac cctatcaaac
+     1021 ttcgaatacc ttttatcgta tcttgggagt caggcggtgg gtgataaaat caatcgtcaa
+     1081 aaggggaaca acccagacta ccaaataagg tccctaagtt ctattctgag tggaaaaaga
+     1141 tgtgtggcta ctcaaacaac caggaggttg gcttagaagc agccatcctt taaagaaagc
+     1201 gtaacagctc actggtctag tggtcatgcg ctgaaaatat aacggggcta agatagacac
+     1261 cgaatttgta gattgtgtta aacacagtgg tagaagagcg ttcataccag cgttgaaggt
+     1321 ataccggtaa ggagtgctgg agcggtatga agtgagcatg caggaatgag taacgataag
+     1381 atatatgaga attgtatccg ccgtaaatct aaggtttcct acgcgatggt cgtcatcgta
+     1441 gggttagtcg ggtcctaagc cgagtccgaa aggggtaggt gatggcaaat tggttaatat
+     1501 tccaataccg acttatggag cgtgatgggg ggacgcatag ggttaagtga gctagctgat
+     1561 ggaagtgcta gtctaagggc gtagattgga gggaaggcaa atccacctct gtatttgaaa
+     1621 cccaaacagg ctctttgagt cctttcagga caaagggaga atcgctgata ccgtcgtgcc
+     1681 aagaaaagcc tctaagcata tccatagtcg tccgtaccgc aaaccgacac aggtagatga
+     1741 gatgagtatt ctaaggcgcg tgaaagaact ctggttaagg aactctgcaa actagcaccg
+     1801 taagttcgcg ataaggtgtg ccgcagcaat gcggtctcag caaagagtcc ctcccgactg
+     1861 tttaccaaaa acacagcact ttgccaactc gtaagaggaa gtataaggtg tgacgcctgc
+     1921 ccggtgctcg aaggttaaga ggatgcgtca gtcgcaagat gaagcgttga attgaagccc
+     1981 gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa
+     2041 taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa
+     2101 attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cgggaagacc ccgtggacct
+     2161 ttactacaac ttagcactgc taacgggaat atcatgcgca ggataggtgg gaggctttga
+     2221 agtaagggct ttggctctta tggagccatc cttgagatac cacccttgat gtttctgtta
+     2281 gctaactggc ctgtgttatc cacaggcagg acaatgcttg gtgggtagtt tgactggggc
+     2341 ggtcgcctcc taaaaagtaa cggaggcttg caaaggttgg ctcattgcgg ttggaaatcg
+     2401 caagttgagt gtaatggcac aagccagcct gactgtaaga catacaagtc aagcagagac
+     2461 gaaagtcggt catagtgatc cggtggttct gtgtggaagg gccatcgctc aaaggataaa
+     2521 aggtaccccg gggataacag gctgatctcc cccaagagct cacatcgacg gggaggtttg
+     2581 gcacctcgat gtcggctcat cgcatcctgg ggctggagca ggtcccaagg gtatggctgt
+     2641 tcgccattta aagcggtacg cgagctgggt tcagaacgtc gtgagacagt tcggtcccta
+     2701 tctgccgtgg gcgtaggaaa gttgaggaga gctgtcccta gtacgagagg accgggatgg
+     2761 acgtgtcact ggtgcaccag ttgttctgcc aagagcatcg ctgggtagct acacacggat
+     2821 gtgataactg ctgaaagcat ctaagcagga agccaactcc aagataaact ttccctgaag
+     2881 ctcgcacaaa gactatgtgc ttgatagggt agatgtgtaa gcgcagtaat gcgtttagct
+     2941 gactactact aatagagcgt ttggcttgtt ttt
+//
+
+LOCUS       AB088056                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:HP1283.
+ACCESSION   AB088056
+VERSION     AB088056.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP1283"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgttgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagatttcc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagct ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggtcaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagctctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcaaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tcctttcagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa taccatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaagttgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctgtccct agtacgagag gaccgggatg
+     2761 gacgtgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agtgcagtaa tgcgtttagc
+     2941 tgactactac taatagagcg tttggcttgt tttt
+//
+
+LOCUS       AB088055                2973 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NP1083.
+ACCESSION   AB088055
+VERSION     AB088055.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2973)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2973
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NP1083"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2973
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aattcagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagct ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga tcaagtcaga tgctgcagac
+      781 ccgaagctaa gtgatctatc catggccaag ttgaaacgcg tgtaatagcg cgtggaggac
+      841 tgaactcgta cccattgaaa cgggttggga tgagctgtgg ataggggtga aaggccaaac
+      901 aaacttagtg atagctggtt ctcttcgaaa tatatttagg tatagcctca agtgataata
+      961 aaagggggta gagctctgat tgggctaggg ctgctcgccg cggtaccaaa ccctatcaaa
+     1021 cttcaaatac cttttatcgt atcttgggag tcaggcggtg ggtgataaaa tcaatcgtca
+     1081 aaaggggaac aacccagact accaaataag gtccctaagt tctattctga gtggaaaaag
+     1141 atgtgtggct actcaaacaa ccaggaggtt ggcttagaag cagccatcct ttaaagaaag
+     1201 cgtaacagct cactggtcta gtggtcatgc gctgaaaata taacggggct aagatagaca
+     1261 ccgaatttgt agattgtgtt aaacacagtg gtagaagagc gttcatacca gcgttgaagg
+     1321 tataccggta aggagtgctg gagcggtatg aagtgagcat gcaggaatga gtaacgataa
+     1381 gatatatgag aattgtatcc gccgtaaatc taaggtttcc tacgcgatgg tcgtcatcgt
+     1441 agggttagtc gggtcctaag ccgagtccga aaggggtagg tgatggcaaa ttggttaata
+     1501 ttccaatacc gactatggag cgtgatgggg ggacgcatag ggttaagcga gctagctgat
+     1561 ggaagcgcta gtctaagggc gtagattgga gggaaggcaa atccacctct gtatttgaaa
+     1621 cccaaacagg ctctttgagt cctttcagga caaagggaga atcgctgata ccgtcgtgcc
+     1681 aagaaaagcc tctaagcata tccatagtcg tccgtaccgc aaaccgacac aggtagatga
+     1741 gatgagtatt ctaaggcgcg tgaaagaact ctggttaagg aactctgcaa actagcaccg
+     1801 taagttcgcg ataaggtgtg ccgcagcaat gcggtctcag caaagagtcc ctcccgactg
+     1861 tttaccaaaa acacagcact ttgctaactc gtaagaggaa gtataaggtg tgacgcctgc
+     1921 ccggtgctcg aaggttaaga ggatgcgtca gtcgcaagat gaagcgttga attgaagccc
+     1981 gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa
+     2041 taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa
+     2101 attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggaaagacc ccgtggacct
+     2161 ttactacaac ttagcactgc taacgggaat accatgcgca ggataggtgg gaggctttga
+     2221 agtaagggct ttggctctta tggagccatc cttgagatac cacccttgat gtttctgtta
+     2281 gctaactggc ctgtgttatc cacaggcagg acaatgcttg gtgggtagtt tgactggggc
+     2341 ggtcgcctcc taaaaagtaa cggaggcttg caaaggttgg ctcattgcgg ttggaaatcg
+     2401 caagttgagt gtaatggcac aagccagcct gactgtaaga catacaagtc aagcagagac
+     2461 gaaagtcggt catagtgatc cggtggttct gtgtggaagg gccatcgctc aaaggataaa
+     2521 aggtaccccg gggataacag gctgatctcc cccaagagct cacatcgacg gggaggtttg
+     2581 gcacctcgat gtcggctcat cgcatcctgg ggctggagca ggtcccaagg gtatggctgt
+     2641 tcgccattta aagcggtacg cgagctgggt tcagaacgtc gtgagacagt tcggtcccta
+     2701 tctgccgtgg gcgtaggaaa gttgaggaga gctgtcccta gtacgagagg accgggatgg
+     2761 acgtgtcact ggtgcaccag ttgttctgcc aagagcatcg ctgggtagct acacacggat
+     2821 gtgataactg ctgaaagcat ctaagcagga agccaactcc aagataaact ttccctgaag
+     2881 ctcgcacaaa gactatgtgc ttgatagggt agatgtgtaa gtgcagcaat gcatttagct
+     2941 gactactact aatagagcgt ttggcttgtt ttt
+//
+
+LOCUS       AB088054                2973 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:HP1270.
+ACCESSION   AB088054
+VERSION     AB088054.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2973)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2973
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP1270"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2973
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 ttaatagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagta tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 gaatgcgaag ccgtagcgaa agcgagtctt aatagggcga acaagtcaga tgctgcagac
+      781 ccgaagctaa gtgatctatc catggccaag ttgaaacgcg tgtaatagcg cgtggaggac
+      841 tgaactcgta cccattgaaa cgggttggga tgagctgtgg ataggggtga aaggccaaac
+      901 aaacttagtg atagctggtt ctcttcgaaa tatatttagg tatagcctca agtgataata
+      961 aaagggggta gagccctgat tgggctaggg ctgctcgccg cggtaccaaa ccctatcaaa
+     1021 cttcgaatac cttttatcgt atcttgggag tcaggcggtg ggtgataaaa tcaatcgtca
+     1081 aaaggggaac aacccagact accaaataag gtccctaagt tctattctga gtggaaaaag
+     1141 atgtgtggct actcaaacaa ccaggaggtt ggcttagaag cagccatcct ttaaagaaag
+     1201 cgtaacagct cactggtcta gtggtcatgc gctgaaaata taacggggct aagatagaca
+     1261 ccgaatttgt agattgtgtt aaacacagtg gtagaagagc gttcatacca gcgttgaagg
+     1321 tataccggta aggagtgctg gagcggtatg aagtgagcat gcaggaatga gtaacgataa
+     1381 gatatatgag aattgtatcc gccgtaaatc taaggtttcc tacgcgatgg tcgtcatcgt
+     1441 agggttagtc gggtcctaag ccgagtccga aaggggtagg tgatggcaaa ttggttaata
+     1501 ttccaatacc gactatggag cgtgatgggg ggacgcatag ggttaagcga gctagctgat
+     1561 ggaagcgcta gtctaagggc gtagattgga gggaaggcaa atccacctct gtatttgaaa
+     1621 cccaaacagg ctctttgagt cctttcagga caaagggaga atcgctgata ccgtcgtgcc
+     1681 aagaaaagcc tctaagcata tccatagtcg tccgtaccgc aaaccgacac aggtagatga
+     1741 gatgagtatt ctaaggcgcg tgaaagaact ctggttaagg aactctgcaa actagcaccg
+     1801 taagttcgcg ataaggtgtg ccgcagcaat gcggtctcag caaagagtcc ctcccgactg
+     1861 tttaccaaaa acacagcact ttgccaactc gtaagaggaa gtataaggtg tgacgcctgc
+     1921 ccggtgctcg aaggttaaga ggatgcgtca gtcgcaagat gaagcgttga attgaagccc
+     1981 gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa
+     2041 taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa
+     2101 attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggaaagacc ccgtggacct
+     2161 ttactacaac ttagcactgc taacgggaat atcatgcgca ggataggtgg gaggctttga
+     2221 agtaagggct ttggctctta tggagccatc cttgagatac cacccttgat gtttctgtta
+     2281 gctaactggc ctgtgttatc cacaggcagg acaatgcttg gtgggtagtt tgactggggc
+     2341 ggtcgcctcc taaaaagtaa cggaggcttg caaaggttgg ctcattgcgg ttggaaatcg
+     2401 caagttgagt gtaatggcac aagccagcct gactgtaaga catacaagtc aagcagagac
+     2461 gaaagtcggt catagtgatc cggtggttct gtgtggaagg gccatcgctc aaaggataaa
+     2521 aggtaccccg gggataacag gctgatctcc cccaagagct cacatcgacg gggaggtttg
+     2581 gcacctcgat gtcggctcat cgcatcctgg ggctggagca ggtcccaagg gtatggctgt
+     2641 tcgccattta aagcggtacg cgagctgggt tcagaacgtc gtgagacagt tcggtcccta
+     2701 tctgccgtgg gcgtaggaaa gttgaggaga gctgtcccta gtacgagagg accgggatgg
+     2761 acgtgtcact ggtgcaccag ttgttctgcc aagagcatcg ctgggtagct acacacggat
+     2821 gtgataactg ctgaaagcat ctaagcagga agccaactcc aagataaact ttccctgaag
+     2881 ctcgcacaaa gactatgtgc ttgatagggt agatgtgtaa gtgcagcaat gcgtttagct
+     2941 gactactact aatagagcgt ttggcttgtt ttt
+//
+
+LOCUS       AB088053                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NP1078.
+ACCESSION   AB088053
+VERSION     AB088053.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NP1078"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagtgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 gaatgcaaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagcgctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcaaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactgtgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagtgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tcctttcagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaagttgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctgtccct agtacgagag gaccgggatg
+     2761 gacgtgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agcgcagcaa tgcgtttagc
+     2941 tgactactac taatagagcg tttggcttgt tttt
+//
+
+LOCUS       AB088052                2973 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:HP1281.
+ACCESSION   AB088052
+VERSION     AB088052.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2973)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2973
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HP1281"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2973
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga ataagtcaga tgctgcagac
+      781 ccgaagctaa gtgatctatc catggccaag ttgaaacgcg tgtaatagtg cgtggaggac
+      841 tgaactcgta cccattgaaa cgggttggga tgagctgtgg ataggggtga aaggccaaac
+      901 aaacttagtg atagctggtt ctcttcgaaa tatatttagg tatagcctca agtgataata
+      961 aaagggggta gagctctgat tgggctaggg ctgctcgccg cggtaccaaa ccctatcaaa
+     1021 cttcaaatac cttttatcgt atcttgggag tcaggcggtg ggtgataaaa tcaatcgtca
+     1081 aaaggggaac aacccagact accaaataag gtccctaagt tctattctga gtggaaaaag
+     1141 atgtgtggct actcaaacaa ccaggaggtt ggcttagaag cagccatcct ttaaagaaag
+     1201 cgtaacagct cactggtcta gtggtcatgc gctgaaaata taacggggct aagatagaca
+     1261 ccgaatttgt agattgtgtt aaacacagtg gtagaagagc gttcatacca gcgttgaagg
+     1321 tataccggta aggagtgctg gagcggtatg aagtgagcat gcaggaatga gtaacgataa
+     1381 gatatatgag aattgtatcc gccgtaaatc taaggtttcc tacgcgatgg tcgtcatcgt
+     1441 agggttagtc gggtcctaag ccgagtccga aaggggtagg tgatggcaaa ttggttaata
+     1501 ttccaatacc gactatggag cgtgatgggg ggacgcatag ggttaagcga gctagctgat
+     1561 ggaagcgcta gtctaagggc gtagattgga gggaaggcaa atccacctct gtatttgaaa
+     1621 cccaaacagg ctctttgagt cctttcagga caaagggaga atcgctgata ccgtcgtgcc
+     1681 aagaaaagcc tctaagcata tccatagtcg tccgtaccgc aaaccgacac aggtagatga
+     1741 gatgagtatt ctaaggcgcg tgaaagaact ctggttaagg aactctgcaa actagcaccg
+     1801 taagttcgcg ataaggtgtg ccgcagcaat gcggtctcag caaagagtcc ctcccgactg
+     1861 tttaccaaaa acacagcact ttgccaactc gtaagaggaa gtataaggtg tgacgcctgc
+     1921 ccggtgctcg aaggttaaga ggatgcgtca gtcgcaagat gaagcgttga attgaagccc
+     1981 gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa
+     2041 taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa
+     2101 attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggaaagacc ccgtggacct
+     2161 ttactacaac ttagcactgc taacgggaat atcatgtgca ggataggtgg gaggctttga
+     2221 agtaagggct ttggctctta tggagccatc cttgagatac cacccttgat gtttctgtta
+     2281 gctaactggc ctgtgttatc cacaggcagg acaatgcttg gtgggtagtt tgactggggc
+     2341 ggtcgcctcc taaaaagtaa cggaggcttg caaaggttgg ctcattgcgg ttggaaatcg
+     2401 caaattgagt gtaatggcac aagccagcct gactgtaaga catacaagtc aagcagagac
+     2461 gaaagtcggt catagtgatc cggtggttct gtgtggaagg gccatcgctc aaaggataaa
+     2521 aggtaccccg gggataacag gctgatctcc cccaagagct cacatcgacg gggaggtttg
+     2581 gcacctcgat gtcggctcat cgcatcctgg ggctggagca ggtcccaagg gtatggctgt
+     2641 tcgccattta aagcggtacg cgagctgggt tcagaacgtc gtgagacagt tcggtcccta
+     2701 tctgccgtgg gcgtaggaaa gttgaggaga gctgtcccta gtacgagagg accgggatgg
+     2761 acgtgtcact ggtgcaccag ttgttctgcc aagagcatcg ctgggtagct acacacggat
+     2821 gtgataactg ctgaaagcat ctaagcagga agccaactcc aagataaact ttccctgaag
+     2881 ctcgcacaaa gactatgtgc ttgatagggt agatgtgtaa gcgcagtaat gcgtttagct
+     2941 gactactact aatagagcgt ttggcttgtt ttt
+//
+
+LOCUS       AB088051                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:T817.
+ACCESSION   AB088051
+VERSION     AB088051.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="T817"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagtagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 gaatgcgaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagcactga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcaaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tcctttcagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaatgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaggggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaagttgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctatccct agtacgagag gaccgggatg
+     2761 gacgtgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agcgtagcaa tgcgtttagc
+     2941 tgactactac taatagagcg tttggcttgt tttt
+//
+
+LOCUS       AB088050                2975 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:273.
+ACCESSION   AB088050
+VERSION     AB088050.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2975)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2975
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="273"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2975
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgtttga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttagttactc
+      241 taatttagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccacaagaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttctt aggtagcagg atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc cggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg atttagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagcactga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcaaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggtaa attggttaat
+     1501 attccaatac cgacttatgg agcgtgatgg ggggacgcat agggttaagc gagctagctg
+     1561 atggaagcgc tagtctaagg gcgtagattg gagggaaggc aaatccacct ctgtatttga
+     1621 aacccaaaca ggctctttga gtccttttag gacaaaggga gaatcgctga taccgtcgtg
+     1681 ccaagaaaag cctctaagca tatccatagt cgtccgtacc gcaaaccgac acaggtagat
+     1741 gagatgagta ttctaaggcg cgtgaaagaa ctctggttaa ggaactctgc aaactagcac
+     1801 cgtaagttcg cgataaggtg tgccgcagca atgcggtctc agcaaagagt ccctcccgac
+     1861 tgtttaccaa aaacacagca ctttgccaac tcgtaagagg aagtataagg tgtgacgcct
+     1921 gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc
+     1981 ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta
+     2041 aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+     2101 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtggac
+     2161 ctttactaca acttagcact gctaacggga atatcatgcg caggataggt gggaggcttt
+     2221 gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg atgtttctgt
+     2281 tagctaactg gcctgtgtta tccacaggca ggacaatgct tggtgggtag tttgactggg
+     2341 gcggtcgcct cctaaaaagt aacggaggct tgcaaaggtt ggctcattgc ggttggaaat
+     2401 cgcaagttga gtgtaatggc acaagccagc ctgactgtaa gacatacaag tcaagcagag
+     2461 acgaaagtcg gtcatagtga tccggtggtt ctgtgtggaa gggccatcgc tcaaaggata
+     2521 aaaggtaccc cggggataac aggctgatct cccccaagag ctcacatcga cggggaggtt
+     2581 tggcacctcg atgtcggctc atcgcatcct ggggctggag caggtcccaa gggtatggct
+     2641 gttcgccatt taaagcggta cgcgagctgg gttcagaacg tcgtgagaca gttcggtccc
+     2701 tatctgccgt gggcgtagga aagttgagga gagctgtccc tagtacgaga ggaccgggat
+     2761 ggacgtgtca ctggtgcacc agttgttctg ccaagagcat cgctgggtag ctacacacgg
+     2821 atgtgataac tgctgaaagc atctaagcag gaagccaact ccaagataaa ctttccctga
+     2881 agctcgcaca aagactatgt gcttgatagg gtagatgtgt aagcgcagta atgcgtttag
+     2941 ctgactacta ctaatagagc gtttggcttg ttttt
+//
+
+LOCUS       AY056595                1143 bp    DNA     linear   BCT 04-NOV-2001
+DEFINITION  Helicobacter pylori 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AY056595
+VERSION     AY056595.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1143)
+  AUTHORS   Fontana,C., Favaro,M. and Favalli,C.
+  TITLE     New Site of Modification of 23S rRNA Associated with Clarithromycin
+            Resistance of Helicobacter Pylori Clinical Isolates
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1143)
+  AUTHORS   Fontana,C., Favaro,M. and Favalli,C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-SEP-2001) Experimental Medicine and Biochemical
+            Sciences, University of Tor Vergata, Via di Tor Vergata 135, Rome,
+            RM 00133, Italy
+FEATURES             Location/Qualifiers
+     source          1..1143
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+     rRNA            <1..>1143
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtcgtgccaa gaaaagtctc taagcatatc catagtcgtc cgtaccgcaa accgacacag
+       61 gtagatgaga tgagtaatct aaggcgcgtg aaagaactct ggttaaggaa ctctgcaaac
+      121 tagcaccgta agttcgcgat aaggtgtgcc acagcgatgt ggtctcagca aagagtccct
+      181 cccgactgtt taccaaaaac acagcacttt gccaactcgt aagaggaagt ataaggtgtg
+      241 acgcctgccc ggtgctcgaa ggttaagagg atgcgtcagt cgcaagatga agcgttgaat
+      301 tgaagcccga gtaaacggcg gccgtaacta taacggtcct aaggtagcga aattccttgt
+      361 cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc aaccagagat
+      421 tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg gaaagacccc
+      481 gtggaccttt actacaactt agcactgcta atgggaatat catgcgcagg ataggtggga
+      541 ggctttgaag taagggcttt ggctcttatg gagccatcct tgagatacca cccttgatgt
+      601 ttctgttagc taactggcct gtgttatcca caggcaggac aatgcttggt gggtagtttg
+      661 actggggcgg tcgcctccta aaaagtaacg gaggcttgca aaggttggct cattgcggtt
+      721 ggaaatcgca agttgagtgt aatggcacaa gccagcctga ctgtaagaca tacaagtcaa
+      781 gcagagacga aagtcggtca tagtgatccg gtggttctgt gtggaagggc catcgctcaa
+      841 aggataaaag gtaccccggg gataacaggc tgatctcccc caagagctca gatcgacggg
+      901 gaggtttggc acctcgatgt cggctcatcg catcctgggg ctggagcagg tcccaagggt
+      961 atggctgttc gccatttaaa gcggtacgcg agctgggttc agaacgtcgt gagacagttc
+     1021 ggtccctatc tgccgtgggc gcaggaaagt tgaggagagc tgtccctagt acgagaggac
+     1081 cgggatggac gtgtcactgg tgcaccagtt gttctgccaa gagcatcgct gggtagctac
+     1141 aca
+//
+
+LOCUS       AB041502                 178 bp    DNA     linear   BCT 18-APR-2000
+DEFINITION  Helicobacter pylori gene for 23S rRNA, partial sequence,
+            strain:MHP-003.
+ACCESSION   AB041502
+VERSION     AB041502.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Partial nucleotide sequence of the 23S rRNA gene of H.pylori
+  JOURNAL   Published Only in Database (2000)
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-APR-2000) Shigenobu Takayama, St Marianna University
+            Yokohamashi Seibu Hospital, Division of Laboratory Research; 1197-1
+            Yazashi Asahiku, Yokohama, Kanagawa 241-0811, Japan
+            (E-mail:stakayam@mb.kcom.ne.jp, Tel:81-45-366-1111(ex.3352),
+            Fax:81-45-366-1190)
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="MHP-003"
+                     /db_xref="taxon:210"
+                     /note="isolate with the point mutation of A2144G on the
+                     23S rRNA gene from a patient who failed the eradication
+                     therapy by the treatment with AMPC, CAM and PPI."
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc
+       61 ggcaagacgg agagaccccg tggaccttta ctacaactta gcactgctaa cgggaatacc
+      121 atgcgcagga taggtgggag gctttgaagt aagggctttg gctcttatgg agtcatcc
+//
+
+LOCUS       AB041501                 178 bp    DNA     linear   BCT 18-APR-2000
+DEFINITION  Helicobacter pylori gene for 23S rRNA, partial sequence,
+            strain:MHP-002.
+ACCESSION   AB041501
+VERSION     AB041501.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Partial nucleotide sequence of the 23S rRNA gene of H.pylori
+  JOURNAL   Published Only in Database (2000)
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-APR-2000) Shigenobu Takayama, St Marianna University
+            Yokohamashi Seibu Hospital, Division of Laboratory Research; 1197-1
+            Yazashi Asahiku, Yokohama, Kanagawa 241-0811, Japan
+            (E-mail:stakayam@mb.kcom.ne.jp, Tel:81-45-366-1111(ex.3352),
+            Fax:81-45-366-1190)
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="MHP-002"
+                     /db_xref="taxon:210"
+                     /note="isolate with the point mutation of A2143G on the
+                     23S rRNA gene from a patient who failed the eradication
+                     therapy by the treatment with AMPC, CAM and PPI."
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc
+       61 ggcaagacgg gaagaccccg tggaccttta ctacaactta gcactgctaa cgggaatacc
+      121 atgcgcagga taggtgggag gctttgaagt aagggctttg gctcttatgg agtcatcc
+//
+
+LOCUS       AB041500                 178 bp    DNA     linear   BCT 18-APR-2000
+DEFINITION  Helicobacter pylori gene for 23S rRNA, partial sequence,
+            strain:MHP-001.
+ACCESSION   AB041500
+VERSION     AB041500.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Partial nucleotide sequence of the 23S rRNA gene of H.pylori
+  JOURNAL   Published Only in Database (2000)
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Takayama,S. and Suga,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-APR-2000) Shigenobu Takayama, St Marianna University
+            Yokohamashi Seibu Hospital, Division of Laboratory Research; 1197-1
+            Yazashi Asahiku, Yokohama, Kanagawa 241-0811, Japan
+            (E-mail:stakayam@mb.kcom.ne.jp, Tel:81-45-366-1111(ex.3352),
+            Fax:81-45-366-1190)
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="MHP-001"
+                     /db_xref="taxon:210"
+                     /note="isolate from a patient who succeeded the
+                     eradication therapy by the treatment with AMPC, CAM and
+                     PPI."
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc
+       61 ggcaagacgg aaagaccccg tggaccttta ctacaactta gcactgctaa cgggaatatc
+      121 atgcgcagga taggtgggag gctttgaagt aagggctttg gctcttatgg agtcatcc
+//
+

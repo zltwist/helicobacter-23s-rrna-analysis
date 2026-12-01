@@ -91,10 +91,10 @@ data bersifat convenience sample dan bias publikasi/negara/tahun.
 ## Sumber data dan reproducibility
 
 Sumber primer sekuens adalah NCBI Nucleotide/GenBank melalui Entrez E-utilities.
-Query, tanggal pengambilan, accession, sekuens yang dianalisis, referensi, dan
-pengaturan analisis disimpan. Batch GenBank mentah selain record referensi
-tidak disertakan pada repository; pipeline dapat mengambil ulang data melalui
-Entrez. Cache lokal mencegah pengunduhan ulang kecuali `REFRESH_NCBI = True`.
+Query, tanggal pengambilan, accession, record GenBank mentah, sekuens yang
+dianalisis, referensi, dan pengaturan analisis disertakan untuk dokumentasi
+dataset. Cache lokal mencegah pengunduhan ulang kecuali
+`REFRESH_NCBI = True`.
 
 Lihat `references/primary_references.md` untuk sumber ilmiah, DOI, serta
 tautan rekaman NCBI yang digunakan.

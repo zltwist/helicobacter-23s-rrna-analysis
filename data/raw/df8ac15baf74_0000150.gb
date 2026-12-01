@@ -1,0 +1,2600 @@
+LOCUS       PX829956                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-A90 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829956
+VERSION     PX829956.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-A90"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="02-Sep-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829955                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-A95 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829955
+VERSION     PX829955.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-A95"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="04-Sep-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagcg ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829954                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-A96 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829954
+VERSION     PX829954.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-A96"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="04-Sep-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829953                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-A97 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829953
+VERSION     PX829953.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-A97"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="05-Sep-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829952                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-A98 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829952
+VERSION     PX829952.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-A98"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="06-Sep-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829951                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B10 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829951
+VERSION     PX829951.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B10"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="16-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829950                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B12 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829950
+VERSION     PX829950.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B12"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="19-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagt
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829949                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B13 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829949
+VERSION     PX829949.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B13"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="30-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggctg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829948                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B17 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829948
+VERSION     PX829948.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B17"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="10-May-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829947                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829947
+VERSION     PX829947.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B2"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="23-Feb-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829946                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B25 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829946
+VERSION     PX829946.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B25"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="24-Jul-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaatcgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagatccag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829945                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B28 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829945
+VERSION     PX829945.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B28"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="26-Jul-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829944                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B29 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829944
+VERSION     PX829944.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B29"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="26-Jul-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggtctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829943                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B30 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829943
+VERSION     PX829943.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B30"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="05-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggttttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829942                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B3 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829942
+VERSION     PX829942.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B3"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="23-Feb-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829941                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B39 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829941
+VERSION     PX829941.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B39"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="09-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829940                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B42 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829940
+VERSION     PX829940.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B42"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="11-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829939                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B43 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829939
+VERSION     PX829939.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B43"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="11-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagt
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829938                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B45 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829938
+VERSION     PX829938.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B45"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="11-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829937                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B46 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829937
+VERSION     PX829937.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B46"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="12-Oct-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829936                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B54 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829936
+VERSION     PX829936.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B54"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="15-Nov-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829935                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B6 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829935
+VERSION     PX829935.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B6"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="01-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagt
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829934                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B8 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829934
+VERSION     PX829934.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B8"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="03-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829933                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-B9 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829933
+VERSION     PX829933.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-B9"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Kunming"
+                     /collection_date="16-Apr-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tgacctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829932                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F102 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829932
+VERSION     PX829932.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F102"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="07-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829931                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F112 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829931
+VERSION     PX829931.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F112"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="10-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829930                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F119 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829930
+VERSION     PX829930.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F119"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="08-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829929                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F121 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829929
+VERSION     PX829929.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F121"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="07-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829928                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F12 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829928
+VERSION     PX829928.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F12"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="04-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829927                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F132 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829927
+VERSION     PX829927.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F132"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="07-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829926                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F137 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829926
+VERSION     PX829926.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F137"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="07-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829925                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F140 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829925
+VERSION     PX829925.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F140"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="07-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829924                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F142 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829924
+VERSION     PX829924.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F142"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="08-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829923                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F14 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829923
+VERSION     PX829923.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F14"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="03-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt catccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829922                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F144 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829922
+VERSION     PX829922.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F144"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="08-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829921                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F146 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829921
+VERSION     PX829921.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F146"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="08-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829920                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F16 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829920
+VERSION     PX829920.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F16"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="03-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829919                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F166 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829919
+VERSION     PX829919.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F166"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="09-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacgggaa gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtagg ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829918                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F169 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829918
+VERSION     PX829918.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F169"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="09-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt catccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829917                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F171 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829917
+VERSION     PX829917.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F171"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="09-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829916                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F172 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829916
+VERSION     PX829916.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F172"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="09-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829915                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F17 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829915
+VERSION     PX829915.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F17"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="03-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagt
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829914                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F176 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829914
+VERSION     PX829914.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F176"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="10-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829913                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F178 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829913
+VERSION     PX829913.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F178"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="09-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829912                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F180 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829912
+VERSION     PX829912.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F180"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="10-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgttttt gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829911                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F18 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829911
+VERSION     PX829911.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F18"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="05-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaga gaccccgtgg acctttacta caacttagca ctgctaatgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcttgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829910                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F183 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829910
+VERSION     PX829910.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F183"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="10-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aataggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829909                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F184 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829909
+VERSION     PX829909.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F184"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="10-Dec-2024"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829908                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F199 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829908
+VERSION     PX829908.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F199"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="14-Jan-2025"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+
+LOCUS       PX829907                 441 bp    DNA     linear   ENV 11-JAN-2026
+DEFINITION  Helicobacter pylori isolate Hp-F209 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   PX829907
+VERSION     PX829907.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Helicobacter pylori Genotypes, Virulence and Antibiotic Resistance
+            Patterns among Gastric Diseases outpatients in Representative
+            Urban-rural areas of Yunnan, China
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 441)
+  AUTHORS   Li,x.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-JAN-2026) School of Basic Medical Sciences, Kunming
+            Medical University, No. 1168, Chunrong West Road, Yuhua
+            Subdistrict, Chenggong District, Kunming, Yunnan 650500, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..441
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Hp-F209"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /geo_loc_name="China: Yunnan, Fengqing"
+                     /collection_date="14-Jan-2025"
+                     /collected_by="Kunming Medical University"
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>441
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 actcgtaaga ggaagtataa ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc
+       61 gtcagtcgca agatgaagcg ttgaattgaa gcccgagtaa acggcggccg taactataac
+      121 ggtcctaagg tagcgaaatt ccttgtcggt taaataccga cctgcatgaa tggcgtaacg
+      181 agatgggagc tgtctcaacc agagattcag tgaaattgta gtggaggtga aaattcctcc
+      241 tacccgcggc aagacggaaa gaccccgtgg acctttacta caacttagca ctgctaacgg
+      301 gaatatcatg cgcaggatag gtgggaggct ttgaagtaag ggctttggct cttatggagc
+      361 catccttgag ataccaccct tgatgtttct gttagctaac tggcctgtgt tatccacagg
+      421 caggacaatg cttggtgggt a
+//
+

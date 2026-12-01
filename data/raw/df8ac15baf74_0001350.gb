@@ -1,0 +1,2685 @@
+LOCUS       FJ527509                 670 bp    DNA     linear   BCT 29-DEC-2009
+DEFINITION  Helicobacter pylori strain Hpuae-5 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ527509
+VERSION     FJ527509.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 670)
+  AUTHORS   Al-Tayyari,W.A., Al-Khajah,A.S. and Al-Faresi,M.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-DEC-2008) Molecular Biology, UAE University, Al-Ain,
+            United Arab Emirates
+FEATURES             Location/Qualifiers
+     source          1..670
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hpuae-5"
+                     /db_xref="taxon:210"
+     rRNA            <1..>670
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggttatatt ccaataccga ctatggagcg tgatgggggg acgcataggg ttaagcgagc
+       61 tagctgatgg aagcgctagt ctaagggcgt agattggagg gaaggcaaat ccacctctgt
+      121 atttgaaacc caaacaggct ctttgagtcc ttttaggaca aagggagaat cgctgatacc
+      181 gtcgtgccaa gaaaagcctc taagcatatc catagtcgtc cgtaccgcaa accgacacag
+      241 gtagatgaga tgagtattct aaggcgcgtg aaagaactct ggttaaggaa ctctgcaaac
+      301 tagcaccgta agttcgcgat aaggtgtgcc acagcgatgt ggtctcagca aagagtccct
+      361 cccgactgtt taccaaaaac acagcacttt gccaactcgt aagaggaagt ataaggtgtg
+      421 acgcctgccc ggtgctcgaa ggttaagagg atgcgtcagt cgcaagatga agcgttgaat
+      481 tgaagcccga gtaaacggcg gccgtaacta taacggtcct aaggtagcga aattccttgt
+      541 cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc aaccagagat
+      601 tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg gaaagacccc
+      661 gtggaccttt
+//
+
+LOCUS       FJ527508                 668 bp    DNA     linear   BCT 29-DEC-2009
+DEFINITION  Helicobacter pylori strain Hpuae-2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ527508
+VERSION     FJ527508.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 668)
+  AUTHORS   Al-Tayyari,W.A., Al-Khajah,A.S. and Al-Faresi,M.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-DEC-2008) Molecular Biology, UAE University, Al-Ain,
+            United Arab Emirates
+FEATURES             Location/Qualifiers
+     source          1..668
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hpuae-2"
+                     /db_xref="taxon:210"
+     rRNA            <1..>668
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggttatatc cataccgact atggagcgtg atggggggac gcatagggtt aagcgagcta
+       61 gctgatggaa tagctagtct aagggcgtag attggaggga aggcaaatcc acctctgtat
+      121 ttgaaaccca aacaggctct ttgagtcctt ttaggacaaa gggagaatcg ctgataccgt
+      181 cgtgccaaga aaagcctcta agcatatcca tagtcgtccg taccgcaaac cgacacaggt
+      241 agatgagatg agtattctaa ggcgcgtgaa agaactctgg ttaaggaact ctgcaaacta
+      301 gcaccgtaag ttcgcgataa ggtgtgccgc agcaatgcgg tctcagcaaa gagtccctcc
+      361 cgactgttta ccaaaaacac agcactttgc caactcgtaa gaggaagtat aaggtgtgac
+      421 gcctgcccgg tgctcgaagg ttaagaggat gcgtcagtcg caagatgaag cgttgaattg
+      481 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+      541 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      601 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      661 ggaccttt
+//
+
+LOCUS       FJ527507                 669 bp    DNA     linear   BCT 29-DEC-2009
+DEFINITION  Helicobacter pylori strain Hpuae-20 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ527507
+VERSION     FJ527507.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 669)
+  AUTHORS   Al-Tayyari,W.A., Al-Khajah,A.S. and Al-Faresi,M.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-DEC-2008) Molecular Biology, UAE University, Al-Ain,
+            United Arab Emirates
+FEATURES             Location/Qualifiers
+     source          1..669
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hpuae-20"
+                     /db_xref="taxon:210"
+     rRNA            <1..>669
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggttatatt ccataccgac tatggagcgt gatgggggga cgcatagggt taagcgagct
+       61 agctgatgga agcgctagtc taagggcgta gattggaggg aaggcaaatc cacctctgta
+      121 tttgaaaccc aaacaggctc tttgagtcct tttaggacaa agggagaatc gctgataccg
+      181 tcgtgccaag aaaagcctct aagcatatcc atagtcgtcc gtaccgcaaa ccgacacagg
+      241 tagatgagat gagtattcta aggcgcgtga aagaactctg gttaaggaac tctgcaaact
+      301 agcaccgtaa gttcgcgata aggtgtgccg cagcaatgcg gtctcagcaa agagtccctc
+      361 ccgactgttt accaaaaaca cagcactttg ccaactcgta agaggaagta taaggtgtga
+      421 cgcctgcccg gtgctcgaag gttaagagga tgcgtcagtc gcaagatgaa gcgttgaatt
+      481 gaagcccgag taaacggcgg ccgtaactat aacggtccta aggtagcgaa attccttgtc
+      541 ggttaaatac cgacctgcat gaatggcgta acgagatggg agctgtctca accagagatt
+      601 cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc ggcaagacgg aaagaccccg
+      661 tggaccttt
+//
+
+LOCUS       FJ527506                 668 bp    DNA     linear   BCT 29-DEC-2009
+DEFINITION  Helicobacter pylori strain Hpuae-10 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ527506
+VERSION     FJ527506.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 668)
+  AUTHORS   Al-Tayyari,W.A., Al-Khajah,A.S. and Al-Faresi,M.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-DEC-2008) Molecular Biology, UAE University, Al-Ain,
+            United Arab Emirates
+FEATURES             Location/Qualifiers
+     source          1..668
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hpuae-10"
+                     /db_xref="taxon:210"
+     rRNA            <1..>668
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggttaattc cataccgact atggagcgtg atggggggac gcatagggtt aagcgagcta
+       61 gctgatggaa gcgctagtct aagggcgtag attggaggga aggcaaatcc acctctgtat
+      121 ttgaaaccca aacaggctct ttgagtcctt ttaggacaaa gggagaatcg ctgataccgt
+      181 cgtgccaaga aaagcctcta agcatatcca tagtcgtccg taccgcaaac cgacacaggt
+      241 agatgagatg agtattctaa ggcgcgtgaa agaactctgg ttaaggaact ctgcaaacta
+      301 gcaccgtaag ttcgcgataa ggtgtgccac agcgatgtgg tctcagcaaa gagtccctcc
+      361 cgactgttta ccaaaaacac agcactttgc caactcgtaa gaggaagtat aaggtgtgac
+      421 gcctgcccgg tgctcgaagg ttaagaggat gcgtcagtcg caagatgaag cgttgaattg
+      481 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+      541 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      601 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacggg aagaccccgt
+      661 ggaccttt
+//
+
+LOCUS       FJ527505                 670 bp    DNA     linear   BCT 29-DEC-2009
+DEFINITION  Helicobacter pylori strain Hpuae-17 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   FJ527505
+VERSION     FJ527505.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 670)
+  AUTHORS   Al-Tayyari,W.A., Al-Khajah,A.S. and Al-Faresi,M.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-DEC-2008) Molecular Biology, UAE University, Al-Ain,
+            United Arab Emirates
+FEATURES             Location/Qualifiers
+     source          1..670
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hpuae-17"
+                     /db_xref="taxon:210"
+     rRNA            <1..>670
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggttatatt ccaataccga ctatggagcg tgatgggggg acgcataggg ttaagcgagc
+       61 tagctgatgg aatagctagt ctaagggcgt agattggagg gaaggcaaat ccacctctgt
+      121 atttgaaacc caaacaggct ttttgagtcc ttttaggaca aagggagaat cgctgatacc
+      181 gtcgtgccaa gaaaagcctc taagcatatc catagttgtc cgtaccgcaa accgacacag
+      241 gtagatgaga tgagtattct aaggcgcgtg aaagaactct ggttaaggaa ctctgcaaac
+      301 tagcaccgta agttcgcgat aaggtgtgcc gcagcaatgc ggtctcagca aagagtccct
+      361 cccgactgtt taccaaaaac acagcacttt gccaactcgt aagaggaagt ataaggtgtg
+      421 acgcctgccc ggtgctcgaa ggttaagagg atgcgtcagt cgcaagatga agcgttgaat
+      481 tgaagcccga gtaaacggcg gccgtaacta taacggtcct aaggtagcga aattccttgt
+      541 cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc aaccagagat
+      601 tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg gagagacccc
+      661 gtggaccttt
+//
+
+LOCUS       AY598847                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DM26BR 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598847
+VERSION     AY598847.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DM26BR"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (transformant)
+                     (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598846                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain GJ50 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598846
+VERSION     AY598846.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="GJ50"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598845                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain Gj48 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598845
+VERSION     AY598845.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Gj48"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598844                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH142 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598844
+VERSION     AY598844.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH142"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598843                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH64 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598843
+VERSION     AY598843.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH64"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598842                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH51 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598842
+VERSION     AY598842.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH51"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598841                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH218 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598841
+VERSION     AY598841.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH218"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 2 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598840                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DM13B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598840
+VERSION     AY598840.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DM13B"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 2 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598839                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain Gj29 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598839
+VERSION     AY598839.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Gj29"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 2 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598838                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH181 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598838
+VERSION     AY598838.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH181"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 2 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598837                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain Gj49 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598837
+VERSION     AY598837.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Gj49"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 1 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598836                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DM1A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598836
+VERSION     AY598836.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DM1A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 1 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagca
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598835                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH182 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598835
+VERSION     AY598835.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH182"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin resistant strain (MIC, 1 mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaacggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598834                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DH36 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598834
+VERSION     AY598834.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DH36"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin susceptible strain (MIC, <0.125
+                     mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaatggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598833                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DM19B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598833
+VERSION     AY598833.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DM19B"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin susceptible strain (MIC, <0.125
+                     mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccgcagcg
+      181 atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaatggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       AY598832                1200 bp    DNA     linear   BCT 26-AUG-2004
+DEFINITION  Helicobacter pylori strain DM26B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY598832
+VERSION     AY598832.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.M. and Rahman,M.
+  TITLE     T2182C mutation in 23S rRNA is associated with clarithromycin
+            resistance in Helicobacter pylori isolates obtained in Bangladesh
+  JOURNAL   Antimicrob. Agents Chemother. 48 (9), 3567-3569 (2004)
+   PUBMED   15328128
+REFERENCE   2  (bases 1 to 1200)
+  AUTHORS   Khan,R., Nahar,S., Sultana,J., Ahmad,M.Mashhud. and Rahman,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-APR-2004) Laboratry Sciences Division, International
+            Centre for Diarrhoeal Disease Research, Mohakhali, Dhaka, Dhaka
+            1212, Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..1200
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="DM26B"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Bangladesh"
+                     /note="clarithromycin susceptible strain (MIC, <0.125
+                     mg/L)"
+     rRNA            <1..>1200
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca tatccatagt
+       61 cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg cgtgaaagaa
+      121 ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg tgccacagcg
+      181 atgtggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca ctttgccaac
+      241 tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt
+      301 cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta actataacgg
+      361 tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag
+      421 atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa attcctccta
+      481 cccgcggcaa gacggaaaga ccccgtggac ctttactaca acttagcact gctaatggga
+      541 atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttggctct tatggagcca
+      601 tccttgagat accacccttg atgtttctgt tagctaactg gcctgtgtta tccacaggca
+      661 ggacaatgct tggtgggtag tttgactggg gcggtcgcct cctaaaaagt aacggaggct
+      721 tgcaaaggtt ggctcattgc ggttggaaat cgcaagttga gtgtaatggc acaagccagc
+      781 ctgactgtaa gacatacaag tcaagcagag acgaaagtcg gtcatagtga tccggtggtt
+      841 ctgtgtggaa gggccatcgc tcaaaggata aaaggtaccc cggggataac aggctgatct
+      901 cccccaagag ctcacatcga cggggaggtt tggcacctcg atgtcggctc atcgcatcct
+      961 ggggctggag caggtcccaa gggtatggct gttcgccatt taaagcggta cgcgagctgg
+     1021 gttcagaacg tcgtgagaca gttcggtccc tatctgccgt gggcgtagga aagttgagga
+     1081 gagctgtccc tagtacgaga ggaccgggat ggacgtgtca ctggtgcacc agttgttctg
+     1141 ccaagagcat cgctgggtag ctacacacgg atgtgataac tgctgaaagc atctaagcag
+//
+
+LOCUS       DQ168448                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S139A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168448
+VERSION     DQ168448.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S139A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin-sensitive (MIC, <0.016 mg/L);
+                     clinical isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggaaag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       DQ168447                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S197A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168447
+VERSION     DQ168447.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S197A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin-resistant (MIC, >256 mg/L); clinical
+                     isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggagag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       DQ168446                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S191A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168446
+VERSION     DQ168446.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S191A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin-resistant (MIC, >256 mg/L); clinical
+                     isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggagag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       DQ168445                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S164A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168445
+VERSION     DQ168445.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S164A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin-resistant (MIC, >256 mg/L); clinical
+                     isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggagag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       DQ168444                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S152A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168444
+VERSION     DQ168444.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S152A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin resistant (MIC, >256 mg/L); clinical
+                     isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggagag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       DQ168443                 378 bp    DNA     linear   BCT 01-SEP-2006
+DEFINITION  Helicobacter pylori strain S85A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   DQ168443
+VERSION     DQ168443.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Molecular Characterization of clarithromycin-Resistant Helicobacter
+            pylori Isolates in Japan
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 378)
+  AUTHORS   Khan,R., Matsui,H. and Onji,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-AUG-2005) Laboratory Sciences Division, ICDDR, B:
+            Centre for Health and Population Research, Mohakhali, Dhaka 1212,
+            Bangladesh
+FEATURES             Location/Qualifiers
+     source          1..378
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="S85A"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="clarithromycin-resistant (MIC, 32 mg/L); clinical
+                     isolate"
+     rRNA            <1..>378
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggagag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaa
+//
+
+LOCUS       AJ512509                 267 bp    DNA     linear   BCT 31-MAY-2005
+DEFINITION  Helicobacter pylori 23S rRNA gene.
+ACCESSION   AJ512509
+VERSION     AJ512509.1
+KEYWORDS    23S ribosomal RNA; 23S rRNA gene.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Menard,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, FRANCE
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+     gene            <1..>267
+                     /gene="23S rRNA"
+     rRNA            <1..>267
+                     /gene="23S rRNA"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AJ512508                 267 bp    DNA     linear   BCT 31-MAY-2005
+DEFINITION  Helicobacter pylori 23S rRNA gene, strain 677.
+ACCESSION   AJ512508
+VERSION     AJ512508.1
+KEYWORDS    23S ribosomal RNA; 23S rRNA gene.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Menard,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, FRANCE
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="677"
+                     /db_xref="taxon:210"
+     gene            <1..>267
+                     /gene="23S rRNA"
+     rRNA            <1..>267
+                     /gene="23S rRNA"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AJ512507                 267 bp    DNA     linear   BCT 31-MAY-2005
+DEFINITION  Helicobacter pylori 23S rRNA gene, strain 683.
+ACCESSION   AJ512507
+VERSION     AJ512507.1
+KEYWORDS    23S ribosomal RNA; 23S rRNA gene.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Menard,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, FRANCE
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="683"
+                     /db_xref="taxon:210"
+     gene            <1..>267
+                     /gene="23S rRNA"
+     rRNA            <1..>267
+                     /gene="23S rRNA"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac gggaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AJ512506                 267 bp    DNA     linear   BCT 31-MAY-2005
+DEFINITION  Helicobacter pylori 23S rRNA gene, strain 825.
+ACCESSION   AJ512506
+VERSION     AJ512506.1
+KEYWORDS    23S ribosomal RNA; 23S rRNA gene.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Menard,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, FRANCE
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="825"
+                     /db_xref="taxon:210"
+     gene            <1..>267
+                     /gene="23S rRNA"
+     rRNA            <1..>267
+                     /gene="23S rRNA"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggcaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AJ512505                 415 bp    DNA     linear   BCT 31-MAY-2005
+DEFINITION  Helicobacter pylori 23S rRNA gene, strain CIP 101260.
+ACCESSION   AJ512505
+VERSION     AJ512505.1
+KEYWORDS    23S ribosomal RNA; 23S rRNA gene.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 415)
+  AUTHORS   Menard,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, FRANCE
+FEATURES             Location/Qualifiers
+     source          1..415
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="CIP 101260"
+                     /db_xref="taxon:210"
+     gene            <1..>415
+                     /gene="23S rRNA"
+     rRNA            <1..>415
+                     /gene="23S rRNA"
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacgaaaag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaagg gctttggctc ttatggagtc atccttgaga tacca
+//
+
+LOCUS       AY394478                 222 bp    DNA     linear   BCT 26-MAY-2005
+DEFINITION  Helicobacter pylori isolate C51 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY394478
+VERSION     AY394478.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 222)
+  AUTHORS   Rocha,M., Avenaud,P., Menard,A., Le Bail,B., Balabaud,C.,
+            Bioulac-Sage,P., de Magalhaes Queiroz,D.M. and Megraud,F.
+  TITLE     Association of Helicobacter species with hepatitis C cirrhosis with
+            or without hepatocellular carcinoma
+  JOURNAL   Gut 54 (3), 396-401 (2005)
+   PUBMED   15710989
+REFERENCE   2  (bases 1 to 222)
+  AUTHORS   Rocha,M., Avenaud,P., Menard,A., Le Bail,B., Balabaud,C.,
+            Bioulac-Sage,P., de Magalhaes Queiroz,D.M. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-SEP-2003) Laboratoire de Bacteriologie, Universite
+            Victor Segalen Bordeaux 2, 146 rue Leo Saignat, Bordeaux 33076,
+            France
+FEATURES             Location/Qualifiers
+     source          1..222
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="C51"
+                     /isolation_source="liver of patient with cirrhotic
+                     hepatitis C and hepatocellular carcinoma"
+                     /db_xref="taxon:210"
+     rRNA            <1..>222
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcaagatgaa gcgttgaatt gaagcccgag taaacggcgg ccgtaactat aacggtccta
+       61 aggtagcgaa attccttgtc ggttaaatac cgacctgcat gaatggcgta acgagatggg
+      121 agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc
+      181 ggcaagacgg aaagaccccg tggaccttta ctacaactta gc
+//
+
+LOCUS       AY303831                 280 bp    DNA     linear   BCT 02-MAR-2004
+DEFINITION  Helicobacter pylori strain Bz450 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY303831
+VERSION     AY303831.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C., Benvengo,Y.H., Godoy,A.P.,
+            Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Mutations in the 23S rRNA gene are associated with clarithromycin
+            resistance in Helicobacter pylori isolates in Brazil
+  JOURNAL   Ann. Clin. Microbiol. Antimicrob. 2, 11 (2003)
+   PUBMED   14633281
+REFERENCE   2  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C.B., Benvengo,Y.H.B.,
+            Godoy,A.P.O., Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-MAY-2003) Clinical Pharmacology and Gastroenterology
+            Unit, Sao Francisco University Medical School, Av Sao Francisco de
+            Assis, 218 Jd Sao Jose, Braganca Paulista, SP 12916-900, Brazil
+FEATURES             Location/Qualifiers
+     source          1..280
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Bz450"
+                     /db_xref="taxon:210"
+     rRNA            <1..>280
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga
+       61 atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg
+      121 aaaattcctc ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc
+      181 actgctaatg ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc
+      241 tcttatggag ccatccttga gataccaccc ttgatgtttc
+//
+
+LOCUS       AY303830                 280 bp    DNA     linear   BCT 02-MAR-2004
+DEFINITION  Helicobacter pylori strain Bz447 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY303830
+VERSION     AY303830.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C., Benvengo,Y.H., Godoy,A.P.,
+            Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Mutations in the 23S rRNA gene are associated with clarithromycin
+            resistance in Helicobacter pylori isolates in Brazil
+  JOURNAL   Ann. Clin. Microbiol. Antimicrob. 2, 11 (2003)
+   PUBMED   14633281
+REFERENCE   2  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C.B., Benvengo,Y.H.B.,
+            Godoy,A.P.O., Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-MAY-2003) Clinical Pharmacology and Gastroenterology
+            Unit, Sao Francisco University Medical School, Av Sao Francisco de
+            Assis, 218 Jd Sao Jose, Braganca Paulista, SP 12916-900, Brazil
+FEATURES             Location/Qualifiers
+     source          1..280
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Bz447"
+                     /db_xref="taxon:210"
+     rRNA            <1..>280
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga
+       61 atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg
+      121 aaaattcctc ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc
+      181 actgctaatg ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc
+      241 tcttatggag ccatccttga gataccaccc ttgatgtttc
+//
+
+LOCUS       AY303829                 280 bp    DNA     linear   BCT 02-MAR-2004
+DEFINITION  Helicobacter pylori strain BZ440 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   AY303829
+VERSION     AY303829.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C., Benvengo,Y.H., Godoy,A.P.,
+            Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Mutations in the 23S rRNA gene are associated with clarithromycin
+            resistance in Helicobacter pylori isolates in Brazil
+  JOURNAL   Ann. Clin. Microbiol. Antimicrob. 2, 11 (2003)
+   PUBMED   14633281
+REFERENCE   2  (bases 1 to 280)
+  AUTHORS   Ribeiro,M.L., Vitiello,L., Miranda,M.C.B., Benvengo,Y.H.B.,
+            Godoy,A.P.O., Mendonca,S. and Pedrazzoli,J. Jr.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-MAY-2003) Clinical Pharmacology and Gastroenterology
+            Unit, Sao Francisco University Medical School, Av Sao Francisco de
+            Assis, 218 Jd Sao Jose, Braganca Paulista, SP 12916-900, Brazil
+FEATURES             Location/Qualifiers
+     source          1..280
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="BZ440"
+                     /db_xref="taxon:210"
+     rRNA            <1..>280
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg acctgcatga
+       61 atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt agtggaggtg
+      121 aaaattcctc ctacccgcgg caagacggaa agaccccgtg gacctttact acaacttagc
+      181 actgctaatg ggaatatcat gcgcaggata ggtgggaggc tttgaagtaa gggctttggc
+      241 tcttatggag ccatccttga gataccaccc ttgatgtttc
+//
+
+LOCUS       AB162858                2975 bp    DNA     linear   BCT 21-FEB-2004
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NGY186-S.
+ACCESSION   AB162858
+VERSION     AB162858.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Suzuki,S., Kanai,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2975)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-FEB-2004) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2975
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NGY186-S"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin susceptible strain (MIC, <0.25
+                     mg/L)"
+     rRNA            1..2975
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggca
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagct ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcgg tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggtcaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagctctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactcatgg agcgtgatgg ggggacgcat agggttaagc gagctagctg
+     1561 atggaagtgc tagtctaagg gcgtagattg gagggaaggc aaatccacct ctgtatttga
+     1621 aacccaaaca ggctctttga gtcctttcag gacaaaggga gaatcgctga taccgtcgtg
+     1681 ccaagaaaag cctctaagca tatccatagt cgtccgtacc gcaaaccgac acaggtagat
+     1741 gagatgagta ttctaaggcg cgtgaaagaa ctctggttaa ggaactctgc aaactagcac
+     1801 cgtaagttcg cgataaggtg tgccgcagca atgcggtctc agcaaagagt ccctcccgac
+     1861 tgtttaccaa aaacacagca ctttgccaac tcgtaagagg aagtataagg tgtgacgcct
+     1921 gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc
+     1981 ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta
+     2041 aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+     2101 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtggac
+     2161 ctttactaca acttagcact gctaacggga atatcatgtg caggataggt gggaggcttt
+     2221 gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg atgtttctgt
+     2281 tagctaactg gcctgtgtta tccacaggca ggacaatgct tggtgggtag tttgactggg
+     2341 gcggtcgcct cctaaaaagt aacggaggct tgcaaaggtt ggctcattgc ggttggaaat
+     2401 cgcaagttga gtgtaatggc acaagccagc ctgactgtaa gacatacaag tcaagcagag
+     2461 acgaaagtcg gtcatagtga tccggtggtt ctgtgtggaa gggccatcgc tcaaaggata
+     2521 aaaggtaccc cggggataac aggctgatct cccccaagag ctcacatcga cggggaggtt
+     2581 tggcacctcg atgtcggctc atcgcatcct ggggctggag caggtcccaa gggtatggct
+     2641 gttcgccatt taaagcggta cgcgagctgg gttcagaacg tcgtgagaca gttcggtccc
+     2701 tatctgccgt gggcgtagga aagttgagga gagctgtccc tagtacgaga ggaccgggat
+     2761 ggacgtgtca ctggtgcacc agttgttctg ccaagagcat cgctgggtag ctacacacgg
+     2821 atgtgataac tgctgaaagc atctaagcag gaagccaact ccaagataaa ctttccctga
+     2881 agctcgcaca aagactatgt gcttgatagg gtagatgtgt aagcgcagta atgcgtttag
+     2941 ctgactacta ctaatagagc gtttggcttg ttttt
+//
+
+LOCUS       AB088062                2975 bp    DNA     linear   BCT 19-FEB-2004
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NGY186-R.
+ACCESSION   AB088062
+VERSION     AB088062.2
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2975)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+COMMENT     On Feb 18, 2004 this sequence version replaced AB088062.1.
+FEATURES             Location/Qualifiers
+     source          1..2975
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NGY186-R"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 16 mg/L)"
+     rRNA            1..2975
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggca
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagct ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcgg tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggtcaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagctctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactcatgg agcgtgatgg ggggacgcat agggttaagc gagctagctg
+     1561 atggaagtgc tagtctaagg gcgtagattg gagggaaggc aaatccacct ctgtatttga
+     1621 aacccaaaca ggctctttga gtcctttcag gacaaaggga gaatcgctga taccgtcgtg
+     1681 ccaagaaaag cctctaagca tatccatagt cgtccgtacc gcaaaccgac acaggtagat
+     1741 gagatgagta ttctaaggcg cgtgaaagaa ctctggttaa ggaactctgc aaactagcac
+     1801 cgtaagttcg cgataaggtg tgccgcagca atgcggtctc agcaaagagt ccctcccgac
+     1861 tgtttaccaa aaacacagca ctttgccaac tcgtaagagg aagtataagg tgtgacgcct
+     1921 gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc
+     1981 ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta
+     2041 aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+     2101 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggagaga ccccgtggac
+     2161 ctttactaca acttagcact gctaacggga atatcatgtg caggataggt gggaggcttt
+     2221 gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg atgtttctgt
+     2281 tagctaactg gcctgtgtta tccacaggca ggacaatgct tggtgggtag tttgactggg
+     2341 gcggtcgcct cctaaaaagt aacggaggct tgcaaaggtt ggctcattgc ggttggaaat
+     2401 cgcaagttga gtgtaatggc acaagccagc ctgactgtaa gacatacaag tcaagcagag
+     2461 acgaaagtcg gtcatagtga tccggtggtt ctgtgtggaa gggccatcgc tcaaaggata
+     2521 aaaggtaccc cggggataac aggctgatct cccccaagag ctcacatcga cggggaggtt
+     2581 tggcacctcg atgtcggctc atcgcatcct ggggctggag caggtcccaa gggtatggct
+     2641 gttcgccatt taaagcggta cgcgagctgg gttcagaacg tcgtgagaca gttcggtccc
+     2701 tatctgccgt gggcgtagga aagttgagga gagctgtccc tagtacgaga ggaccgggat
+     2761 ggacgtgtca ctggtgcacc agttgttctg ccaagagcat cgctgggtag ctacacacgg
+     2821 atgtgataac tgctgaaagc atctaagcag gaagccaact ccaagataaa ctttccctga
+     2881 agctcgcaca aagactatgt gcttgatagg gtagatgtgt aagcgcagta atgcgtttag
+     2941 ctgactacta ctaatagagc gtttggcttg ttttt
+//
+
+LOCUS       AF550410                 415 bp    DNA     linear   BCT 16-JAN-2003
+DEFINITION  Helicobacter pylori C296A 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AF550410
+VERSION     AF550410.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 415)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 415)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, France
+FEATURES             Location/Qualifiers
+     source          1..415
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="C296A"
+     rRNA            <1..>415
+                     /product="23S ribosomal RNA"
+     variation       296
+                     /note="mutation"
+                     /replace="c"
+ORIGIN      
+        1 tccctcccga ctgtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacgaaaag
+      301 accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaagg gctttggctc ttatggagtc atccttgaga tacca
+//
+
+LOCUS       AF550409                 267 bp    DNA     linear   BCT 16-JAN-2003
+DEFINITION  Helicobacter pylori A214G 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AF550409
+VERSION     AF550409.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, France
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="A214G"
+     rRNA            <1..>267
+                     /product="23S ribosomal RNA"
+     variation       214
+                     /note="mutation"
+                     /replace="a"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AF550408                 267 bp    DNA     linear   BCT 16-JAN-2003
+DEFINITION  Helicobacter pylori A213G 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AF550408
+VERSION     AF550408.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, France
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="A213G"
+     rRNA            <1..>267
+                     /product="23S ribosomal RNA"
+     variation       213
+                     /note="mutation"
+                     /replace="a"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac gggaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AF550407                 267 bp    DNA     linear   BCT 16-JAN-2003
+DEFINITION  Helicobacter pylori A213C 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AF550407
+VERSION     AF550407.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, France
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /clone="A213C"
+     rRNA            <1..>267
+                     /product="23S ribosomal RNA"
+     variation       213
+                     /note="mutation"
+                     /replace="a"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggcaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AF550406                 267 bp    DNA     linear   BCT 16-JAN-2003
+DEFINITION  Helicobacter pylori 23S ribosomal RNA gene, partial sequence.
+ACCESSION   AF550406
+VERSION     AF550406.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Real-time PCR assay for rapid and accurate detection of point
+            mutations conferring resistance to clarithromycin in Helicobacter
+            pylori
+  JOURNAL   J. Clin. Microbiol. 41 (1), 397-402 (2003)
+   PUBMED   12517879
+REFERENCE   2  (bases 1 to 267)
+  AUTHORS   Oleastro,M., Menard,A., Santos,A., Lamouliatte,H., Monteiro,L.,
+            Barthelemy,P. and Megraud,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-OCT-2002) Laboratoire de Bacteriologie, Universite de
+            Bordeaux 2, 146 rue Leo Saignat, Bordeaux Cedex F-33076, France
+FEATURES             Location/Qualifiers
+     source          1..267
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+     rRNA            <1..>267
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+       61 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      121 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      181 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      241 tagcactgct aatgggaata tcatgcg
+//
+
+LOCUS       AB088065                2972 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:462.
+ACCESSION   AB088065
+VERSION     AB088065.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2972)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2972
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="462"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 4 mg/L)"
+     rRNA            1..2972
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttactcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatagagagc aaacctagtg aagtgaaaca tctcagtaac tagaggaaaa gaaatcaacg
+      301 agattcccta agtagtggcg agcgaacggg gaaaagggca aaccgagtgc ttgcattcgg
+      361 ggttgaggac tgcaacagcc aagagaacgc tttagcagag ttacctggaa aggtaagcca
+      421 tagaaagtga tagccttgta tgcgacaagg cgttcttagg tagcaggatc cagagtaggc
+      481 caggacacga gaaatccagg ttgaagccgg ggagaccact ctccaaccct aaatactact
+      541 ctttgagcga tagcgaacaa gtaccgtgag ggaaaggtga aaagaaccgc agtgagcgga
+      601 gtgaaataga acctgaaacc atctgcttac aatcattcag agccctatga tttatcaggg
+      661 tgatggactg ccttttgcat aatgatcctg cgagttgtgg tatctggcaa ggttaagcgg
+      721 atgcgaagcc gtagcgaaag cgagtcttaa tagggcgatc aagtcagatg ctgcagaccc
+      781 gaagctaagt gatctatcca tggtcaagtt gaaacgcgtg taatagcgcg tggaggactg
+      841 aactcgtacc cattgaaacg ggttgggatg agctgtggat aggggtgaaa ggccaaacaa
+      901 acttagtgat agctggttct cttcgaaata tatttaggta tagcctcaag tgataataaa
+      961 agggggtaga gctctgattg ggctagggct gctcgtcgcg gtaccaaacc ctatcaaact
+     1021 tcaaatacct tttatcgtat cttgggagtc aggcggtggg tgataaaatc aatcgtcaaa
+     1081 aggggaacaa cccagactac caaataaggt ccctaagttc tattctgagt ggaaaaagat
+     1141 gtgtggctac tcaaacaacc aggaggttgg cttagaagca gccatccttt aaagaaagcg
+     1201 taacagctca ctggtctagt ggtcatgcgc tgaaaatata acggggctaa gatagacacc
+     1261 gaatttgtag attgtgttaa acacagtggt agaagagcgt tcataccagc attgaaggta
+     1321 taccggtaag gagtgctgga gcggtatgaa gtgagcatgc aggaatgagt aacgataaga
+     1381 tatatgagaa ttgtatccgc cgtaaatcta aggtttccta cgcgatggtc gtcatcgtag
+     1441 ggttagtcgg gtcctaagcc gagtccgaaa ggggtaggtg atggcaaatt ggttaatatt
+     1501 ccaataccga cttatggagc gtgatggggg gacgcatagg gttaagcgag ctagctgatg
+     1561 gaagtgctag tctaagggcg tagattggag ggaaggcaaa tccacctctg tatttgaaac
+     1621 ccaaacaggc tctttgagtc ctttcaggac aaagggagaa tcgctgatac cgtcgtgcca
+     1681 agaaaagcct ctaagcatat ccatagtcgt ccgtaccgca aaccgacaca ggtagatgag
+     1741 atgagtattc taaggcgcgt gaaagaactc tggttaagga actctgcaaa ctagcaccgt
+     1801 aagttcgcga taaggtgtgc cgcagcaatg cggtctcagc aaagagtccc tcccgactgt
+     1861 ttaccaaaaa cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc
+     1921 cggtgctcga aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg
+     1981 agtaaacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat
+     2041 accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa
+     2101 ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt
+     2161 tactacaact tagcactgct aacgggaata tcatgcgcag gataggtggg aggctttgaa
+     2221 gtaagggctt tggctcttat ggagtcatcc ttgagatacc acccttgatg tttctgttag
+     2281 ctaactggcc tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg
+     2341 gtcgcctcct aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaatcgc
+     2401 aagttgagtg taatggcaca agccagcctg actgtaagac atacaagtca agcagagacg
+     2461 aaagtcggtc atagtgatcc ggtggttctg tgtggaaggg ccatcgctca aaggataaaa
+     2521 ggtaccccgg ggataacagg ctgatctccc ccaagagctc acatcgacgg ggaggtttgg
+     2581 cacctcgatg tcggctcatc gcatcctggg gctggagcag gtcccaaggg tatggctgtt
+     2641 cgccatttaa agcggtacgc gagctgggtt cagaacgtcg tgagacagtt cggtccctat
+     2701 ctgccgtggg cgtaggaaag ttgaggagag ctgtccctag tacgagagga ccgggatgga
+     2761 cgtgtcactg gtgcaccagt tgttctgcca agagcatcgc tgggtagcta cacacggatg
+     2821 tgataactgc tgaaagcatc taagcaggaa gccaactcca agataaactt tccctgaagc
+     2881 tcgcacaaag actatgtgct tgatagggta gatgtgtaag cgcagtaatg cgtttagctg
+     2941 actactacta atagagcgtt tggcttgttt tt
+//
+
+LOCUS       AB088064                2973 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:T810.
+ACCESSION   AB088064
+VERSION     AB088064.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2973)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2973
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="T810"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 16 mg/L)"
+     rRNA            1..2973
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aattcagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaatat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttatta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga acaagtcaga tgctgcagac
+      781 ccgaagctaa gtgatctatc catggccaag ttgaaacgcg tgtaatagcg cgtggaggac
+      841 tgaactcgta cccattgaaa cgggttggga tgagctgtgg ataggggtga aaggccaaac
+      901 aaacttagtg atagctggtt ctcttcgaaa tatatttagg tatagcctca agtgataata
+      961 aaagggggta gagcactgat tgggctaggg ctgctcgccg cggtaccaaa ccctatcaaa
+     1021 cttcgaatac cttttatcgt atcttgggag tcaggcggtg ggtgataaaa tcaatcgtca
+     1081 aaaggggaac aacccagact accaaataag gtccctaagt tctattctga gtggaaaaag
+     1141 atgtgtggct actcaaacaa ccaggaggtt ggcttagaag cagccatcct ttaaagaaag
+     1201 cgtaacagct cactggtcta gtggtcatgc gctgaaaata taacggggct aagatagaca
+     1261 ccgaatttgt agattgtgtt aaacacagtg gtagaagagc gttcatacca gcgttgaagg
+     1321 tataccggta aggagtgctg gagcggtatg aagtgagcat gcaggaatga gtaacgataa
+     1381 gatatatgag aattgtatcc gccgtaaatc taaggtttcc tacgcgatgg tcgtcatcgt
+     1441 agggttagtc gggtcctaag ccgagtccga aaggggtagg tgatggcaaa ttggttaata
+     1501 ttccaatacc gactatggag cgtgatgggg ggacgcatag ggttaagcga gctagctgat
+     1561 ggaagtgcta gtctaagggc gtagattgga gggaaggcaa atccacctct gtatttgaaa
+     1621 cccaaacagg ctctttgagt ccttttagga caaagggaga atcgctgata ccgtcgtgcc
+     1681 aagaaaagcc tctaagcata tccatagtcg tccgtaccgc aaaccgacac aggtagatga
+     1741 gatgagtatt ctaaggcgcg tgaaagaact ctggttaagg aactctgcaa actagcaccg
+     1801 taagttcgcg ataaggtgtg ccgcagcaat gcggtctcag caaagagtcc ctcccgactg
+     1861 tttaccaaaa acacagcact ttgccaactc gtaagaggaa gtataaggtg tgacgcctgc
+     1921 ccggtgctcg aaggttaaga gggtgcgtca gtcgcaagat gaagcgttga attgaagccc
+     1981 gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa
+     2041 taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa
+     2101 attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggagagacc ccgtggacct
+     2161 ttactacaac ttagcactgc taacgggaat atcatgcgca ggataggtgg gaggctttga
+     2221 agtaagggct ttggctcttg tggagccatc cttgagatac cacccttgat gtttctgtta
+     2281 gctaactggc ctgtgttatc cacaggcagg acaatgcttg gtgggtagtt tgactggggc
+     2341 ggtcgcctcc taaaaagtaa cggaggcttg caaaggttgg ctcattgcgg ttggaaatcg
+     2401 caagttgagt gtaatggcac aagccagcct gactgtaaga catacaagtc aagcagagac
+     2461 gaaagtcggt catagtgatc cggtggttct gtgtggaagg gccatcgctc aaaggataaa
+     2521 aggtaccccg gggataacag gctgatctcc cccaagagct cacatcgacg gggaggtttg
+     2581 gcacctcgat gtcggctcat cgcatcctgg ggctggagca ggtcccaagg gtatggctgt
+     2641 tcgccattta aagcggtacg cgagctgggt tcagaacgtc gtgagacagt tcggtcccta
+     2701 tctgccgtgg gcgtaggaaa gttgaggaga gctgtcccta gtacgagagg accgggatgg
+     2761 acgtgtcact ggtgcaccag ttgttctgcc aagagcatcg ctgggtagct acacacggat
+     2821 gtgataactg ctgaaagcat ctaagcagga agccaactcc aagataaact ttccctgaag
+     2881 ctcgcataaa gactatgtgc ttgatagggt agatgtgtaa gcgcagtaat gcgtttagct
+     2941 gactactact aatagagcgt ttggcttgtt ttt
+//
+
+LOCUS       AB088063                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NP1108.
+ACCESSION   AB088063
+VERSION     AB088063.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NP1108"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 16 mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaatat ccacaagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgctgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtcca aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tcctttcagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa taccatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaagttgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctgtccct agtacgagag gaccgggatg
+     2761 gacgtgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agtgcagtaa tgcgtttagc
+     2941 tgactactac taatagagtg tttggcttgt tttt
+//
+
+LOCUS       AB088061                2972 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:553.
+ACCESSION   AB088061
+VERSION     AB088061.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2972)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2972
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="553"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 32 mg/L)"
+     rRNA            1..2972
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttactcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatagagagc aaacctagtg aagtgaaaca tctcagtaac tagaggaaaa gaaatcaacg
+      301 agattcccta agtagtggcg agcgaacggg gaaaagggca aaccgagtgc ttgcattcgg
+      361 ggttgaggac tgcaacagcc aagagaacgc tttagcagag ttacctggaa aggtaagcca
+      421 tagaaagtga tagccttgta tgcgacaagg cgttcttagg tagcaggatc cagagtaggc
+      481 caggacacga gaaatccagg ttgaagccgg ggagaccact ctccaaccct aaatactact
+      541 ctttgagcga tagcgaacaa gtaccgtgag ggaaaggtga aaagaaccgc agtgagcgga
+      601 gtgaaataga acctgaaacc atctgcttac aatcattcag agccctatga tttatcaggg
+      661 tgatggactg ccttttgcat aatgatcctg cgagttgtgg tatctggcaa ggttaagcgg
+      721 atgcgaagcc gtagcgaaag cgagtcttaa tagggcgatc aagtcagatg ctgcagaccc
+      781 gaagctaagt gatctatcca tggtcaagtt gaaacgcgtg taatagcgcg tggaggactg
+      841 aactcgtacc cattgaaacg ggttgggatg agctgtggat aggggtgaaa ggccaaacaa
+      901 acttagtgat agctggttct cttcgaaata tatttaggta tagcctcaag tgataataaa
+      961 agggggtaga gctctgattg ggctagggct gctcgtcgcg gtaccaaacc ctatcaaact
+     1021 tcaaatacct tttatcgtat cttgggagtc aggcggtggg tgataaaatc aatcgtcaaa
+     1081 aggggaacaa cccagactac caaataaggt ccctaagttc tattctgagt ggaaaaagat
+     1141 gtgtggctac tcaaacaacc aggaggttgg cttagaagca gccatccttt aaagaaagcg
+     1201 taacagctca ctggtctagt ggtcatgcgc tgaaaatata acggggctaa gatagacacc
+     1261 gaatttgtag attgtgttaa acacagtggt agaagagcgt tcataccagc attgaaggta
+     1321 taccggtaag gagtgctgga gcggtatgaa gtgagcatgc aggaatgagt aacgataaga
+     1381 tatatgagaa ttgtatccgc cgtaaatcta aggtttccta cgcgatggtc gtcatcgtag
+     1441 ggttagtcgg gtcctaagcc gagtccgaaa ggggtaggtg atggcaaatt ggttaatatt
+     1501 ccaataccga cttatggagc gtgatggggg gacgcatagg gttaagcgag ctagctgatg
+     1561 gaagtgctag tctaagggcg tagattggag ggaaggcaaa tccacctctg tatttgaaac
+     1621 ccaaacaggc tctttgagtc ctttcaggac aaagggagaa tcgctgatac cgtcgtgcca
+     1681 agaaaagcct ctaagcatat ccatagtcgt ccgtaccgca aaccgacaca ggtagatgag
+     1741 atgagtattc taaggcgcgt gaaagaactc tggttaagga actctgcaaa ctagcaccgt
+     1801 aagttcgcga taaggtgtgc cgcagcaatg cggtctcagc aaagagtccc tcccgactgt
+     1861 ttaccaaaaa cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc
+     1921 cggtgctcga aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg
+     1981 agtaaacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat
+     2041 accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa
+     2101 ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt
+     2161 tactacaact tagcactgct aacgggaata tcatgcgcag gataggtggg aggctttgaa
+     2221 gtaagggctt tggctcttat ggagtcatcc ttgagatacc acccttgatg tttctgttag
+     2281 ctaactggcc tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg
+     2341 gtcgcctcct aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaatcgc
+     2401 aagttgagtg taatggcaca agccagcctg actgtaagac atacaagtca agcagagacg
+     2461 aaagtcggtc atagtgatcc ggtggttctg tgtggaaggg ccatcgctca aaggataaaa
+     2521 ggtaccccgg ggataacagg ctgatctccc ccaagagctc acatcgacgg ggaggtttgg
+     2581 cacctcgatg tcggctcatc gcatcctggg gctggagcag gtcccaaggg tatggctgtt
+     2641 cgccatttaa agcggtacgc gagctgggtt cagaacgtcg tgagacagtt cggtccctat
+     2701 ctgccgtggg cgtaggaaag ttgaggagag ctgtccctag tacgagagga ccgggatgga
+     2761 cgtgtcactg gtgcaccagt tgttctgcca agagcatcgc tgggtagcta cacacggatg
+     2821 tgataactgc tgaaagcatc taagcaggaa gccaactcca agataaactt tccctgaagc
+     2881 tcgcacaaag actatgtgct tgatagggta gatgtgtaag cgcagtaatg cgtttagctg
+     2941 actactacta atagagcgtt tggcttgttt tt
+//
+
+LOCUS       AB088060                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:T763.
+ACCESSION   AB088060
+VERSION     AB088060.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="T763"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 32 mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagtgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aattttagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccaagagaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttctc aggtagcagg atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc tggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg atcaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagctctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcaaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagtgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tcctttcagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggagagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaatgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaagttgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctgtccct agtacgagag gaccgggatg
+     2761 gacatgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agcgcagtaa tgcgtttagc
+     2941 tgactactac taatagagcg tttggcttgt tttt
+//
+
+LOCUS       AB088059                2974 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:116.
+ACCESSION   AB088059
+VERSION     AB088059.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2974)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2974
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="116"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, 32 mg/L)"
+     rRNA            1..2974
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agttttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactct
+      241 aatttagaga gcgaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaacat ccaagagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tccttttagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggagagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagccat ccttgagata ccacccttga tgtttctgtt
+     2281 agctaactgg cctgtgttat ccacaggcag gacaatgctt ggtgggtagt ttgactgggg
+     2341 cggtcgcctc ctaaaaagta acggaggctt gcaaaggttg gctcattgcg gttggaaatc
+     2401 gcaaattgag tgtaatggca caagccagcc tgactgtaag acatacaagt caagcagaga
+     2461 cgaaagtcgg tcatagtgat ccggtggttc tgtgtggaag ggccatcgct caaaggataa
+     2521 aaggtacccc ggggataaca ggctgatctc ccccaagagc tcacatcgac ggggaggttt
+     2581 ggcacctcga tgtcggctca tcgcatcctg gggctggagc aggtcccaag ggtatggctg
+     2641 ttcgccattt aaagcggtac gcgagctggg ttcagaacgt cgtgagacag ttcggtccct
+     2701 atctgccgtg ggcgtaggaa agttgaggag agctgtccct agtacgagag gaccgggatg
+     2761 gacgtgtcac tggtgcacca gttgttctgc caagagcatc gctgggtagc tacacacgga
+     2821 tgtgataact gctgaaagca tctaagcagg aagccaactc caagataaac tttccctgaa
+     2881 gctcgcacaa agactatgtg cttgataggg tagatgtgta agtgcagtaa tgcgtttagc
+     2941 tgactactac taatagagcg tttggcttgt tttt
+//
+
+LOCUS       AB088058                2975 bp    DNA     linear   BCT 02-OCT-2002
+DEFINITION  Helicobacter pylori gene for 23S rRNA, complete sequence,
+            strain:NP1006.
+ACCESSION   AB088058
+VERSION     AB088058.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Shibayama,K., Kanai,K., Nada,T., Iinuma,Y., Doi,Y., Yagi,T.,
+            Yokoyama,K., Shibata,N., Kato,H., Yamane,K. and Arakawa,Y.
+  TITLE     Nucleotide Sequence Diversity of 23S rRNA Gene from Clarithromycin
+            Resistant and Susceptible Helicobacter pylori Strains
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2975)
+  AUTHORS   Shibayama,K., Arakawa,Y. and Kanai,K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUL-2002) Keigo Shibayama, National Institute of
+            Infectious Diseases, Department of Bacterial Pathogenesis and
+            Infection Control; Gakuen, 4-7-1, Musashimurayama, Tokyo 208-0011,
+            Japan (E-mail:keigo@nih.go.jp, Tel:81-42-561-0771,
+            Fax:81-42-561-7173)
+FEATURES             Location/Qualifiers
+     source          1..2975
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NP1006"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /note="Clarithromycin resistant strain (MIC, >128 mg/L)"
+     rRNA            1..2975
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaggcagtgg tagcgctgaa gaatattcgt gcaattgtcg ttattcatta taaaagggcg
+       61 ggttttaaag gatattttaa aatttaaaac aagcttttaa gagcagatgg cggatgcctt
+      121 gccaaagaga ggcgatgaag gacgtactag actgcgataa gctatgcgga gctgtcaagg
+      181 agctttgatg cgtagatgtc cgaatggggc aacccaacta atagagatat tagttactcc
+      241 ttaatagaga gcaaacctag tgaagtgaaa catctcagta actagaggaa aagaaatcaa
+      301 cgagattccc taagtagtgg cgagcgaacg gggaaaaggg caaaccgagt gcttgcattc
+      361 ggggttgagg actgcaatat ccacaagaac gctttagcag agttacctgg aaaggtaagc
+      421 catagaaagt gatagccttg tatgcgacaa ggcgttctta ggtagcagga tccagagtag
+      481 gccaggacac gagaaatcca ggttgaagcc ggggagacca ctctccaacc ctaaatacta
+      541 ctctttgagc gatagcgaac aagtaccgtg agggaaaggt gaaaagaacc gcagtgagcg
+      601 gagtgaaata gaacctgaaa ccatctgctt acaatcattc agagccctat gatttatcag
+      661 ggtgatggac tgccttttgc ataatgatcc tgcgagttgt ggtatctggc aaggttaagc
+      721 ggatgcgaag ccgtagcgaa agcgagtctt aatagggcga tttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagt gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcctcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgacttatgg agcgtgatgg ggggacgcat agggttaagt gagctagctg
+     1561 atggaagtgc tagtctaagg gcgtagattg gagggaaggc aaatccacct ctgtatttga
+     1621 aacccaaaca ggctctttga gtcctttcag gacaaaggga gaatcgctga taccgtcgtg
+     1681 ccaagaaaag cctctaagca tatccatagt cgtccgtacc gcaaaccgac acaggtagat
+     1741 gagatgagta ttctaaggcg cgtgaaagaa ctctggttaa ggaactctgc aaactagcac
+     1801 cgtaagttcg cgataaggtg tgccgcagca atgcggtctc agcaaagagt ccctcccgac
+     1861 tgtttaccaa aaacacagca ctttgccaac tcgtaagagg aagtataagg tgtgacgcct
+     1921 gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc
+     1981 ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta
+     2041 aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+     2101 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacgggaaga ccccgtggac
+     2161 ctttactaca acttagcact gctaacggga atatcatgcg caggataggt gggaggcttt
+     2221 gaagtaaggg ctttggctct tatggagcca tccttgagat accacccttg atgtttctgt
+     2281 tagctaactg gcctgtgtta tccacaggca ggacaatgct tggtgggtag tttgactggg
+     2341 gcggtcgcct cctaaaaagt aacggaggct tgcaaaggtt ggctcattgc ggttggaaat
+     2401 cgcaagttga gtgtaatggc acaagccagc ctgactgtaa gacatacaag tcaagcagag
+     2461 acgaaagtcg gtcatagtga tccggtggtt ctgtgtggaa gggccatcgc tcaaaggata
+     2521 aaaggtaccc cggggataac aggctgatct cccccaagag ctcacatcga cggggaggtt
+     2581 tggcacctcg atgtcggctc atcgcatcct ggggctggag caggtcccaa gggtatggct
+     2641 gttcgccatt taaagcggta cgcgagctgg gttcagaacg tcgtgagaca gttcggtccc
+     2701 tatctgccgt gggcgtagga aagttgagga gagctgtccc tagtacgaga ggaccgggat
+     2761 ggacgtgtca ctggtgcacc agttgttctg ccaagagcat cgctgggtag ctacacacgg
+     2821 atgtgataac tgctgaaagc atctaagcag gaagccaact ccaagataaa ctttccctga
+     2881 agctcgcaca aagactatgt gcttgatagg gtagatgtgt aagcgcagta atgcgtttag
+     2941 ctgactacta ctaatagagc gtttggcttg ttttt
+//
+

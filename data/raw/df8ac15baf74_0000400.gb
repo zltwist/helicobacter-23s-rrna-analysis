@@ -1,0 +1,2183 @@
+LOCUS       LC727187                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4315 gene for 23S rRNA.
+ACCESSION   LC727187
+VERSION     LC727187.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4315"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727186                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4308 gene for 23S rRNA.
+ACCESSION   LC727186
+VERSION     LC727186.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4308"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag cgctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727185                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4277 gene for 23S rRNA.
+ACCESSION   LC727185
+VERSION     LC727185.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4277"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag cgctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727184                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4228 gene for 23S rRNA.
+ACCESSION   LC727184
+VERSION     LC727184.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4228"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaggtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727183                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4217 gene for 23S rRNA.
+ACCESSION   LC727183
+VERSION     LC727183.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4217"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ccctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727182                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4204 gene for 23S rRNA.
+ACCESSION   LC727182
+VERSION     LC727182.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4204"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat agccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctaattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727181                 652 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4198 gene for 23S rRNA.
+ACCESSION   LC727181
+VERSION     LC727181.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4198"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>652
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 atatctgagt ggaaaaagat gtgtggctac tcaaacaacc aggaggttgg cttagaagca
+      421 gccatccttt aaagaaagcg taacagctca ctggtctagt ggtcatgcgc tgaaaatata
+      481 acggggctaa gatagacacc gaatttgtag attgtgttaa acacagtggt agaagagcgt
+      541 tcataccagc gttgaaggta taccggtaag gagtgctgga gcggtatgaa gtgagcatgc
+      601 aggaatgagt aacgataaga tatatgagaa ttgtatccgc cgtaaatcta ag
+//
+
+LOCUS       LC727180                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4169 gene for 23S rRNA.
+ACCESSION   LC727180
+VERSION     LC727180.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4169"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727179                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4142 gene for 23S rRNA.
+ACCESSION   LC727179
+VERSION     LC727179.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4142"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaatgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ccctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727178                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4130 gene for 23S rRNA.
+ACCESSION   LC727178
+VERSION     LC727178.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4130"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt aataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727177                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4106 gene for 23S rRNA.
+ACCESSION   LC727177
+VERSION     LC727177.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4106"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ctctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt caaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727176                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4098 gene for 23S rRNA.
+ACCESSION   LC727176
+VERSION     LC727176.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4098"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag ccctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       LC727175                 651 bp    DNA     linear   BCT 07-SEP-2022
+DEFINITION  Helicobacter pylori NHP20-4042 gene for 23S rRNA.
+ACCESSION   LC727175
+VERSION     LC727175.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Helicobacter spp. from human stomach
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 651)
+  AUTHORS   Rimbara,E., Suzuki,M. and Matsui,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-SEP-2022) Contact:Emiko Rimbara National Institute of
+            Infectious Diseases, Bacteriology II; 4-7-1 Gakuen,
+            Musashimurayama-shi, Tokyo 208-0011, Japan
+FEATURES             Location/Qualifiers
+     source          1..651
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="NHP20-4042"
+                     /isolation_source="human stomach"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Japan"
+                     /collection_date="2020"
+     rRNA            <1..>651
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtcagatgc tgcagacccg aagctaagtg atctatccat ggccaagttg aaacgcgtgt
+       61 aatagcgcgt ggaggactga actcgtaccc attgaaacgg gttgggatga gctgtggata
+      121 ggggtgaaag gccaaacaaa cttagtgata gctggttctc ttcgaaatat atttaggtat
+      181 agcctcaagt gataataaaa gggggtagag cgctgattgg gctagggctg ctcgccgcgg
+      241 taccaaaccc tatcaaactt cgaatacctt ttatcgtatc ttgggagtca ggcggtgggt
+      301 gataaaatca atcgtcaaaa ggggaacaac ccagactacc aaataaggtc cctaagttct
+      361 attctgagtg gaaaaagatg tgtggctact caaacaacca ggaggttggc ttagaagcag
+      421 ccatccttta aagaaagcgt aacagctcac tggtctagtg gtcatgcgct gaaaatataa
+      481 cggggctaag atagacaccg aatttgtaga ttgtgttaaa cacagtggta gaagagcgtt
+      541 cataccagcg ttgaaggtat accggtaagg agtgctggag cggtatgaag tgagcatgca
+      601 ggaatgagta acgataagat atatgagaat tgtatccgcc gtaaatctaa g
+//
+
+LOCUS       MZ825087                 211 bp    DNA     linear   ENV 23-AUG-2021
+DEFINITION  Helicobacter pylori isolate TMU 24 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ825087
+VERSION     MZ825087.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-AUG-2021) Dept of Bacteriology, Faculty of Medical
+            Sciences, Tarbiat Modares University, Al Ahmad Street Jalal, Tehran
+            14117-13116, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..211
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="TMU 24"
+                     /isolation_source="stool of the patients"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>211
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagtacc ccgtggacct ttactacaac
+      121 ttagcactgc taatgggaat atcatgcgca ggataggtgg gaggctttga agtaagggct
+      181 ttggctctta tggagccatc cttgagatac c
+//
+
+LOCUS       MZ825086                 213 bp    DNA     linear   ENV 23-AUG-2021
+DEFINITION  Helicobacter pylori isolate TMU 23 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ825086
+VERSION     MZ825086.1
+KEYWORDS    ENV.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 213)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 213)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-AUG-2021) Dept of Bacteriology, Faculty of Medical
+            Sciences, Tarbiat Modares University, Al Ahmad Street Jalal, Tehran
+            14117-13116, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..213
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="TMU 23"
+                     /isolation_source="stool of the patients"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /environmental_sample
+                     /note="amplified with species-specific primers;
+                     [BankIt_uncultured23S_wizard]; [species_specific primers]"
+     rRNA            <1..>213
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagctct ctccgtggac ctttactaca
+      121 acttagcact gctaatggga atatcatgcg caggataggt gggaggcttt gaagtaaggg
+      181 ctttggctct tatggagcca tccttgagat acc
+//
+
+LOCUS       MZ677151                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU22 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677151
+VERSION     MZ677151.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU22"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagcccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677150                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU21 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677150
+VERSION     MZ677150.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU21"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677149                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU20 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677149
+VERSION     MZ677149.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU20"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677148                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU19 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677148
+VERSION     MZ677148.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU19"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677147                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU18 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677147
+VERSION     MZ677147.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU18"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677146                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU17 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677146
+VERSION     MZ677146.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU17"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677145                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU16 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677145
+VERSION     MZ677145.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU16"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677144                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU15 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677144
+VERSION     MZ677144.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU15"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagcccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677143                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU14 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677143
+VERSION     MZ677143.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU14"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677142                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU13 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677142
+VERSION     MZ677142.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU13"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677141                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU12 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677141
+VERSION     MZ677141.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU12"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagtccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677140                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU11 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677140
+VERSION     MZ677140.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU11"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagtccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677139                 213 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU10 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677139
+VERSION     MZ677139.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 213)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 213)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..213
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU10"
+                     /db_xref="taxon:210"
+     rRNA            <1..>213
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagctct ctccgtggac ctttactgca
+      121 acttagcact gctaatggga atatcatgcg caggataggt gggaggcttt gaagtaaggg
+      181 ctttggctct tatggagcca tccttgagat acc
+//
+
+LOCUS       MZ677138                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU9 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677138
+VERSION     MZ677138.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU9"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caccagagat tcagtgaaat tgtagtggag
+       61 gtgaaaattc ctcctacccg cggcaagacg gaacgcaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677137                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU8 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677137
+VERSION     MZ677137.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU8"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677136                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU7 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677136
+VERSION     MZ677136.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU7"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagcccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677135                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU6 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677135
+VERSION     MZ677135.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU6"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677134                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU5 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677134
+VERSION     MZ677134.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU5"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677133                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU4 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677133
+VERSION     MZ677133.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU4"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagtccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677132                 210 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU3 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677132
+VERSION     MZ677132.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 210)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..210
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU3"
+                     /db_xref="taxon:210"
+     rRNA            <1..>210
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagtccc cgtggacctt tactgcaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc
+//
+
+LOCUS       MZ677131                 211 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU2 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677131
+VERSION     MZ677131.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..211
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU2"
+                     /db_xref="taxon:210"
+     rRNA            <1..>211
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagcacc ccgtggacct ttactacaac
+      121 ttagcactgc taatgggaat atcatgcgca ggataggtgg gaggctttga agtaagggct
+      181 ttggctctta tggagccatc cttgagatac c
+//
+
+LOCUS       MZ677130                 211 bp    DNA     linear   BCT 08-AUG-2021
+DEFINITION  Helicobacter pylori strain RIGLD TMU1 23S ribosomal RNA gene,
+            partial sequence.
+ACCESSION   MZ677130
+VERSION     MZ677130.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Characterization of clarithromycin resistance-associated mutations
+            in 23S rRNA, infb and rpl22 genes amplified from stool specimens of
+            Helicobacter pylori-infected patients in Tehran, Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 211)
+  AUTHORS   Abedi Maghami,A., Mohabati Mobarez,A., Yadegar,A., Nikkhah,M.,
+            Sadeghi,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-AUG-2021) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..211
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="RIGLD TMU1"
+                     /db_xref="taxon:210"
+     rRNA            <1..>211
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagcacc ccgtggacct ttactacaac
+      121 ttagcactgc taatgggaat atcatgcgca ggataggtgg gaggctttga agtaagggct
+      181 ttggctctta tggagccatc cttgagatac c
+//
+
+LOCUS       MZ350633                 277 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 34 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350633
+VERSION     MZ350633.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 277)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 277)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..277
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="34"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>277
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcctcctacc cgcggcaaga cggaaagacc ccgtggacct ttactacaac ttagcactgc
+       61 taatgggaat atcatgcgca ggataggtgg gaggctttga agtaagggct ttggctctta
+      121 tggagccatc cttgagatac cacccttgat gtttctgtta gctaactggc ctgtgttatc
+      181 cacaggcagg acaatgcttg gtgggtagtt tgactggggc ggtcgcctcc taaaaagtaa
+      241 cggaggcttg caaaggttgg ctcattgcgg ttggaaa
+//
+
+LOCUS       MZ350632                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 33 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350632
+VERSION     MZ350632.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="33"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350631                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 32 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350631
+VERSION     MZ350631.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="32"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350630                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 31 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350630
+VERSION     MZ350630.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="31"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350629                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 30 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350629
+VERSION     MZ350629.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="30"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350628                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 29 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350628
+VERSION     MZ350628.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="29"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccattc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc ataggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350627                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 28 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350627
+VERSION     MZ350627.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="28"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350626                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 27 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350626
+VERSION     MZ350626.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="27"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350625                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 26 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350625
+VERSION     MZ350625.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="26"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350624                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 25 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350624
+VERSION     MZ350624.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="25"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350623                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 24 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350623
+VERSION     MZ350623.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="24"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350622                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 23 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350622
+VERSION     MZ350622.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="23"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaaataac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+
+LOCUS       MZ350621                 346 bp    DNA     linear   BCT 12-JUN-2021
+DEFINITION  Helicobacter pylori strain 22 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MZ350621
+VERSION     MZ350621.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Molecular Characterization of H. pylori clinical isolates from
+            Eastern Saudi Arabia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 346)
+  AUTHORS   Alkharsah,K., Aljindan,R., AlAmri,A., AL-Omer,A. and AlQurain,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-JUN-2021) Microbiology, Imam Abdulrahman Bin Faisal
+            University, King Faisal Road, Dammam 31441, Saudi Arabia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..346
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="22"
+                     /isolation_source="Gastric Biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Saudi Arabia"
+     rRNA            <1..>346
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+       61 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      121 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      181 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      241 tgtgttatcc acaggcagga caatgcttgg tgggtagttt gactggggcg gtcgcctcct
+      301 aaaaagtaac ggaggcttgc aaaggttggc tcattgcggt tggaaa
+//
+

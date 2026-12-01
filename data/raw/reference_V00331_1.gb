@@ -1,0 +1,74 @@
+LOCUS       V00331                  2904 bp    DNA     linear   BCT 18-MAR-1991
+DEFINITION  E. coli gene rrnB (codes for 23S ribosomal RNA).
+ACCESSION   V00331
+VERSION     V00331.1
+KEYWORDS    23S ribosomal RNA; ribosomal RNA.
+SOURCE      Escherichia coli
+  ORGANISM  Escherichia coli
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Enterobacterales; Enterobacteriaceae; Escherichia.
+REFERENCE   1  (bases 1 to 2904)
+  AUTHORS   Brosius,J., Dull,T.J. and Noller,H.F.
+  TITLE     Complete nucleotide sequence of a 23S ribosomal RNA gene from
+            Escherichia coli
+  JOURNAL   Proc. Natl. Acad. Sci. U.S.A. 77 (1), 201-204 (1980)
+   PUBMED   6153795
+FEATURES             Location/Qualifiers
+     source          1..2904
+                     /organism="Escherichia coli"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:562"
+     rRNA            1..2904
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggttaagcga ctaagcgtac acggtggatg ccctggcagt cagaggcgat gaaggacgtg
+       61 ctaatctgcg ataagcgtcg gtaaggtgat atgaaccgtt ataaccggcg atttccgaat
+      121 ggggaaaccc agtgtgtttc gacacactat cattaactga atccataggt taatgaggcg
+      181 aaccggggga actgaaacat ctaagtaccc cgaggaaaag aaatcaaccg agattccccc
+      241 agtagcggcg agcgaacggg gagcagccca gagcctgaat cagtgtgtgt gttagtggaa
+      301 gcgtctggaa aggcgcgcga tacagggtga cagccccgta cacaaaaatg cacatgctgt
+      361 gagctcgatg agtagggcgg gacacgtggt atcctgtctg aatatggggg gaccatcctc
+      421 caaggctaaa tactcctgac tgaccgatag tgaaccagta ccgtgaggga aaggcgaaaa
+      481 gaaccccggc gaggggagtg aaaaagaacc tgaaaccgtg tacgtacaag cagtgggagc
+      541 acgcttaggc gtgtgactgc gtaccttttg tataatgggt cagcgactta tattctgtag
+      601 caaggttaac cgaatagggg agccgaaggg aaaccgagtc ttaactgggc gttaagttgc
+      661 agggtataga cccgaaaccc ggtgatctag ccatgggcag gttgaaggtt gggtaacact
+      721 aactggagga ccgaaccgac taatgttgaa aaattagcgg atgacttgtg gctgggggtg
+      781 aaaggccaat caaaccggga gatagctggt tctccccgaa agctatttag gtagcgcctc
+      841 gtgaattcat ctccgggggt agagcactgt ttcggcaagg gggtcatccc gacttaccaa
+      901 cccgatgcaa actgcgaata ccggagaatg ttatcacggg agacacacgg cgggtgctaa
+      961 cgtccgtcgt gaagagggaa acaacccaga ccgccagcta aggtcccaaa gtcatggtta
+     1021 agtgggaaac gatgtgggaa ggcccagaca gccaggatgt tggcttagaa gcagccatca
+     1081 tttaaagaaa gcgtaatagc tcactggtcg agtcggcctg cgcggaagat gtaacggggc
+     1141 taaaccatgc accgaagctg cggcagcgac gcttatgcgt tgttgggtag gggagcgttc
+     1201 tgtaagcctg cgaaggtgtg ctgtgaggca tgctggaggt atcagaagtg cgaatgctga
+     1261 cataagtaac gataaagcgg gtgaaaagcc cgctcgccgg aagaccaagg gttcctgtcc
+     1321 aacgttaatc ggggcagggt gagtcgaccc ctaaggcgag gccgaaaggc gtagtcgatg
+     1381 ggaaacaggt taatattcct gtacttggtg ttactgcgaa ggggggacgg agaaggctat
+     1441 gttggccggg cgacggttgt cccggtttaa gcgtgtaggc tggttttcca ggcaaatccg
+     1501 gaaaatcaag gctgaggcgt gatgacgagg cactacggtg ctgaagcaac aaatgccctg
+     1561 cttccaggaa aagcctctaa gcatcaggta acatcaaatc gtaccccaaa ccgacacagg
+     1621 tggtcaggta gagaatacca aggcgcttga gagaactcgg gtgaaggaac taggcaaaat
+     1681 ggtgccgtaa cttcgggaga aggcacgctg atatgtaggt gaggtccctc gcggatggag
+     1741 ctgaaatcag tcgaagatac cagctggctg caactgttta ttaaaaacac agcactgtgc
+     1801 aaacacgaaa gtggacgtat acggtgtgac gcctgcccgg tgccggaagg ttaattgatg
+     1861 gggttagcgc aagcgaagct cttgatcgaa gccccggtaa acggcggccg taactataac
+     1921 ggtcctaagg tagcgaaatt ccttgtcggg taagttccga cctgcacgaa tggcgtaatg
+     1981 atggccaggc tgtctccacc cgagactcag tgaaattgaa ctcgctgtga agatgcagtg
+     2041 tacccgcggc aagacggaaa gaccccgtga acctttacta tagcttgaca ctgaacattg
+     2101 agccttgatg tgtaggatag gtgggaggct ttgaagtgtg gacgccagtc tgcatggagc
+     2161 cgaccttgaa ataccaccct ttaatgtttg atgttctaac gttgacccgt aatccgggtt
+     2221 gcggacagtg tctggtgggt agtttgactg gggcggtctc ctcctaaaga gtaacggagg
+     2281 agcacgaagg ttggctaatc ctggtcggac atcaggaggt tagtgcaatg gcataagcca
+     2341 gcttgactgc gagcgtgacg gcgcgagcag gtgcgaaagc aggtcatagt gatccggtgg
+     2401 ttctgaatgg aagggccatc gctcaacgga taaaaggtac tccggggata acaggctgat
+     2461 accgcccaag agttcatatc gacggcggtg tttggcacct cgatgtcggc tcatcacatc
+     2521 ctggggctga agtaggtccc aagggtatgg ctgttcgcca tttaaagtgg tacgcgagct
+     2581 gggtttagaa cgtcgtgaga cagttcggtc cctatctgcc gtgggcgctg gagaactgag
+     2641 gggggctgct cctagtacga gaggaccgga gtggacgcat cactggtgtt cgggttgtca
+     2701 tgccaatggc actgcccggt agctaaatgc ggaagagata agtgctgaaa gcatctaagc
+     2761 acgaaacttg ccccgagatg agttctccct gaccctttaa gggtcctgaa ggaacgttga
+     2821 agacgacgac gttgataggc cgggtgtgta agcgcagcga tgcgttgagc taaccggtac
+     2881 taatgaaccg tgaggcttaa cctt
+//
+

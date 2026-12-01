@@ -1,0 +1,111 @@
+LOCUS       NR_076155               2884 bp    rRNA    linear   BCT 03-FEB-2015
+DEFINITION  Helicobacter pylori strain 26695 23S ribosomal RNA gene, complete
+            sequence.
+ACCESSION   NR_076155
+VERSION     NR_076155.1
+DBLINK      Project: 188943
+            BioProject: PRJNA188943
+KEYWORDS    RefSeq.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 2884)
+  AUTHORS   Tomb,J.-F., White,O., Kerlavage,A.R., Clayton,R.A., Sutton,G.G.,
+            Fleischmann,R.D., Ketchum,K.A., Klenk,H.P., Gill,S.,
+            Dougherty,B.A., Nelson,K., Quackenbush,J., Zhou,L., Kirkness,E.F.,
+            Peterson,S., Loftus,B., Richardson,D., Dodson,R., Khalak,H.G.,
+            Glodek,A., McKenney,K., Fitzegerald,L.M., Lee,N., Adams,M.D.,
+            Hickey,E.K., Berg,D.E., Gocayne,J.D., Utterback,T.R.,
+            Peterson,J.D., Kelley,J.M., Karp,P.D., Smith,H.O., Fraser,C.M. and
+            Venter,J.C.
+  TITLE     The complete genome sequence of the gastric pathogen Helicobacter
+            pylori
+  JOURNAL   Nature 388 (6642), 539-547 (1997)
+   PUBMED   9252185
+REFERENCE   2  (bases 1 to 2884)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-FEB-2013) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 2884)
+  AUTHORS   White,O.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-1999) The Institute for Genomic Research, 9712
+            Medical Center Dr, Rockville, MD 20850, USA
+REFERENCE   4  (bases 1 to 2884)
+  AUTHORS   Tomb,J.-F., White,O., Kerlavage,A.R., Clayton,R.A., Sutton,G.G.,
+            Fleischmann,R.D., Ketchum,K.A., Klenk,H.P., Gill,S.,
+            Dougherty,B.A., Nelson,K., Quackenbush,J., Zhou,L., Kirkness,E.F.,
+            Peterson,S., Loftus,B., Richardson,D., Dodson,R., Khalak,H.G.,
+            Glodek,A., McKenney,K., Fitzegerald,L.M., Lee,N., Adams,M.D.,
+            Hickey,E.K., Berg,D.E., Gocayne,J.D., Utterback,T.R.,
+            Peterson,J.D., Kelley,J.M., Cotton,M.D., Weidman,J.M., Fujii,C.,
+            Bowman,C., Watthey,L., Wallin,E., Hayes,W.S., Borodovsky,M.,
+            Karp,P.D., Smith,H.O., Fraser,C.M. and Venter,J.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-AUG-1997) The Institute for Genomic Research, 9712
+            Medical Center Dr, Rockville, MD 20850, USA
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to AE000511:445340-448223.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..2884
+                     /organism="Helicobacter pylori"
+                     /mol_type="rRNA"
+                     /strain="26695"
+                     /db_xref="taxon:210"
+     rRNA            1..2884
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 caagctttta agagcagatg gcggatgcct tgccaaagag aggcgatgaa ggacgtacta
+       61 gactgcgata agctatgcgg agctgtcaag gagctttgat gcgtagatgt ccgaatgggg
+      121 caacccaact aatagagata ttagttactc tttaatagag agcgaaccta gtgaagtgaa
+      181 acatctcagt aactagagga aaagaaatca acgagattcc ctaagtagtg gcgagcgaac
+      241 ggggaaaagg gcaaaccgag tgcttgcatt cggggttgag gactgcaaca tccaagagaa
+      301 cgctttagca gagttacctg gaaaggtaag ccatagaaag tgatagcctt gtatgcgaca
+      361 aggcgttctt aggtagcagt atccagagta ggccaggaca cgagaaatcc aggttgaagc
+      421 cggggagacc actctccaac cctaaatact actctttgag cgatagcgaa caagtaccgt
+      481 gagggaaagg tgaaaagaac cgcagtgagc ggagtgaaat agaacctgaa accatctgct
+      541 tacaatcatt cagagcccta tgatttatca gggtgatgga ctgccttttg cataatgatc
+      601 ctgcgagttg tggtatctgg caaggttaag cgaatgcgaa gccgtagcga aagcgagtct
+      661 taatagggcg aacaagtcag atgctgcaga cccgaagcta agtgatctat ccatggccaa
+      721 gttgaaacgc gtgtaatagc gcgtggagga ctgaactcgt acccattgaa acgggttggg
+      781 atgagctgtg gataggggtg aaaggccaaa caaacttagt gatagctggt tctcttcgaa
+      841 atatatttag gtatagcctc aagtgataat aaaagggggt agagccctga ttgggctagg
+      901 gctgctcgcc gcggtaccaa accctatcaa acttcgaata ccttttatcg tatcttggga
+      961 gtcaggcggt gggtgataaa atcaatcgtc aaaaggggaa caacccagac taccaaataa
+     1021 ggtccctaag ttctattctg agtggaaaaa gatgtgtggc tactcaaaca accaggaggt
+     1081 tggcttagaa gcagccatcc tttaaagaaa gcgtaacagc tcactggtct agtggtcatg
+     1141 cgctgaaaat ataacggggc taagatagac accgaatttg tagattgtgt taaacacagt
+     1201 ggtagaagag cgttcatacc agcgttgaag gtataccggt aaggagtgct ggagcggtat
+     1261 gaagtgagca tgcaggaatg agtaacgata agatatatga gaattgtatc cgccgtaaat
+     1321 ctaaggtttc ctacgcgatg gtcgtcatcg tagggttagt cgggtcctaa gccgagtccg
+     1381 aaaggggtag gtgatggcaa attggttaat attccaatac cgactgtgga gcgtgatggg
+     1441 gggacgcata gggttaagcg agctagctga tggaagcgct agtctaaggg cgtagattgg
+     1501 agggaaggca aatccacctc tgtatttgaa acccaaacag gctctttgag tccttttagg
+     1561 acaaagggag aatcgctgat accgtcgtgc caagaaaagt ctctaagcat atccatagtc
+     1621 gtccgtaccg caaaccgaca caggtagatg agatgagtat tctaaggcgc gtgaaagaac
+     1681 tctggttaag gaactctgca aactagcacc gtaagttcgc gataaggtgt gccacagcga
+     1741 tgtggtctca gcaaagagtc cctcccgact gtttaccaaa aacacagcac tttgccaact
+     1801 cgtaagagga agtataaggt gtgacgcctg cccggtgctc gaaggttaag aggatgcgtc
+     1861 agtcgcaaga tgaagcgttg aattgaagcc cgagtaaacg gcggccgtaa ctataacggt
+     1921 cctaaggtag cgaaattcct tgtcggttaa ataccgacct gcatgaatgg cgtaacgaga
+     1981 tgggagctgt ctcaaccaga gattcagtga aattgtagtg gaggtgaaaa ttcctcctac
+     2041 ccgcggcaag acggaaagac cccgtggacc tttactacaa cttagcactg ctaatgggaa
+     2101 tatcatgcgc aggataggtg ggaggctttg aagtaagggc tttggctctt atggagccat
+     2161 ccttgagata ccacccttga tgtttctgtt agctaactgg cctgtgttat ccacaggcag
+     2221 gacaatgctt ggtgggtagt ttgactgggg cggtcgcctc ctaaaaagta acggaggctt
+     2281 gcaaaggttg gctcattgcg gttggaaatc gcaagttgag tgtaatggca caagccagcc
+     2341 tgactgtaag acatacaagt caagcagaga cgaaagtcgg tcatagtgat ccggtggttc
+     2401 tgtgtggaag ggccatcgct caaaggataa aaggtacccc ggggataaca ggctgatctc
+     2461 ccccaagagc tcacatcgac ggggaggttt ggcacctcga tgtcggctca tcgcatcctg
+     2521 gggctggagc aggtcccaag ggtatggctg ttcgccattt aaagcggtac gcgagctggg
+     2581 ttcagaacgt cgtgagacag ttcggtccct atctgccgtg ggcgtaggaa agttgaggag
+     2641 agctgtccct agtacgagag gaccgggatg gacgtgtcac tggtgcacca gttgttctgc
+     2701 caagagcatc gctgggtagc tacacacgga tgtgataact gctgaaagca tctaagcagg
+     2761 aagccaactc caagatgaac tttccctgaa gctcgcacaa agactatgtg cttgataggg
+     2821 tagatgtgtg agcgcagtaa tgcgtttagc tgactactac taatagagcg tttggcttgt
+     2881 tttt
+//
+

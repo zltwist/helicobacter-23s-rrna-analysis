@@ -8,6 +8,7 @@ __pycache__/
 *.p12
 ~$*
 data/raw/*.gb
+!data/raw/*.gb
 data/raw/*.fasta
 !data/raw/raw_sequences.fasta
 data/raw/search_manifest.json

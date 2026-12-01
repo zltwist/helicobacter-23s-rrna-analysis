@@ -1,0 +1,2472 @@
+LOCUS       KY694106                 181 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 203A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694106
+VERSION     KY694106.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..181
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="203A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>181
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg
+       61 tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga
+      121 ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc
+      181 c
+//
+
+LOCUS       KY694105                 176 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 202C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694105
+VERSION     KY694105.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 176)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 176)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..176
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="202C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>176
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt
+       61 aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt
+      121 gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggaaag accccg
+//
+
+LOCUS       KY694104                 175 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 202A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694104
+VERSION     KY694104.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 175)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 175)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..175
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="202A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>175
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt
+       61 aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt
+      121 gaaattgtag tggaggtgaa aattcctcct acccgcggca agacggaaag acccc
+//
+
+LOCUS       KY694103                 187 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 200C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694103
+VERSION     KY694103.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 187)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 187)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..187
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="200C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>187
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccgtg
+      181 gaccttt
+//
+
+LOCUS       KY694102                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 200A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694102
+VERSION     KY694102.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="200A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccgt ggaccttt
+//
+
+LOCUS       KY694101                 182 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 199C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694101
+VERSION     KY694101.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..182
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="199C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>182
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+       61 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      121 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggaaagacc
+      181 cc
+//
+
+LOCUS       KY694100                 185 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 199A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694100
+VERSION     KY694100.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 185)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 185)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..185
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="199A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>185
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+       61 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      121 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggaaagacc
+      181 ccgtg
+//
+
+LOCUS       KY694099                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 195C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694099
+VERSION     KY694099.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="195C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt ggaccttt
+//
+
+LOCUS       KY694098                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 195A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694098
+VERSION     KY694098.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="195A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt ggaccttt
+//
+
+LOCUS       KY694097                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 185C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694097
+VERSION     KY694097.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="185C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694096                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 185A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694096
+VERSION     KY694096.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="185A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694095                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 184C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694095
+VERSION     KY694095.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="184C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694094                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 184A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694094
+VERSION     KY694094.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="184A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt ggaccttt
+//
+
+LOCUS       KY694093                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 179C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694093
+VERSION     KY694093.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="179C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694092                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 179A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694092
+VERSION     KY694092.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="179A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694091                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 177C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694091
+VERSION     KY694091.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="177C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694090                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 177A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694090
+VERSION     KY694090.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="177A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt ggaccttt
+//
+
+LOCUS       KY694089                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 172C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694089
+VERSION     KY694089.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="172C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694088                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 172A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694088
+VERSION     KY694088.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="172A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694087                 179 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 171C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694087
+VERSION     KY694087.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 179)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 179)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..179
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="171C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>179
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccg
+//
+
+LOCUS       KY694086                 185 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 171A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694086
+VERSION     KY694086.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 185)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 185)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..185
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="171A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>185
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gaagcccgag taaacggcgg ccgtaactat aacggtccta aggtagcgaa attccttgtc
+       61 ggttaaatac cgacctgcat gaatggcgta acgagatggg agctgtctca accagagatt
+      121 cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc ggcaagacgg aaagaccccg
+      181 tggac
+//
+
+LOCUS       KY694085                 189 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 170C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694085
+VERSION     KY694085.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 189)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 189)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..189
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="170C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>189
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccgt
+      181 ggaccttta
+//
+
+LOCUS       KY694084                 196 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 170A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694084
+VERSION     KY694084.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 196)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 196)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..196
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="170A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>196
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+       61 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      121 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      181 ggagagaccc cgtgga
+//
+
+LOCUS       KY694083                 182 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 164C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694083
+VERSION     KY694083.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..182
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="164C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>182
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcccgagtaa acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt
+       61 taaataccga cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag
+      121 tgaaattgta gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg
+      181 ac
+//
+
+LOCUS       KY694082                 184 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 164A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694082
+VERSION     KY694082.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 184)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 184)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..184
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="164A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>184
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccgt
+      181 ggac
+//
+
+LOCUS       KY694081                 171 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 163C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694081
+VERSION     KY694081.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 171)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 171)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..171
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="163C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>171
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+       61 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      121 tggaggtgaa aattcctcct acccgcggca agacggagag accccgtgga c
+//
+
+LOCUS       KY694080                 188 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 163A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694080
+VERSION     KY694080.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 188)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..188
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="163A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>188
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccgt
+      181 ggaccttt
+//
+
+LOCUS       KY694079                 172 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 153C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694079
+VERSION     KY694079.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 172)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 172)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..172
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="153C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>172
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+       61 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      121 tggaggtgaa aattcctcct acccgcggca agacgggaag accccgtgga cc
+//
+
+LOCUS       KY694078                 174 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 153A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694078
+VERSION     KY694078.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 174)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 174)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..174
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="153A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>174
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacgggaaga ccccgtggac cttt
+//
+
+LOCUS       KY694077                 186 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 150C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694077
+VERSION     KY694077.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 186)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 186)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..186
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="150C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>186
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 ggaccg
+//
+
+LOCUS       KY694076                 169 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 150A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694076
+VERSION     KY694076.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="150A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>169
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtgga
+//
+
+LOCUS       KY694075                 184 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 145C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694075
+VERSION     KY694075.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 184)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 184)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..184
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="145C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>184
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg
+      181 gacc
+//
+
+LOCUS       KY694074                 168 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 145A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694074
+VERSION     KY694074.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..168
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="145A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>168
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa ataccgacct
+       61 gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga aattgtagtg
+      121 gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtgga
+//
+
+LOCUS       KY694073                 168 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 141C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694073
+VERSION     KY694073.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..168
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="141C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>168
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggccgtaac tataacggtc ctaaggtagc gaaattcctt gtcggttaaa taccgacctg
+       61 catgaatggc gtaacgagat gggagctgtc tcaaccagag attcagtgaa attgtagtgg
+      121 aggtgaaaat tcctcctacc cgcggcaaga cggagagacc ccgtggac
+//
+
+LOCUS       KY694072                 176 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 141A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694072
+VERSION     KY694072.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 176)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 176)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..176
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="141A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>176
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agtaaacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat
+       61 accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa
+      121 ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtgga
+//
+
+LOCUS       KY694071                 182 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 139C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694071
+VERSION     KY694071.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..182
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="139C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>182
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gaagcccgag taaacggcgg ccgtaactat aacggtccta aggtagcgaa attccttgtc
+       61 ggttaaatac cgacctgcat gaatggcgta acgagatggg agctgtctca accagagatt
+      121 cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc ggcaagacgg aaagaccccg
+      181 tg
+//
+
+LOCUS       KY694070                 169 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 139A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694070
+VERSION     KY694070.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="139A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>169
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtgga
+//
+
+LOCUS       KY694069                 168 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 137C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694069
+VERSION     KY694069.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..168
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="137C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>168
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa ataccgacct
+       61 gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga aattgtagtg
+      121 gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtgga
+//
+
+LOCUS       KY694068                 166 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 137A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694068
+VERSION     KY694068.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 166)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 166)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..166
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="137A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>166
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+       61 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      121 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtgga
+//
+
+LOCUS       KY694067                 169 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 130 C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694067
+VERSION     KY694067.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="130 C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>169
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacggagaga ccccgtgga
+//
+
+LOCUS       KY694066                 169 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 130 A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694066
+VERSION     KY694066.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="130 A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>169
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacggagaga ccccgtgga
+//
+
+LOCUS       KY694065                 180 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 123C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694065
+VERSION     KY694065.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..180
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="123C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>180
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg
+//
+
+LOCUS       KY694064                 168 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 123A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694064
+VERSION     KY694064.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 168)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..168
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="123A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>168
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg gttaaatacc
+       61 gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc agtgaaattg
+      121 tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagacccc
+//
+
+LOCUS       KY694063                 180 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 122C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694063
+VERSION     KY694063.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..180
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="122C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>180
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg
+//
+
+LOCUS       KY694062                 171 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 122A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694062
+VERSION     KY694062.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 171)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 171)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..171
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="122A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>171
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc
+       61 tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt
+      121 ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtggac c
+//
+
+LOCUS       KY694061                 180 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 101C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694061
+VERSION     KY694061.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..180
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="101C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>180
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg
+//
+
+LOCUS       KY694060                 180 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 101A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694060
+VERSION     KY694060.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 180)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..180
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="101A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>180
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg
+//
+
+LOCUS       KY694059                 183 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 98C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694059
+VERSION     KY694059.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 183)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 183)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..183
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="98C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>183
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccgtg
+      181 gac
+//
+
+LOCUS       KY694058                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 98A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694058
+VERSION     KY694058.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="98A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg
+       61 ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca
+      121 gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccg
+//
+
+LOCUS       KY694057                 169 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 94C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694057
+VERSION     KY694057.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 169)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..169
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="94C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>169
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggcggccgt aactataacg gtcctaaggt agcgaaattc cttgtcggtt aaataccgac
+       61 ctgcatgaat ggcgtaacga gatgggagct gtctcaacca gagattcagt gaaattgtag
+      121 tggaggtgaa aattcctcct acccgcggca agacggagag accccgtgg
+//
+

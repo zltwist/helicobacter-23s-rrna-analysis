@@ -1,0 +1,2443 @@
+LOCUS       KU904842                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 125 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904842
+VERSION     KU904842.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="125"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904841                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 124 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904841
+VERSION     KU904841.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="124"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904840                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 123 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904840
+VERSION     KU904840.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="123"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904839                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 122 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904839
+VERSION     KU904839.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="122"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904838                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 121 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904838
+VERSION     KU904838.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="121"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904837                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 120 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904837
+VERSION     KU904837.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="120"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904836                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 119 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904836
+VERSION     KU904836.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="119"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904835                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 118 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904835
+VERSION     KU904835.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="118"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904834                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 117 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904834
+VERSION     KU904834.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="117"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904833                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 116 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904833
+VERSION     KU904833.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="116"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904832                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 115 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904832
+VERSION     KU904832.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="115"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904831                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 114 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904831
+VERSION     KU904831.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="114"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904830                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 113 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904830
+VERSION     KU904830.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="113"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904829                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 112 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904829
+VERSION     KU904829.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="112"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904828                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 109 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904828
+VERSION     KU904828.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="109"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904827                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 108 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904827
+VERSION     KU904827.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="108"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904826                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 107 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904826
+VERSION     KU904826.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="107"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904825                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 105 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904825
+VERSION     KU904825.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="105"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KU904824                 325 bp    DNA     linear   BCT 17-MAY-2016
+DEFINITION  Helicobacter pylori strain 103 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KU904824
+VERSION     KU904824.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Tran,K.T., Pham,B.T., Huynh,L.V., Luu,N.B.,
+            Le,T.K., Quek,K. and Pham,V.H.
+  TITLE     Antimicrobial susceptibility and clarithromycin resistance patterns
+            of Helicobacter pylori clinical isolates in Vietnam
+  JOURNAL   F1000Res 5, 671 (2016)
+   PUBMED   27583131
+REFERENCE   2  (bases 1 to 325)
+  AUTHORS   Quek,C., Pham,S.T., Pham,B.T., Huynh,L.V., Luu,N.B.L., Le,T.K.T.,
+            Quek,K. and Pham,V.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2016) School of Medicine, Tan Tao University, Tan
+            Duc E-city, Duc Hoa, Long An 00848, Vietnam
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: MEGA v. 6
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..325
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="103"
+                     /db_xref="taxon:210"
+     rRNA            <1..>325
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acggcggccg taactataac ggtcctaagg tagcgaaatt ccttgtcggt taaataccga
+       61 cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc agagattcag tgaaattgta
+      121 gtggaggtga aaattcctcc tacccgcggc aagacggaga gaccccgtgg acctttacta
+      181 caacttagca ctgctaacgg gaatatcatg cgcaggatag gtgggaggct ttgaagtagg
+      241 ggctttgact cttatggagc ctcccttgag ataccaccct tgatgtttct gttagctaac
+      301 tggcctgtgt tatccacagg cagga
+//
+
+LOCUS       KX148071                 422 bp    DNA     linear   BCT 08-MAY-2016
+DEFINITION  Helicobacter pylori strain 47RA2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KX148071
+VERSION     KX148071.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 422)
+  AUTHORS   Zerbetto de Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano,M.
+  TITLE     Occurrence of mutations in the antimicrobial target genes related
+            to levofloxacin, clarithromycin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires City
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 422)
+  AUTHORS   Zerbetto de Palma,G.G., Catalano,M. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-APR-2016) Instituto de Microbiologia y Parasitologia
+            Medica, Uba-Conicet, Facultad de Medicina, Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..422
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="47RA2"
+                     /isolation_source="gastric mucosa tissue sample"
+                     /host="Homo sapiens sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>422
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aagagtccct cccgactgtt taccaaaaac acagcacttt gccaactcgt aagaggaagt
+       61 ataaggtgtg acgcctgccc ggtgctcgaa ggttaagagg atgcgtcagt cgcaagatga
+      121 agcgttgaat tgaagcccga gtaaacggcg gccgtaacta taacggtcct aaggtagcga
+      181 aattccttgt cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc
+      241 aaccagagat tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg
+      301 gaaagacccc gtggaccttt actacaactt agcactgcta atgggaatat catgcgcagg
+      361 ataggtggga ggctttgaag taagggcttt ggctcttatg gagccatcct tgagatacca
+      421 cc
+//
+
+LOCUS       KT958604                 476 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 55RC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958604
+VERSION     KT958604.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 476)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 476)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..476
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="55RC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>476
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc ccccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgc
+//
+
+LOCUS       KT958603                 476 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 14RA2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958603
+VERSION     KT958603.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 476)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 476)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..476
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="14RA2"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>476
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt tcaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgc
+//
+
+LOCUS       KT958602                 476 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 230EA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958602
+VERSION     KT958602.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 476)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 476)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..476
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="230EA1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>476
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 gggaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgc
+//
+
+LOCUS       KT958601                 504 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 185EC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958601
+VERSION     KT958601.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 504)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 504)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..504
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="185EC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>504
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggagagaccc cgtggacctt tactacaact tagcactgct aacgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtcg
+//
+
+LOCUS       KT958600                 504 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 152EC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958600
+VERSION     KT958600.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 504)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 504)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..504
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="152EC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>504
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag aatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtcg
+//
+
+LOCUS       KT958599                 504 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 148EA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958599
+VERSION     KT958599.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 504)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 504)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..504
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="148EA1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>504
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag aatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcggga caatgcttgg
+      481 tgggtagttt gactggggcg gtcg
+//
+
+LOCUS       KT958598                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 147EC2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958598
+VERSION     KT958598.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="147EC2"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcggga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958597                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 78EA2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958597
+VERSION     KT958597.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="78EA2"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggagagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958596                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 44UC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958596
+VERSION     KT958596.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="44UC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggagagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958595                 446 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 95EC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958595
+VERSION     KT958595.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 446)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 446)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..446
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="95EC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>446
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      421 tgtgttatcc acaggcagga caatgc
+//
+
+LOCUS       KT958594                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 61EA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958594
+VERSION     KT958594.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="61EA1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttggtg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958593                 491 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 38RA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958593
+VERSION     KT958593.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 491)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 491)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..491
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="38RA1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>491
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggagagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt g
+//
+
+LOCUS       KT958592                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 7RC1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958592
+VERSION     KT958592.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="7RC1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958591                 503 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 51U 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958591
+VERSION     KT958591.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 503)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 503)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..503
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="51U"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>503
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgtgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggaaagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg agactttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtc
+//
+
+LOCUS       KT958590                 450 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 201EC2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958590
+VERSION     KT958590.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 450)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 450)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..450
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="201EC2"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>450
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 caaagcactt tgtcaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctcttat ggagccatcc ttgagatacc acccttgatg tttctgttag ctaactggcc
+      421 tgtgttatcc acaggcagga caatgcttgg
+//
+
+LOCUS       KT958589                 504 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 201EA1 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958589
+VERSION     KT958589.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 504)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 504)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..504
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="201EA1"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>504
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 aaagagtccc tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag
+       61 tataaggtgt gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg
+      121 aagcgttgaa ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg
+      181 aaattccttg tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct
+      241 caaccagaga ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac
+      301 ggagagaccc cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag
+      361 gataggtggg aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc
+      421 acccttgatg tttctgttag ctaactggcc tgtgttatcc acaggcagga caatgcttgg
+      481 tgggtagttt gactggggcg gtcg
+//
+
+LOCUS       KT958588                 426 bp    DNA     linear   BCT 09-APR-2016
+DEFINITION  Helicobacter pylori strain 91EC2 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KT958588
+VERSION     KT958588.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 426)
+  AUTHORS   Zerbetto De Palma,G.G., Mendiondo,N., Wonaga,A., Viola,L.,
+            Ibarra,D., Campitelli,E., Salim,N., Corti,R., Goldman,C. and
+            Catalano Macri,M.
+  TITLE     Mutations in the main antimicrobial target genes associated to
+            clarithromycin, levofloxacin and amoxicillin resistance in
+            Helicobacter pylori isolates from Buenos Aires
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 426)
+  AUTHORS   Catalano Macri,M., Zerbetto De Palma,G.G. and Mendiondo,N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Instituto de Microbiologia y Parasitologia
+            Medica. Uba-Conicet, Facultad de Medicina. Universidad de Buenos,
+            Paraguay 2155, Ciudad Autonoma de Buenos Aires, Buenos Aires 1121,
+            Argentina
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..426
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="91EC2"
+                     /isolation_source="gastric mucosa"
+                     /host="Homo sapiens sapiens"
+                     /bio_material="Tissue sample"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Argentina: Buenos Aires"
+     rRNA            <1..>426
+                     /product="23S ribosomal RNA"
+                     /note="domain V region"
+ORIGIN      
+        1 tcccgactgt ttaccaaaaa cacagcactt tgccaactcg taagaggaag tataaggtgt
+       61 gacgcctgcc cggtgctcga aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa
+      121 ttgaagcccg agtaaacggc ggccgtaact ataacggtcc taaggtagcg aaattccttg
+      181 tcggttaaat accgacctgc atgaatggcg taacgagatg ggagctgtct caaccagaga
+      241 ttcagtgaaa ttgtagtgga ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc
+      301 cgtggacctt tactacaact tagcactgct aatgggaata tcatgcgcag gataggtggg
+      361 aggctttgaa gtaagggctt tggctcttat ggagccatcc ttgagatacc acccttgatg
+      421 tttctg
+//
+
+LOCUS       KP998608                 516 bp    DNA     linear   BCT 08-SEP-2015
+DEFINITION  Helicobacter pylori strain D40 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KP998608
+VERSION     KP998608.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2015) Amity Institute of Biotechnology, Amity
+            University, Sector-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..516
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="D40"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>516
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcctctaa gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga
+       61 gtattctaag gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt
+      121 tcgcgataag gtgtgccgca gcaatgcggt ctcagcaaag agtccctccc gactgtttac
+      181 caaaaacaca gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt
+      241 gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta
+      301 aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg
+      361 acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt
+      421 agtggaggtg aaaattcctc ctacccgcgg caagacggaa agaccccgtg gacctttact
+      481 acaacttagc actgctaatg ggaatatcat gcgcag
+//
+
+LOCUS       KP998607                 516 bp    DNA     linear   BCT 08-SEP-2015
+DEFINITION  Helicobacter pylori strain 481A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KP998607
+VERSION     KP998607.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2015) Amity Institute of Biotechnology, Amity
+            University, Sector-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..516
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="481A"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>516
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcctctaa gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga
+       61 gtattctaag gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt
+      121 tcgcgataag gtgtgccaca gcgatgtggt ctcagcaaag agtccctccc gactgtttac
+      181 caaaaacaca gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt
+      241 gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta
+      301 aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg
+      361 acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt
+      421 agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccgtg gacctttact
+      481 acaacttagc actgctaatg ggaatatcat gcgcag
+//
+
+LOCUS       KP998606                 516 bp    DNA     linear   BCT 08-SEP-2015
+DEFINITION  Helicobacter pylori strain 225A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KP998606
+VERSION     KP998606.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2015) Amity Institute of Biotechnology, Amity
+            University, Sector-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..516
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="225A"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>516
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcctctaa gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga
+       61 gtattctaag gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt
+      121 tcgcgataag gtgtgccgca gcaatgcggt ctcagcaaag agtccctccc gactgtttac
+      181 caaaaacaca gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt
+      241 gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta
+      301 aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg
+      361 acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt
+      421 agtggaggtg aaaattcctc ctacccgcgg caagacggga agaccccgtg gacctttact
+      481 acaacttagc actgctaacg ggaatatcat gcgcag
+//
+
+LOCUS       KP998605                 516 bp    DNA     linear   BCT 08-SEP-2015
+DEFINITION  Helicobacter pylori strain 195B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KP998605
+VERSION     KP998605.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2015) Amity Institute of Biotechnology, Amity
+            University, Sector-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..516
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="195B"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>516
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcctctaa gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga
+       61 gtattctaag gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt
+      121 tcgcgataag gtgtgccgca gcaatgcggt ctcagcaaag agtccctccc gactgtttac
+      181 caaaaacaca gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt
+      241 gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta
+      301 aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg
+      361 acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt
+      421 agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccgtg gacctttact
+      481 acaacttagc actgctaatg ggaatatcat gcgcag
+//
+
+LOCUS       KP998604                 516 bp    DNA     linear   BCT 08-SEP-2015
+DEFINITION  Helicobacter pylori strain 148A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KP998604
+VERSION     KP998604.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 516)
+  AUTHORS   Das,R., Gehlot,V., Ghosh,P., Mahant,S. and Mukhopadhyay,A.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAR-2015) Amity Institute of Biotechnology, Amity
+            University, Sector-125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..516
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="148A"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>516
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcctctaa gcatatccat agtcgtccgt accgcaaacc gacacaggta gatgagatga
+       61 gtattctaag gcgcgtgaaa gaactctggt taaggaactc tgcaaactag caccgtaagt
+      121 tcgcgataag gtgtgccgca gcaatgcggt ctcagcaaag agtccctccc gactgtttac
+      181 caaaaacaca gcactttgcc aactcgtaag aggaagtata aggtgtgacg cctgcccggt
+      241 gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc gttgaattga agcccgagta
+      301 aacggcggcc gtaactataa cggtcctaag gtagcgaaat tccttgtcgg ttaaataccg
+      361 acctgcatga atggcgtaac gagatgggag ctgtctcaac cagagattca gtgaaattgt
+      421 agtggaggtg aaaattcctc ctacccgcgg caagacggag agaccccgtg gacctttact
+      481 acaacttagc actgctaatg ggaatatcat gcgcag
+//
+
+LOCUS       NR_076155               2884 bp    rRNA    linear   BCT 03-FEB-2015
+DEFINITION  Helicobacter pylori strain 26695 23S ribosomal RNA gene, complete
+            sequence.
+ACCESSION   NR_076155
+VERSION     NR_076155.1
+DBLINK      Project: 188943
+            BioProject: PRJNA188943
+KEYWORDS    RefSeq.
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 2884)
+  AUTHORS   Tomb,J.-F., White,O., Kerlavage,A.R., Clayton,R.A., Sutton,G.G.,
+            Fleischmann,R.D., Ketchum,K.A., Klenk,H.P., Gill,S.,
+            Dougherty,B.A., Nelson,K., Quackenbush,J., Zhou,L., Kirkness,E.F.,
+            Peterson,S., Loftus,B., Richardson,D., Dodson,R., Khalak,H.G.,
+            Glodek,A., McKenney,K., Fitzegerald,L.M., Lee,N., Adams,M.D.,
+            Hickey,E.K., Berg,D.E., Gocayne,J.D., Utterback,T.R.,
+            Peterson,J.D., Kelley,J.M., Karp,P.D., Smith,H.O., Fraser,C.M. and
+            Venter,J.C.
+  TITLE     The complete genome sequence of the gastric pathogen Helicobacter
+            pylori
+  JOURNAL   Nature 388 (6642), 539-547 (1997)
+   PUBMED   9252185
+REFERENCE   2  (bases 1 to 2884)
+  CONSRTM   NCBI RefSeq Targeted Loci Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-FEB-2013) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 2884)
+  AUTHORS   White,O.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAR-1999) The Institute for Genomic Research, 9712
+            Medical Center Dr, Rockville, MD 20850, USA
+REFERENCE   4  (bases 1 to 2884)
+  AUTHORS   Tomb,J.-F., White,O., Kerlavage,A.R., Clayton,R.A., Sutton,G.G.,
+            Fleischmann,R.D., Ketchum,K.A., Klenk,H.P., Gill,S.,
+            Dougherty,B.A., Nelson,K., Quackenbush,J., Zhou,L., Kirkness,E.F.,
+            Peterson,S., Loftus,B., Richardson,D., Dodson,R., Khalak,H.G.,
+            Glodek,A., McKenney,K., Fitzegerald,L.M., Lee,N., Adams,M.D.,
+            Hickey,E.K., Berg,D.E., Gocayne,J.D., Utterback,T.R.,
+            Peterson,J.D., Kelley,J.M., Cotton,M.D., Weidman,J.M., Fujii,C.,
+            Bowman,C., Watthey,L., Wallin,E., Hayes,W.S., Borodovsky,M.,
+            Karp,P.D., Smith,H.O., Fraser,C.M. and Venter,J.C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-AUG-1997) The Institute for Genomic Research, 9712
+            Medical Center Dr, Rockville, MD 20850, USA
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence is identical to AE000511:445340-448223.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..2884
+                     /organism="Helicobacter pylori"
+                     /mol_type="rRNA"
+                     /strain="26695"
+                     /db_xref="taxon:210"
+     rRNA            1..2884
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 caagctttta agagcagatg gcggatgcct tgccaaagag aggcgatgaa ggacgtacta
+       61 gactgcgata agctatgcgg agctgtcaag gagctttgat gcgtagatgt ccgaatgggg
+      121 caacccaact aatagagata ttagttactc tttaatagag agcgaaccta gtgaagtgaa
+      181 acatctcagt aactagagga aaagaaatca acgagattcc ctaagtagtg gcgagcgaac
+      241 ggggaaaagg gcaaaccgag tgcttgcatt cggggttgag gactgcaaca tccaagagaa
+      301 cgctttagca gagttacctg gaaaggtaag ccatagaaag tgatagcctt gtatgcgaca
+      361 aggcgttctt aggtagcagt atccagagta ggccaggaca cgagaaatcc aggttgaagc
+      421 cggggagacc actctccaac cctaaatact actctttgag cgatagcgaa caagtaccgt
+      481 gagggaaagg tgaaaagaac cgcagtgagc ggagtgaaat agaacctgaa accatctgct
+      541 tacaatcatt cagagcccta tgatttatca gggtgatgga ctgccttttg cataatgatc
+      601 ctgcgagttg tggtatctgg caaggttaag cgaatgcgaa gccgtagcga aagcgagtct
+      661 taatagggcg aacaagtcag atgctgcaga cccgaagcta agtgatctat ccatggccaa
+      721 gttgaaacgc gtgtaatagc gcgtggagga ctgaactcgt acccattgaa acgggttggg
+      781 atgagctgtg gataggggtg aaaggccaaa caaacttagt gatagctggt tctcttcgaa
+      841 atatatttag gtatagcctc aagtgataat aaaagggggt agagccctga ttgggctagg
+      901 gctgctcgcc gcggtaccaa accctatcaa acttcgaata ccttttatcg tatcttggga
+      961 gtcaggcggt gggtgataaa atcaatcgtc aaaaggggaa caacccagac taccaaataa
+     1021 ggtccctaag ttctattctg agtggaaaaa gatgtgtggc tactcaaaca accaggaggt
+     1081 tggcttagaa gcagccatcc tttaaagaaa gcgtaacagc tcactggtct agtggtcatg
+     1141 cgctgaaaat ataacggggc taagatagac accgaatttg tagattgtgt taaacacagt
+     1201 ggtagaagag cgttcatacc agcgttgaag gtataccggt aaggagtgct ggagcggtat
+     1261 gaagtgagca tgcaggaatg agtaacgata agatatatga gaattgtatc cgccgtaaat
+     1321 ctaaggtttc ctacgcgatg gtcgtcatcg tagggttagt cgggtcctaa gccgagtccg
+     1381 aaaggggtag gtgatggcaa attggttaat attccaatac cgactgtgga gcgtgatggg
+     1441 gggacgcata gggttaagcg agctagctga tggaagcgct agtctaaggg cgtagattgg
+     1501 agggaaggca aatccacctc tgtatttgaa acccaaacag gctctttgag tccttttagg
+     1561 acaaagggag aatcgctgat accgtcgtgc caagaaaagt ctctaagcat atccatagtc
+     1621 gtccgtaccg caaaccgaca caggtagatg agatgagtat tctaaggcgc gtgaaagaac
+     1681 tctggttaag gaactctgca aactagcacc gtaagttcgc gataaggtgt gccacagcga
+     1741 tgtggtctca gcaaagagtc cctcccgact gtttaccaaa aacacagcac tttgccaact
+     1801 cgtaagagga agtataaggt gtgacgcctg cccggtgctc gaaggttaag aggatgcgtc
+     1861 agtcgcaaga tgaagcgttg aattgaagcc cgagtaaacg gcggccgtaa ctataacggt
+     1921 cctaaggtag cgaaattcct tgtcggttaa ataccgacct gcatgaatgg cgtaacgaga
+     1981 tgggagctgt ctcaaccaga gattcagtga aattgtagtg gaggtgaaaa ttcctcctac
+     2041 ccgcggcaag acggaaagac cccgtggacc tttactacaa cttagcactg ctaatgggaa
+     2101 tatcatgcgc aggataggtg ggaggctttg aagtaagggc tttggctctt atggagccat
+     2161 ccttgagata ccacccttga tgtttctgtt agctaactgg cctgtgttat ccacaggcag
+     2221 gacaatgctt ggtgggtagt ttgactgggg cggtcgcctc ctaaaaagta acggaggctt
+     2281 gcaaaggttg gctcattgcg gttggaaatc gcaagttgag tgtaatggca caagccagcc
+     2341 tgactgtaag acatacaagt caagcagaga cgaaagtcgg tcatagtgat ccggtggttc
+     2401 tgtgtggaag ggccatcgct caaaggataa aaggtacccc ggggataaca ggctgatctc
+     2461 ccccaagagc tcacatcgac ggggaggttt ggcacctcga tgtcggctca tcgcatcctg
+     2521 gggctggagc aggtcccaag ggtatggctg ttcgccattt aaagcggtac gcgagctggg
+     2581 ttcagaacgt cgtgagacag ttcggtccct atctgccgtg ggcgtaggaa agttgaggag
+     2641 agctgtccct agtacgagag gaccgggatg gacgtgtcac tggtgcacca gttgttctgc
+     2701 caagagcatc gctgggtagc tacacacgga tgtgataact gctgaaagca tctaagcagg
+     2761 aagccaactc caagatgaac tttccctgaa gctcgcacaa agactatgtg cttgataggg
+     2821 tagatgtgtg agcgcagtaa tgcgtttagc tgactactac taatagagcg tttggcttgt
+     2881 tttt
+//
+
+LOCUS       KJ194498                 271 bp    DNA     linear   BCT 24-DEC-2014
+DEFINITION  Helicobacter pylori strain Hek92 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KJ194498
+VERSION     KJ194498.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Gene Mutations of 23S rRNA Associated with Clarithromycin
+            Resistance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JAN-2014) Department of Microbiology and Immunology,
+            Faculty of Medicine, Kashan University of Medical Sciences, Kashan,
+            Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..271
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Hek92"
+                     /isolation_source="antral biopsy"
+                     /db_xref="taxon:210"
+                     /collected_by="S.H. Keshavarz"
+     rRNA            <1..>271
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggggtaatt cgttggcggg ttaataccga cctgcatgaa tggcgtagcg agatgggagc
+       61 tgtgctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg
+      121 caagacggag agaccccgtg gacctttact acaacttagc actgctaatg ggaatatcat
+      181 gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag ccatccttga
+      241 gataccaccc ttgatgtttc tgttagctaa a
+//
+
+LOCUS       KJ194497                 271 bp    DNA     linear   BCT 24-DEC-2014
+DEFINITION  Helicobacter pylori strain Ksh90 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KJ194497
+VERSION     KJ194497.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Gene Mutations of 23S rRNA Associated with Clarithromycin
+            Resistance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JAN-2014) Department of Microbiology and Immunology,
+            Faculty of Medicine, Kashan University of Medical Sciences, Kashan,
+            Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..271
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Ksh90"
+                     /isolation_source="antral biopsy"
+                     /db_xref="taxon:210"
+                     /collected_by="S.H. Keshavarz"
+     rRNA            <1..>271
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggggtaatt cgttggcggg ttaataccga cctgcatgaa tggcgtagcg agatgggagc
+       61 tgtgctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg
+      121 caagacggag agaccccgtg gacctttact acaacttagc actgctaatg ggaatatcat
+      181 gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag ccatccttga
+      241 gataccaccc ttgatgtttc tgttagctaa a
+//
+
+LOCUS       KJ194496                 271 bp    DNA     linear   BCT 24-DEC-2014
+DEFINITION  Helicobacter pylori strain Sh64 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KJ194496
+VERSION     KJ194496.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Gene Mutations of 23S rRNA Associated with Clarithromycin
+            Resistance
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 271)
+  AUTHORS   Keshavarz Azizi Raftar,S., Moniri,R., Saffari,M., Razavi Zadeh M
+            Arj,A. and Mirzaie Ghazi Kalayeh,H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JAN-2014) Department of Microbiology and Immunology,
+            Faculty of Medicine, Kashan University of Medical Sciences, Kashan,
+            Iran
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: 23s-rRNA A2142 Mutation v. Dec 24th 2013;
+                                     23s-rRNA A2143 Mutation v. Dec 24th 2013
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..271
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="Sh64"
+                     /isolation_source="antral biopsy"
+                     /db_xref="taxon:210"
+                     /collected_by="S.H. Keshavarz"
+                     /note="biotype: Kashan-Iran"
+     rRNA            <1..>271
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cggggtaatt cgttggcggg ttaataccga cctgcatgaa tggcgtagcg agatgggagc
+       61 tgtgctcaac cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg
+      121 caagacggga agaccccgtg gacctttact acaacttagc actgctaatg ggaatatcat
+      181 gcgcaggata ggtgggaggc tttgaagtaa gggctttggc tcttatggag ccatccttga
+      241 gataccaccc ttgatgtttc tgttagctaa a
+//
+
+LOCUS       KM221908                 590 bp    DNA     linear   BCT 29-OCT-2014
+DEFINITION  Helicobacter pylori strain 3B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KM221908
+VERSION     KM221908.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 590)
+  AUTHORS   Das,R., Gehlot,V., Mahant,S., Das,K., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 590)
+  AUTHORS   Das,R., Gehlot,V., Mahant,S., Das,K., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JUL-2014) Amity Institute of Biotechnology, Amity
+            University, Sector 125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..590
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="3B"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>590
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tttaggacaa agggagaatc gctgatgccg tcgtgccaag aaaagcctct aagcatatcc
+       61 atagtcgtcc gtaccgcaaa ccgacacagg tagatgagat gagtattcta aggcgcgtga
+      121 aagaactctg gttaaggaac tctgcaaact agcaccgtaa gttcgcgata aggtgtgccg
+      181 cagcaatgcg gtctcagcaa agagtccctc ccgactgttt accaaaaaca cagcactttg
+      241 ccaactcgta agaggaagta taaggtgtga cgcctgcccg gtgctcgaag gttaagagga
+      301 tgcgtcagtc gcaagatgaa gcgttgaatt gaagcccgag taaacggcgg ccgtaactat
+      361 aacggtccta aggtagcgaa attccttgtc ggttaaatac cgacctgcat gaatggcgta
+      421 acgagatggg agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc
+      481 tcctacccgc ggcaagacgg aaagaccccg tggaccttta ctacaactta gcactgctaa
+      541 tgggaatatc atgcgcagga taggtgggag gctttgaagt aagggctttg
+//
+
+LOCUS       KM221907                 595 bp    DNA     linear   BCT 29-OCT-2014
+DEFINITION  Helicobacter pylori strain 136B 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KM221907
+VERSION     KM221907.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 595)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mahant,S., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Characterization of the genes encoding resistance to clarithromycin
+            (23S-rRNA) in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 595)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mahant,S., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-JUL-2014) Amity Institute of Biotechnology, Amity
+            University, Sector 125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..595
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="136B"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+     rRNA            <1..>595
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtccttttag gacaaaggga gaatcgctga taccgtcgtg ccaagaaaag cctctaagca
+       61 tatccatagt cgtccgtacc gcaaaccgac acaggtagat gagatgagta ttctaaggcg
+      121 cgtgaaagaa ctctggttaa ggaactctgc aaactagcac cgtaagttcg cgataaggtg
+      181 tgccgcagca atgcggtctc agcaaagagt ccctcccgac tgtttaccaa aaacacagca
+      241 ctttgccaac tcgtaagagg aagtataagg tgtgacgcct gcccggtgct cgaaggttaa
+      301 gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc ccgagtaaac ggcggccgta
+      361 actataacgg tcctaaggta gcgaaattcc ttgtcggtta aataccgacc tgcatgaatg
+      421 gcgtaacgag atgggagctg tctcaaccag agattcagtg aaattgtagt ggaggtgaaa
+      481 attcctccta cccgcggcaa gacggagaga ccccgtggac ctttactaca acttagcact
+      541 gctaatggga atatcatgcg caggataggt gggaggcttt gaagtaaggg ctttg
+//
+
+LOCUS       KM205184                 522 bp    DNA     linear   BCT 26-OCT-2014
+DEFINITION  Helicobacter pylori 23S ribosomal RNA gene, partial sequence.
+ACCESSION   KM205184
+VERSION     KM205184.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 522)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mahant,S., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Characterization of the genes encoding resistance to Clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 522)
+  AUTHORS   Das,R., Gehlot,V., Das,K., Mahant,S., Mukhopadhyay,A.K. and Alam,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-JUL-2014) Amity Institute of Biotechnology, Amity
+            University, Sector- 125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..522
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+                     /note="3B transformed with 39A"
+     rRNA            <1..>522
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gtaccgcaaa ccgacacagg tagatgagat gagtattcta aggcgcgtga aagaactctg
+       61 gttaaggaac tctgcaaact agcaccgtaa gttcgcgata aggtgtgccg cagcaatgcg
+      121 gtctcagcaa agagtccctc ccgactgttt accaaaaaca cagcactttg ccaactcgta
+      181 agaggaagta taaggtgtga cgcctgcccg gtgctcgaag gttaagagga tgcgtcagtc
+      241 gcaagatgaa gcgttgaatt gaagcccgag taaacggcgg ccgtaactat aacggtccta
+      301 aggtagcgaa attccttgtc ggttaaatac cgacctgcat gaatggcgta acgagatggg
+      361 agctgtctca accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc
+      421 ggcaagacgg agagaccccg tggaccttta ctacaactta gcactgctaa tgggaatatc
+      481 atgcgcagga taggtgggag gctttgaagt aagggctttg gc
+//
+
+LOCUS       KM205183                 592 bp    DNA     linear   BCT 26-OCT-2014
+DEFINITION  Helicobacter pylori 23S ribosomal RNA gene, partial sequence.
+ACCESSION   KM205183
+VERSION     KM205183.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 592)
+  AUTHORS   Das,R.
+  TITLE     Characterization of the genes encoding resistance to Clarithromycin
+            (23S-rRNA) gene in the North Indian isolates of Helicobacter pylori
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 592)
+  AUTHORS   Das,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-JUL-2014) Amity Institute of Biotechnology, Amity
+            University, Sector- 125, Noida, Uttar Pradesh 201303, India
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..592
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:210"
+                     /PCR_primers="fwd_name: 23s rrna forward, fwd_seq:
+                     ggctctttgagtccttttaggacaa, rev_name: 23s rrna reverse,
+                     rev_seq: ctccataagagccaaagcccttact"
+                     /note="3B transformed with 34A"
+     rRNA            <1..>592
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tccttttagg acaaagggag aatcgctgat gccgtcgtgc caagaaaagc ctctaagcat
+       61 atccatagtc gtccgtaccg caaaccgaca caggtagatg agatgagtat tctaaggcgc
+      121 gtgaaagaac tctggttaag gaactctgca aactagcacc gtaagttcgc gataaggtgt
+      181 gccgcagcaa tgcggtctca gcaaagagtc cctcccgact gtttaccaaa aacacagcac
+      241 tttgccaact cgtaagagga agtataaggt gtgacgcctg cccggtgctc gaaggttaag
+      301 aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc cgagtaaacg gcggccgtaa
+      361 ctataacggt cctaaggtag cgaaattcct tgtcggttaa ataccgacct gcatgaatgg
+      421 cgtaacgaga tgggagctgt ctcaaccaga gattcagtga aattgtagtg gaggtgaaaa
+      481 ttcctcctac ccgcggcaag acggagagac cccgtggacc tttactacaa cttagcactg
+      541 ctaatgggaa tatcatgcgc aggataggtg ggaggctttg aagtaagggc tt
+//
+

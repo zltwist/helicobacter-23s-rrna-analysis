@@ -1,0 +1,2396 @@
+LOCUS       LC184511                2247 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal145.
+ACCESSION   LC184511
+VERSION     LC184511.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2247)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..2247
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal145"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>2247
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaggcagtg gtagcgctga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttagttactc
+      241 taatttagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccaagagaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttctt aggtagcagg atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc cggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg aacaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tccttttagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagc
+//
+
+LOCUS       LC184510                2247 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal114.
+ACCESSION   LC184510
+VERSION     LC184510.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2247)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..2247
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal114"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>2247
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaggcagtg gtagcgctga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttagttactc
+      241 tttaatagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccaagagaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttctt aggtagcagt atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc cggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg cttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tccttttagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaatgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagc
+//
+
+LOCUS       LC184509                2247 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal110.
+ACCESSION   LC184509
+VERSION     LC184509.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2247)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..2247
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal110"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>2247
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaggcagtg gtagcgctga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttagttactc
+      241 tttaatagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccaagaaaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttttt aggtagcagg atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc cggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg gttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactgtgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaagcgct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tccttttagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagc
+//
+
+LOCUS       LC184508                2248 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal90.
+ACCESSION   LC184508
+VERSION     LC184508.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2248)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..2248
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal90"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>2248
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaggcagtg gtagcgctga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttagttactc
+      241 tttaaataga gagcgaacct agtgaagtga aacatctcag taactagagg aaaagaaatc
+      301 aacgagattc cctaagtagt ggcgagcgaa cggggaaaag ggcaaaccga gtgcttgcat
+      361 tcggggttga ggactgcaac atccaagaga acgctttagc agagttacct ggaaaggtaa
+      421 gccatagaaa gtgatagcct tgtatgcgac aaggcgttct taggtagcag tatccagagt
+      481 aggccaggac acgagaaatc caggttgaag ccggggagac cactctccaa ccctaaatac
+      541 tactctttga gcgatagcga acaagtaccg tgagggaaag gtgaaaagaa ccgcagtgag
+      601 cggagtgaaa tagaacctga aaccatctgc ttacaatcat tcagagccct atgatttatc
+      661 agggtgatgg actgcctttt gcataatgat cctgcgagtt gtggtatctg gcaaggttaa
+      721 gcgaatgcga agccgtagcg aaagcgagtc ttaatagggc gaacaagtca gatgctgcag
+      781 acccgaagct aagtgatcta tccatggcca agttgaaacg cgtgtaatag cgcgtggagg
+      841 actgaactcg tacccattga aacgggttgg gatgagctgt ggataggggt gaaaggccaa
+      901 acaaacttag tgatagctgg ttctcttcga aatatattta ggtatagcct caagtgataa
+      961 taaaaggggg tagagccctg attgggctag ggctgctcgc cgcggtacca aaccctatca
+     1021 aacttcgaat accttttatc gtatcttggg agtcaggcgg tgggtgataa aatcaatcgt
+     1081 caaaagggga acaacccaga ctaccaaata aggtccctaa gttctattct gagtggaaaa
+     1141 agatgtgtgg ctactcaaac aaccaggagg ttggcttaga agcagccatc ctttaaagaa
+     1201 agcgtaacag ctcactggtc tagtggtcat gcgctgaaaa tataacgggg ctaagataga
+     1261 caccgaattt gtagattgtg ttaaacacag tggtagaaga gcgttcatac cagcgttgaa
+     1321 ggtataccgg taaggagtgc tggagcggta tgaagtgagc atgcaggaat gagtaacgat
+     1381 aagatatatg agaattgtat ccgccgtaaa tctaaggttt cctacgcgat ggtcgtcatc
+     1441 gtagggttag tcgggtccta agccgagtcc gaaaggggta ggtgatggca aattggttaa
+     1501 tattccaata ccgactatgg agcgtgatgg ggggacgcat agggttaagc gagctagctg
+     1561 atggaagcgc tagtctaagg gcgtagattg gagggaaggc aaatccacct ctgtatttga
+     1621 aacccaaaca ggctctttga gtccttttag gacaaaggga gaatcgctga taccgtcgtg
+     1681 ccaagaaaag cctctaagca tatccatagt cgtccgtacc gcaaaccgac acaggtagat
+     1741 gagatgagta ttctaaggcg cgtgaaagaa ctctggttaa ggaactctgc aaactagcac
+     1801 cgtaagttcg cgataaggtg tgccacagcg atgtggtctc agcaaagagt ccctcccgac
+     1861 tgtttaccaa aaacacagca ctttgccaac tcgtaagagg aagtataagg tgtgacgcct
+     1921 gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt gaattgaagc
+     1981 ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc ttgtcggtta
+     2041 aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag agattcagtg
+     2101 aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggaaaga ccccgtggac
+     2161 ctttactaca acttagcact gctaatggga atatcatgcg caggataggt gggaggcttt
+     2221 gaagtaaggg ctttggctct tatggagc
+//
+
+LOCUS       LC184507                2247 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal44.
+ACCESSION   LC184507
+VERSION     LC184507.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 2247)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..2247
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal44"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>2247
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 taaggcagtg gtagcgctga agaatattcg tgcaattgtc gttattcatt ataaaagggc
+       61 gggttttaaa ggatatttta aaatttaaaa caagctttta agagcagatg gcggatgcct
+      121 tgccaaagag aggcgatgaa ggacgtacta gactgcgata agctatgcgg agctgtcaag
+      181 gagctttgat gcgtagatgt ccgaatgggg caacccaact aatagagata ttggttactc
+      241 taatttagag agcgaaccta gtgaagtgaa acatctcagt aactagagga aaagaaatca
+      301 acgagattcc ctaagtagtg gcgagcgaac ggggaaaagg gcaaaccgag tgcttgcatt
+      361 cggggttgag gactgcaaca tccaagaaaa cgctttagca gagttacctg gaaaggtaag
+      421 ccatagaaag tgatagcctt gtatgcgaca aggcgttttt aggtagcagg atccagagta
+      481 ggccaggaca cgagaaatcc aggttgaagc cggggagacc actctccaac cctaaatact
+      541 actctttgag cgatagcgaa caagtaccgt gagggaaagg tgaaaagaac cgcagtgagc
+      601 ggagtgaaat agaacctgaa accatctgct tacaatcatt cagagcccta tgatttatca
+      661 gggtgatgga ctgccttttg cataatgatc ctgcgagttg tggtatctgg caaggttaag
+      721 cgaatgcgaa gccgtagcga aagcgagtct taatagggcg gttaagtcag atgctgcaga
+      781 cccgaagcta agtgatctat ccatggccaa gttgaaacgc gtgtaatagc gcgtggagga
+      841 ctgaactcgt acccattgaa acgggttggg atgagctgtg gataggggtg aaaggccaaa
+      901 caaacttagt gatagctggt tctcttcgaa atatatttag gtatagcctc aagtgataat
+      961 aaaagggggt agagccctga ttgggctagg gctgctcgcc gcggtaccaa accctatcaa
+     1021 acttcgaata ccttttatcg tatcttggga gtcaggcggt gggtgataaa atcaatcgtc
+     1081 aaaaggggaa caacccagac taccaaataa ggtccctaag ttctattctg agtggaaaaa
+     1141 gatgtgtggc tactcaaaca accaggaggt tggcttagaa gcagccatcc tttaaagaaa
+     1201 gcgtaacagc tcactggtct agtggtcatg cgctgaaaat ataacggggc taagatagac
+     1261 accgaatttg tagattgtgt taaacacagt ggtagaagag cgttcatacc agcgttgaag
+     1321 gtataccggt aaggagtgct ggagcggtat gaagtgagca tgcaggaatg agtaacgata
+     1381 agatatatga gaattgtatc cgccgtaaat ctaaggtttc ctacgcgatg gtcgtcatcg
+     1441 tagggttagt cgggtcctaa gccgagtccg aaaggggtag gtgatggcaa attggttaat
+     1501 attccaatac cgactatgga gcgtgatggg gggacgcata gggttaagcg agctagctga
+     1561 tggaatagct agtctaaggg cgtagattgg agggaaggca aatccacctc tgtatttgaa
+     1621 acccaaacag gctctttgag tccttttagg acaaagggag aatcgctgat accgtcgtgc
+     1681 caagaaaagc ctctaagcat atccatagtc gtccgtaccg caaaccgaca caggtagatg
+     1741 agatgagtat tctaaggcgc gtgaaagaac tctggttaag gaactctgca aactagcacc
+     1801 gtaagttcgc gataaggtgt gccgcagcaa tgcggtctca gcaaagagtc cctcccgact
+     1861 gtttaccaaa aacacagcac tttgccaact cgtaagagga agtataaggt gtgacgcctg
+     1921 cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg aattgaagcc
+     1981 cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct tgtcggttaa
+     2041 ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga gattcagtga
+     2101 aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac cccgtggacc
+     2161 tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg ggaggctttg
+     2221 aagtaagggc tttggctctt atggagc
+//
+
+LOCUS       LC184334                 401 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal145.
+ACCESSION   LC184334
+VERSION     LC184334.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 401)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..401
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal145"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>401
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tggtggggtt cttttttttc caaaaacaca gcactttgcc aactcgtaag aggaagtata
+       61 aggtgtgacg cctgcccggt gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc
+      121 gttgaattga agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat
+      181 tccttgtcgg ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac
+      241 cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggaa
+      301 agaccccgtg gacctttact acaacttagc actgctaacg ggaatatcat gcgcaggata
+      361 ggtgggaggc tttgaagtaa gggctttggc tcttatggag a
+//
+
+LOCUS       LC184333                 406 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal114.
+ACCESSION   LC184333
+VERSION     LC184333.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 406)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..406
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal114"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>406
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aaagagcgtg taaggatttt tacaaaaaac gcaggcactt ttgccaactc gtaagaggaa
+       61 gtataaggtg tgacgcctgc ccggtgctcg aaggttaaga ggatgcgtca gtcgcaagat
+      121 gaagcgttga attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc
+      181 gaaattcctt gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc
+      241 tcaaccagag attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga
+      301 cggaaagacc ccgtggacct ttactacaac ttagcactgc taatgggaat atcatgcgca
+      361 ggataggtgg gaggctttga agtaagggct ttggctctta tggaga
+//
+
+LOCUS       LC184332                 398 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal110.
+ACCESSION   LC184332
+VERSION     LC184332.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 398)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..398
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal110"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>398
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gattttcggc ctttttacaa aaacacagca ctttgccaac tcgtaagagg aagtataagg
+       61 tgtgacgcct gcccggtgct cgaaggttaa gaggatgcgt cagtcgcaag atgaagcgtt
+      121 gaattgaagc ccgagtaaac ggcggccgta actataacgg tcctaaggta gcgaaattcc
+      181 ttgtcggtta aataccgacc tgcatgaatg gcgtaacgag atgggagctg tctcaaccag
+      241 agattcagtg aaattgtagt ggaggtgaaa attcctccta cccgcggcaa gacggaaaga
+      301 ccccgtggac ctttactaca acttagcact gctaacggga atatcatgcg caggataggt
+      361 gggaggcttt gaagtaaggg ctttggctct tatggaga
+//
+
+LOCUS       LC184331                 402 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal92.
+ACCESSION   LC184331
+VERSION     LC184331.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 402)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..402
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal92"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>402
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ttggtgggtt tgttaaaaag aaaaaacaca ggcactttgc caactcgtaa gaggaagtat
+       61 aaggtgtgac gcctgcccgg tgctcgaagg ttaagaggat gcgtcagtcg caagatgaag
+      121 cgttgaattg aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa
+      181 ttccttgtcg gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa
+      241 ccagagattc agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacggg
+      301 aagaccccgt ggacctttac tacaacttag cactgctaac gggaatatca tgcgcaggat
+      361 aggtgggagg ctttgaagta agggctttgg ctcttatgga ga
+//
+
+LOCUS       LC184330                 397 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal90.
+ACCESSION   LC184330
+VERSION     LC184330.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 397)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..397
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal90"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>397
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ccttccggcc tttttaccaa aacacagcac tttgccaact cgtaagagga agtataaggt
+       61 gtgacgcctg cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg
+      121 aattgaagcc cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct
+      181 tgtcggttaa ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga
+      241 gattcagtga aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggaaagac
+      301 cccgtggacc tttactacaa cttagcactg ctaatgggaa tatcatgcgc aggataggtg
+      361 ggaggctttg aagtaagggc tttggctctt atggaga
+//
+
+LOCUS       LC184329                 400 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal89.
+ACCESSION   LC184329
+VERSION     LC184329.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 400)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..400
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal89"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>400
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 acttttcgcc gtgtttttac aaaaaacaca gcactttgcc aactcgtaag aggaagtata
+       61 aggtgtgacg cctgcccggt gctcgaaggt taagaggatg cgtcagtcgc aagatgaagc
+      121 gttgaattga agcccgagta aacggcggcc gtaactataa cggtcctaag gtagcgaaat
+      181 tccttgtcgg ttaaataccg acctgcatga atggcgtaac gagatgggag ctgtctcaac
+      241 cagagattca gtgaaattgt agtggaggtg aaaattcctc ctacccgcgg caagacggag
+      301 agaccccgtg gacctttact acaacttagc actgctaatg ggaatatcat gcgcaggata
+      361 ggtgggaggc tttgaagtaa gggctttggc tcttatggag
+//
+
+LOCUS       LC184328                 399 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal49.
+ACCESSION   LC184328
+VERSION     LC184328.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 399)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..399
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal49"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>399
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cattctcgga aggtttacca aaaacacagc actttgccaa ctcgtaagag gaagtataag
+       61 gtgtgacgcc tgcccggtgc tcgaaggtta agaggatgcg tcagtcgcaa gatgaagcgt
+      121 tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt agcgaaattc
+      181 cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct gtctcaacca
+      241 gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca agacgggaag
+      301 accccgtgga cctttactac aacttagcac tgctaacggg aatatcatgc gcaggatagg
+      361 tgggaggctt tgaagtaagg gctttggctc ttatggaga
+//
+
+LOCUS       LC184327                 403 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal29.
+ACCESSION   LC184327
+VERSION     LC184327.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 403)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..403
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal29"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>403
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gcactttttc ggcctttttt accaaaaaca cagcactttg ccaactcgta agaggaagta
+       61 taaggtgtga cgcctgcccg gtgctcgaag gttaagagga tgcgtcagtc gcaagatgaa
+      121 gcgttgaatt gaagcccgag taaacggcgg ccgtaactat aacggtccta aggtagcgaa
+      181 attccttgtc ggttaaatac cgacctgcat gaatggcgta acgagatggg agctgtctca
+      241 accagagatt cagtgaaatt gtagtggagg tgaaaattcc tcctacccgc ggcaagacgg
+      301 agagaccccg tggaccttta ctacaactta gcactgctaa tgggaatatc atgcgcagga
+      361 taggtgggag gctttgaagt aagggctttg gctcttatgg aga
+//
+
+LOCUS       LC184326                 397 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal5.
+ACCESSION   LC184326
+VERSION     LC184326.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 397)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..397
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal5"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>397
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 atttcgggaa atatttacaa aacacagcac tttgccaact cgtaagagga agtataaggt
+       61 gtgacgcctg cccggtgctc gaaggttaag aggatgcgtc agtcgcaaga tgaagcgttg
+      121 aattgaagcc cgagtaaacg gcggccgtaa ctataacggt cctaaggtag cgaaattcct
+      181 tgtcggttaa ataccgacct gcatgaatgg cgtaacgaga tgggagctgt ctcaaccaga
+      241 gattcagtga aattgtagtg gaggtgaaaa ttcctcctac ccgcggcaag acggagagac
+      301 cccgtggacc tttactacaa cttagcactg ctaacgggaa tatcatgcgc aggataggtg
+      361 ggaggctttg aagtaagggc tttggctctt atggaga
+//
+
+LOCUS       LC184325                 404 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal8.
+ACCESSION   LC184325
+VERSION     LC184325.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 404)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..404
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal8"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>404
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggagacgttc gaaagggggt tacaaaaaac acagcacttt gccaactcgt aagaggaagt
+       61 ataaggtgtg acgcctgccc ggtgctcgaa ggttaagagg atgcgtcagt cgcaagatga
+      121 agcgttgaat tgaagcccga gtaaacggcg gccgtaacta taacggtcct aaggtagcga
+      181 aattccttgt cggttaaata ccgacctgca tgaatggcgt aacgagatgg gagctgtctc
+      241 aaccagagat tcagtgaaat tgtagtggag gtgaaaattc ctcctacccg cggcaagacg
+      301 gaaagacccc gtggaccttt actacaactt agcactgcta acgggaatat catgcgcagg
+      361 ataggtggga ggctttgaag taagggcttt ggctcttatg gaga
+//
+
+LOCUS       LC184324                 400 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Nepal4.
+ACCESSION   LC184324
+VERSION     LC184324.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Shrestha,P.K., Subsomwong,P., Sharma,R.P. and
+            Yamaoka,Y.
+  TITLE     Emerging Helicobacter pylori levofloxacin resistance and novel
+            genetic mutation in Nepal
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 400)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-SEP-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..400
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Nepal4"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Nepal"
+     rRNA            <1..>400
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 tcacctttgg ccgtttttac caaaacacag cactttgcca actcgtaaga ggaagtataa
+       61 ggtgtgacgc ctgcccggtg ctcgaaggtt aagaggatgc gtcagtcgca agatgaagcg
+      121 ttgaattgaa gcccgagtaa acggcggccg taactataac ggtcctaagg tagcgaaatt
+      181 ccttgtcggt taaataccga cctgcatgaa tggcgtaacg agatgggagc tgtctcaacc
+      241 agagattcag tgaaattgta gtggaggtga aaattcctcc tacccgcggc aagacggaaa
+      301 gaccccgtgg acctttacta caacttagca ctgctaacgg gaatatcatg cgcaggatag
+      361 gtgggaggct ttgaagtaag ggctttggct cttatggaga
+//
+
+LOCUS       LC176133                 289 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Dominica105.
+ACCESSION   LC176133
+VERSION     LC176133.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Cruz,M., Subsomwong,P., Jimenez Abreu,J.A.,
+            Nagashima,H., Akada,J. and Yamaoka,Y.
+  TITLE     Clarithromycin-based triple therapy maybe still useful as an
+            initial treatment for Helicobacter pylori Infection in the
+            Dominican Republic
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 289)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-AUG-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..289
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Dominica105"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Dominican Republic"
+     rRNA            <1..>289
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 ggggaagctt tgtattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt
+       61 agcgaaattc cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct
+      121 gtctcaacca gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca
+      181 agacgggaag accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc
+      241 gcaggatagg tgggaggctt tgaagtaagg gctttggctc ttatggaga
+//
+
+LOCUS       LC176132                 289 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Dominica62.
+ACCESSION   LC176132
+VERSION     LC176132.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Cruz,M., Subsomwong,P., Jimenez Abreu,J.A.,
+            Nagashima,H., Akada,J. and Yamaoka,Y.
+  TITLE     Clarithromycin-based triple therapy maybe still useful as an
+            initial treatment for Helicobacter pylori Infection in the
+            Dominican Republic
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 289)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-AUG-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..289
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Dominica62"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Dominican Republic"
+     rRNA            <1..>289
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gaggaagcgt tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt
+       61 agcgaaattc cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct
+      121 gtctcaacca gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca
+      181 agacggaaag accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc
+      241 gcaggatagg tgggaggctt tgaagtaagg gctttggctc ttatggaga
+//
+
+LOCUS       LC176131                 289 bp    DNA     linear   BCT 21-APR-2018
+DEFINITION  Helicobacter pylori gene for 23S ribosomal RNA, partial sequence,
+            isolate: Dominica44.
+ACCESSION   LC176131
+VERSION     LC176131.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1
+  AUTHORS   Miftahussurur,M., Cruz,M., Subsomwong,P., Jimenez Abreu,J.A.,
+            Nagashima,H., Akada,J. and Yamaoka,Y.
+  TITLE     Clarithromycin-based triple therapy maybe still useful as an
+            initial treatment for Helicobacter pylori Infection in the
+            Dominican Republic
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 289)
+  AUTHORS   Subsomwong,P. and Yamaoka,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-AUG-2016) Contact:Yoshio Yamaoka Oita University,
+            Environmental and Preventive Medicine; 1-1 Idaigaoka, Hasama-machi,
+            Yufu, Oita 879-5593, Japan
+FEATURES             Location/Qualifiers
+     source          1..289
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /isolate="Dominica44"
+                     /isolation_source="human gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Dominican Republic"
+     rRNA            <1..>289
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 gatgaagcgt tgaattgaag cccgagtaaa cggcggccgt aactataacg gtcctaaggt
+       61 agcgaaattc cttgtcggtt aaataccgac ctgcatgaat ggcgtaacga gatgggagct
+      121 gtctcaacca gagattcagt gaaattgtag tggaggtgaa aattcctcct acccgcggca
+      181 agacggaaag accccgtgga cctttactac aacttagcac tgctaatggg aatatcatgc
+      241 gcaggatagg tgggaggctt tgaagtaagg gctttggctc ttatggaga
+//
+
+LOCUS       MH040949                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC1031 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040949
+VERSION     MH040949.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC1031"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040948                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC985 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040948
+VERSION     MH040948.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC985"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040947                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC975 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040947
+VERSION     MH040947.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC975"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040946                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC939 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040946
+VERSION     MH040946.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC939"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040945                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC937 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040945
+VERSION     MH040945.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC937"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040944                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC913 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040944
+VERSION     MH040944.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC913"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040943                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC912 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040943
+VERSION     MH040943.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC912"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040942                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC897 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040942
+VERSION     MH040942.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC897"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040941                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC840 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040941
+VERSION     MH040941.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC840"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040940                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC824 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040940
+VERSION     MH040940.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC824"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040939                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC810 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040939
+VERSION     MH040939.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC810"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgtgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040938                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC797 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040938
+VERSION     MH040938.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC797"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040937                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC688 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040937
+VERSION     MH040937.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC688"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040936                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC571 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040936
+VERSION     MH040936.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC571"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040935                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC557 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040935
+VERSION     MH040935.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC557"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgtgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040934                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC494 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040934
+VERSION     MH040934.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC494"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040933                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC485 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040933
+VERSION     MH040933.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC485"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040932                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC250 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040932
+VERSION     MH040932.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC250"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040931                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC235 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040931
+VERSION     MH040931.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC235"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040930                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC180 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040930
+VERSION     MH040930.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC180"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggagagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040929                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain HC168 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040929
+VERSION     MH040929.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HC168"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040928                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain HC138 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040928
+VERSION     MH040928.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HC138"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040927                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain HC114 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040927
+VERSION     MH040927.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="HC114"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       MH040926                 366 bp    DNA     linear   BCT 16-MAR-2018
+DEFINITION  Helicobacter pylori strain OC80 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   MH040926
+VERSION     MH040926.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Functional and mutational analysis of antibiotic resistance genes
+            in Helicobacter pylori isolates in association with virulence
+            factors in Iran
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 366)
+  AUTHORS   Farzi,N., Yadegar,A. and Zali,M.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-MAR-2018) Foodborne and Waterborne Diseases Research
+            Center, Research Institute for Gastroenterology and Liver Diseases,
+            Shahid Beheshti University of Medical Sciences, Shahid Arabi Ave.,
+            Yemen St., Velenjak, Tehran 0123456789, Iran
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..366
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="OC80"
+                     /isolation_source="Human gastric biopsy"
+                     /db_xref="taxon:210"
+     rRNA            <1..>366
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 cacagcactt tgccaactcg taagaggaag tataaggtgt gacgcctgcc cggtgctcga
+       61 aggttaagag gatgcgtcag tcgcaagatg aagcgttgaa ttgaagcccg agtaaacggc
+      121 ggccgtaact ataacggtcc taaggtagcg aaattccttg tcggttaaat accgacctgc
+      181 atgaatggcg taacgagatg ggagctgtct caaccagaga ttcagtgaaa ttgtagtgga
+      241 ggtgaaaatt cctcctaccc gcggcaagac ggaaagaccc cgtggacctt tactacaact
+      301 tagcactgct aatgggaata tcatgcgcag gataggtggg aggctttgaa gtaagggctt
+      361 tggctc
+//
+
+LOCUS       KY694163                 182 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 374C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694163
+VERSION     KY694163.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..182
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="374C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>182
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+       61 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      121 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cggagagacc
+      181 cc
+//
+
+LOCUS       KY694162                 179 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 374A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694162
+VERSION     KY694162.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 179)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 179)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..179
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="374A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>179
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga gagaccccg
+//
+
+LOCUS       KY694161                 181 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 359C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694161
+VERSION     KY694161.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..181
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="359C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>181
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+       61 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      121 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cgggaagacc
+      181 c
+//
+
+LOCUS       KY694160                 182 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 359A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694160
+VERSION     KY694160.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 182)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..182
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="359A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>182
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 attgaagccc gagtaaacgg cggccgtaac tataacggtc ctaaggtagc gaaattcctt
+       61 gtcggttaaa taccgacctg catgaatggc gtaacgagat gggagctgtc tcaaccagag
+      121 attcagtgaa attgtagtgg aggtgaaaat tcctcctacc cgcggcaaga cgggaagacc
+      181 cc
+//
+
+LOCUS       KY694159                 178 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 351C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694159
+VERSION     KY694159.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 178)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..178
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="351C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>178
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacggg aagacccc
+//
+
+LOCUS       KY694158                 177 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 351A 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694158
+VERSION     KY694158.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 177)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 177)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..177
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="351A"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin resistant"
+     rRNA            <1..>177
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacggg aagaccc
+//
+
+LOCUS       KY694157                 181 bp    DNA     linear   BCT 19-FEB-2018
+DEFINITION  Helicobacter pylori strain 343C 23S ribosomal RNA gene, partial
+            sequence.
+ACCESSION   KY694157
+VERSION     KY694157.1
+KEYWORDS    .
+SOURCE      Helicobacter pylori
+  ORGANISM  Helicobacter pylori
+            Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria;
+            Campylobacterales; Helicobacteraceae; Helicobacter.
+REFERENCE   1  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Genotypic determination of resistance to clarithromycin in
+            Helicobacter pylori strains from antrum and body of Colombian
+            symptomatic patients
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 181)
+  AUTHORS   Arevalo-Jaimes,B.V., Jaramillo,C.A., Mendoza,B.,
+            Rojas-Rengifo,D.F., Vera-Chamorro,J.F., Rodriguez-Urrego,P.,
+            Alvarez,J., Zuluaga,M.C. and Delgado,M.D.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-MAR-2017) Biological Sciences, Universidad de los
+            Andes, Cra 1 N 18A- 12, Bogota 111711, Colombia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..181
+                     /organism="Helicobacter pylori"
+                     /mol_type="genomic DNA"
+                     /strain="343C"
+                     /isolation_source="gastric biopsy"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:210"
+                     /geo_loc_name="Colombia: Bogota DC, Bogota"
+                     /PCR_primers="fwd_name: HPYS, fwd_seq:
+                     aggttaagaggatgcgtcagtc, rev_name: HPYA, rev_seq:
+                     cgcatgatattcccattagcagt"
+                     /note="clarithromycin susceptible"
+     rRNA            <1..>181
+                     /product="23S ribosomal RNA"
+ORIGIN      
+        1 aagcccgagt aaacggcggc cgtaactata acggtcctaa ggtagcgaaa ttccttgtcg
+       61 gttaaatacc gacctgcatg aatggcgtaa cgagatggga gctgtctcaa ccagagattc
+      121 agtgaaattg tagtggaggt gaaaattcct cctacccgcg gcaagacgga aagaccccgt
+      181 g
+//
+

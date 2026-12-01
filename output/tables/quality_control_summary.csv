@@ -1,0 +1,7 @@
+QC status,records
+records_before_filtering,1412
+passed_sequence_qc_before_deduplication,75
+excluded_by_quality_criteria,1337
+duplicate_sequences_removed,15
+included_unique_records,60
+excluded_after_qc_or_deduplication,1352

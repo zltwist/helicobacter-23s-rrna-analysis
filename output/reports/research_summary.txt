@@ -1,0 +1,33 @@
+RINGKASAN PENELITIAN: VARIASI 23S rRNA H. pylori
+==========================================================
+Tanggal pengambilan/cache NCBI: 2026-12-01
+Query Entrez: ("Helicobacter pylori"[Organism]) AND ("23S ribosomal RNA"[Title] OR "23S rRNA"[Title])
+Record ditemukan NCBI: 1412
+Record mentah dimuat: 1412
+Record lolos QC sebelum deduplikasi: 75
+Record gagal kriteria QC: 1337
+Duplikat sekuens dikeluarkan: 15
+Record dikeluarkan setelah QC/deduplikasi: 1352
+Sekuens unik yang dianalisis: 60
+Sekuens callable pada setidaknya satu posisi target: 60
+Sekuens tanpa metadata negara: 0
+Sekuens tanpa metadata tahun koleksi: 17
+Total kejadian mutasi target (per posisi): 22
+Metode alignment: MAFFT
+Pemetaan koordinat tervalidasi: {"2142": 2055, "2143": 2056}
+
+Frekuensi mutasi target (jumlah sekuens / persen callable):
+- A2142C: 0/60 (0.00%)
+- A2142G: 2/60 (3.33%)
+- A2143G: 20/60 (33.33%)
+
+Interpretasi: variasi yang terdeteksi adalah temuan genotipik pada
+kumpulan record GenBank yang lolos QC. Deteksi varian terkait
+klaritromisin tidak membuktikan resistensi fenotipik tanpa hasil
+uji kepekaan/MIC. Frekuensi record publik bukan prevalensi populasi.
+
+Keterbatasan: GenBank merupakan sampel convenience; metadata dapat
+hilang; record dapat berupa amplicon parsial; kualitas, duplikasi,
+cakupan target, dan nomenklatur koordinat membatasi perbandingan.
+Hasil yang dihasilkan notebook harus ditafsirkan bersama tabel QC,
+manifest NCBI, dan referensi primer.

@@ -1,0 +1,19 @@
+{
+  "h_pylori_accession": "NR_076155.1",
+  "h_pylori_length": 2884,
+  "ecoli_accession": "V00331.1",
+  "ecoli_length": 2904,
+  "literature_to_ecoli": {
+    "2142": 2058,
+    "2143": 2059
+  },
+  "literature_to_h_pylori_1based": {
+    "2142": 2055,
+    "2143": 2056
+  },
+  "reference_bases": {
+    "2142": "A",
+    "2143": "A"
+  },
+  "mapping_method": "global pairwise alignment of annotated 23S rRNA features"
+}

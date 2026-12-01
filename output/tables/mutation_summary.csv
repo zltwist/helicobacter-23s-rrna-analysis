@@ -1,0 +1,4 @@
+Reference Position,Mutation,Mutation Status,Count,Callable Sequences,Frequency (%)
+2142,A2142C,target_mutation,0,60,0.0
+2142,A2142G,target_mutation,2,60,3.3333333333333335
+2143,A2143G,target_mutation,20,60,33.33333333333333
